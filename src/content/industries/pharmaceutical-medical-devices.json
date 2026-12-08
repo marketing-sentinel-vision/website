@@ -1,0 +1,105 @@
+{
+  "order": 5,
+  "eyebrow": "Pharmaceutical & Medical Devices",
+  "title": "Solutions for the Pharmaceutical & Medical Devices Industry",
+  "intro": [
+    "Sentinel Vision combines Artificial Vision, AI and industrial automation to help pharmaceutical and medical device manufacturers achieve the highest standards of quality, precision and traceability. Our intelligent inspection systems ensure reliable defect detection, regulatory compliance and complete process control, supporting safer products, optimized production and Industry 4.0-ready manufacturing."
+  ],
+  "seo": {
+    "title": "Pharma & Medical Devices | Sentinel Vision",
+    "description": "Machine vision solutions for pharmaceutical and medical devices, ensuring quality inspection, defect detection and regulatory compliance."
+  },
+  "heroImage": "../../assets/industries/pharmaceutical-medical-devices/hero.webp",
+  "benefitsTitle": "Benefits of Sentinel Vision Solutions",
+  "benefits": [
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_1.webp",
+      "title": "Reduce Inspection Errors",
+      "text": "AI-powered inspection minimizes defects and eliminates human subjectivity."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_2.webp",
+      "title": "Ensure Regulatory Compliance",
+      "text": "Meet GMP, ISO and MDR quality standards with confidence."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_3.webp",
+      "title": "Improve Traceability",
+      "text": "Track every product with complete inspection and production records."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_4.webp",
+      "title": "Increase Production Efficiency",
+      "text": "Automate inspections to reduce waste, rework and production costs."
+    }
+  ],
+  "featuresTitle": "Sentinel Vision Technological Solutions",
+  "features": [
+    {
+      "title": "Automatic Visual Inspection",
+      "text": "AI-powered vision systems detect defects with speed, precision and consistency."
+    },
+    {
+      "title": "Complete Product Traceability",
+      "text": "Track every product throughout production with integrated digital inspection records."
+    },
+    {
+      "title": "Critical Process Monitoring",
+      "text": "Monitor key manufacturing processes in real time to prevent production issues."
+    },
+    {
+      "title": "Regulatory Compliance",
+      "text": "Support ISO, GMP, FDA and MDR requirements with automated quality documentation."
+    },
+    {
+      "title": "Smart Quality Automation",
+      "text": "Integrate seamlessly with MES, ERP and SCADA systems for efficient production control."
+    }
+  ],
+  "applicationsTitle": "Key Applications",
+  "applications": [
+    {
+      "image": "../../assets/industries/pharmaceutical-medical-devices/app-1.webp",
+      "title": "Vial & Ampoule Inspection"
+    },
+    {
+      "image": "../../assets/industries/pharmaceutical-medical-devices/app-2.webp",
+      "title": "Blister Pack Inspection"
+    },
+    {
+      "image": "../../assets/industries/pharmaceutical-medical-devices/app-3.webp",
+      "title": "Syringe & Component Inspection"
+    },
+    {
+      "image": "../../assets/industries/pharmaceutical-medical-devices/app-4.webp",
+      "title": "Medical Device Inspection"
+    },
+    {
+      "image": "../../assets/industries/pharmaceutical-medical-devices/app-5.webp",
+      "title": "Label & Print Inspection"
+    }
+  ],
+  "storyTitle": "Excellence in Quality and Compliance",
+  "story": [
+    "The sector operates under strict international standards and directives, such as Regulation (EU) 2017/745 (MDR), Good Manufacturing Practices (GMP) and ISO 13485. In this context, attention to detail is essential. Full traceability, aseptic control and continuous process validation are fundamental concepts to ensure end-user safety."
+  ],
+  "storyBullets": [],
+  "cases": [
+    {
+      "image": "../../assets/industries/pharmaceutical-medical-devices/case-1.webp",
+      "title": "Blister Inspection",
+      "text": "Inspection of blister contents to verify presence, position and integrity"
+    },
+    {
+      "image": "../../assets/industries/pharmaceutical-medical-devices/case-2.webp",
+      "title": "Bottle Cap Inspection",
+      "text": "Validation of correct capping and sealing on bottles"
+    },
+    {
+      "image": "../../assets/industries/pharmaceutical-medical-devices/case-3.webp",
+      "title": "Syringe Control",
+      "text": "Verification of correct assembly and marking of medical syringes"
+    }
+  ],
+  "casesTitle": null
+}

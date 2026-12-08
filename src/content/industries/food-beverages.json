@@ -1,0 +1,107 @@
+{
+  "order": 6,
+  "eyebrow": "Food and Beverages",
+  "title": "Intelligent Vision for Food & Beverage Industry",
+  "intro": [
+    "Sentinel Vision combines Artificial Vision, AI and industrial automation to help food and beverage manufacturers achieve the highest standards of quality, safety and efficiency. Our intelligent inspection systems ensure reliable quality control, complete traceability and optimized production processes, supporting smarter, Industry 4.0-ready manufacturing."
+  ],
+  "seo": {
+    "title": "Machine Vision for Food & Beverage | Sentinel Vision",
+    "description": "Machine vision solutions for the food and beverage industry, ensuring quality inspection, packaging verification and production automation."
+  },
+  "heroImage": "../../assets/industries/food-beverages/hero.webp",
+  "benefitsTitle": "Benefits for Food & Beverage Manufacturers",
+  "benefits": [
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_1.webp",
+      "title": "Ensure Food Safety",
+      "text": "Detect defects and contaminants before products reach the market."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_2.webp",
+      "title": "Improve Product Quality",
+      "text": "Deliver consistent appearance and quality across every production batch."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_3.webp",
+      "title": "Achieve Full Traceability",
+      "text": "Track every product with complete inspection and production records."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_4.webp",
+      "title": "Increase Production Efficiency",
+      "text": "Reduce waste, manual inspection and operational costs through automation."
+    }
+  ],
+  "featuresTitle": "How Our Technology Works",
+  "features": [
+    {
+      "title": "Automatic Product Inspection",
+      "text": "Detect packaging defects, sealing issues and fill-level deviations with AI."
+    },
+    {
+      "title": "Smart Packaging Verification",
+      "text": "Verify labels, batch codes and expiration dates with complete accuracy."
+    },
+    {
+      "title": "Complete Product Traceability",
+      "text": "Record inspection data for seamless tracking, audits and recall management."
+    },
+    {
+      "title": "Production Process Automation",
+      "text": "Automate quality control to reduce manual inspection and human error."
+    },
+    {
+      "title": "Higher Manufacturing Efficiency",
+      "text": "Minimize waste, optimize resources and increase overall production performance."
+    }
+  ],
+  "applicationsTitle": "Applications in Food & Beverage Manufacturing",
+  "applications": [
+    {
+      "image": "../../assets/industries/food-beverages/app-1.webp",
+      "title": "Product Quality Inspection"
+    },
+    {
+      "image": "../../assets/industries/food-beverages/app-2.webp",
+      "title": "Fill Level Inspection"
+    },
+    {
+      "image": "../../assets/industries/food-beverages/app-3.webp",
+      "title": "Seal & Closure Inspection"
+    },
+    {
+      "image": "../../assets/industries/food-beverages/app-4.webp",
+      "title": "Label & Packaging Inspection"
+    },
+    {
+      "image": "../../assets/industries/food-beverages/app-5.webp",
+      "title": "Foreign Object Detection"
+    }
+  ],
+  "storyTitle": "Sector Expertise and Tailored Approach",
+  "story": [
+    "At Sentinel Vision, we combine our extensive experience in sectors such as automotive, metalworking and pharmaceuticals with the specific demands of the food and beverage industry.",
+    "We develop customized machine vision, industrial automation and artificial intelligence systems capable of addressing critical market requirements, including product variation, high-speed inspections, detection of contaminants not visible to the naked eye, precise labeling and the management of different filling and packaging types.",
+    "This approach enables us to elevate our clients’ quality standards, reduce losses and ensure product integrity and compliance."
+  ],
+  "storyBullets": [],
+  "cases": [
+    {
+      "image": "../../assets/industries/food-beverages/case-1.webp",
+      "title": "Food Automatic Sorting",
+      "text": "Automatic sorting of food products by quality, size or format."
+    },
+    {
+      "image": "../../assets/industries/food-beverages/case-2.webp",
+      "title": "Cap and Seal Inspection",
+      "text": "Inspection of cap and seal welding on bottles."
+    },
+    {
+      "image": "../../assets/industries/food-beverages/case-3.webp",
+      "title": "Label Inspection",
+      "text": "Detection and validation of product labels based on visual and data attributes."
+    }
+  ],
+  "casesTitle": null
+}

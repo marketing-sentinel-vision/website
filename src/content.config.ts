@@ -47,4 +47,34 @@ const solutions = defineCollection({
     }),
 });
 
-export const collections = { solutions };
+/**
+ * Industry pages (/project/<slug>/), e.g. automotive, cork. One JSON file per page
+ * in src/content/industries/. They share the /project/ URL space with solutions.
+ */
+const industries = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/industries' }),
+  schema: ({ image }) =>
+    z.object({
+      order: z.number(),
+      /** Short sector name, used in menus, cards and breadcrumbs. */
+      eyebrow: z.string(),
+      title: z.string(),
+      intro: z.array(z.string()),
+      seo: z.object({ title: z.string(), description: z.string().nullable() }),
+      /** Wide banner that fades to white on the left (text sits on the white part). */
+      heroImage: image(),
+      benefitsTitle: z.string().nullable(),
+      benefits: z.array(z.object({ icon: image(), title: z.string(), text: z.string() })),
+      featuresTitle: z.string().nullable(),
+      features: z.array(z.object({ title: z.string(), text: z.string() })),
+      applicationsTitle: z.string().nullable(),
+      applications: z.array(z.object({ image: image(), title: z.string() })),
+      storyTitle: z.string().nullable(),
+      story: z.array(z.string()),
+      storyBullets: z.array(z.string()),
+      casesTitle: z.string().nullable(),
+      cases: z.array(z.object({ image: image().nullable(), title: z.string(), text: z.string() })),
+    }),
+});
+
+export const collections = { solutions, industries };

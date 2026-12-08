@@ -1,0 +1,107 @@
+{
+  "order": 9,
+  "eyebrow": "Electronics",
+  "title": "Intelligent Vision for Electronics",
+  "intro": [
+    "Sentinel Vision combines Artificial Vision, AI and industrial automation to help electronics manufacturers achieve exceptional product quality, precision and process reliability. Our intelligent inspection systems detect defects, verify component placement, ensure complete traceability and optimize production efficiency, supporting high-performance, Industry 4.0-ready electronics manufacturing."
+  ],
+  "seo": {
+    "title": "Machine Vision for Electronics | Sentinel Vision",
+    "description": "Machine vision solutions for the electronics industry, providing inspection, defect detection, component verification and quality control."
+  },
+  "heroImage": "../../assets/industries/electronics/hero.webp",
+  "benefitsTitle": "Benefits for Electronics Manufacturers",
+  "benefits": [
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_1.webp",
+      "title": "Ensure Product Reliability",
+      "text": "Detect defects early to deliver reliable, high-quality electronic products."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_2.webp",
+      "title": "Reduce Rework & Waste",
+      "text": "Automate inspections to minimize rejects and manufacturing costs."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_3.webp",
+      "title": "Complete Product Traceability",
+      "text": "Track every unit with integrated inspection and production records."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_4.webp",
+      "title": "Increase Manufacturing Efficiency",
+      "text": "Optimize production with faster inspections and seamless line integration."
+    }
+  ],
+  "featuresTitle": "Why are electronics such a critical sector?",
+  "features": [
+    {
+      "title": "Microscopic Precision",
+      "text": "Inspect electronic assemblies with exceptional accuracy and repeatable results."
+    },
+    {
+      "title": "Advanced Solder Inspection",
+      "text": "Detect cold solder joints and assembly defects before final testing."
+    },
+    {
+      "title": "Component Verification",
+      "text": "Identify missing, misplaced or incorrectly oriented electronic components."
+    },
+    {
+      "title": "Connector & Module Inspection",
+      "text": "Verify connectors, modules and sealing for reliable product performance."
+    },
+    {
+      "title": "Reliable Quality Control",
+      "text": "Ensure consistent product quality through automated AI-powered inspection."
+    }
+  ],
+  "applicationsTitle": "Applications in Electronics Manufacturing",
+  "applications": [
+    {
+      "image": "../../assets/industries/electronics/app-1.webp",
+      "title": "Solder Paste Inspection"
+    },
+    {
+      "image": "../../assets/industries/electronics/app-2.webp",
+      "title": "Component Presence Verification"
+    },
+    {
+      "image": "../../assets/industries/electronics/app-3.webp",
+      "title": "Solder Joint Inspection"
+    },
+    {
+      "image": "../../assets/industries/electronics/app-4.webp",
+      "title": "Connector Inspesction"
+    },
+    {
+      "image": "../../assets/industries/electronics/app-5.webp",
+      "title": "Label & Code Verification"
+    }
+  ],
+  "storyTitle": "Sentinel Vision develops bespoke solutions for this sector, including:",
+  "story": [
+    "Automatic inspection of PCBs and final assembly using high-resolution cameras, calibrated lighting and AI-based algorithms that are trained to detect defects in positioning, soldering issues, missing components and incorrect markings.",
+    "End-to-end process verification and traceability: each board or module receives a digital record, with automatic code reading and communication with MES/ERP systems, as well as integration across the entire production line, from components to the finished product.",
+    "Full automation and integration: our systems communicate with robots, pick-and-place machines, assembly lines, and final testing equipment to create a connected, optimised production flow with real-time information."
+  ],
+  "storyBullets": [],
+  "cases": [
+    {
+      "image": "../../assets/industries/electronics/case-1.webp",
+      "title": "PCB Inspection",
+      "text": "Component presence and solder validation on printed circuit boards"
+    },
+    {
+      "image": "../../assets/industries/electronics/case-2.webp",
+      "title": "Final Assembly Inspection",
+      "text": "Inspection of assemblies during and after the production process"
+    },
+    {
+      "image": "../../assets/industries/electronics/case-3.webp",
+      "title": "RGB 2D Inspection",
+      "text": "Visual inspection using standard RGB 2D cameras"
+    }
+  ],
+  "casesTitle": null
+}

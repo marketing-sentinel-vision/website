@@ -27,11 +27,9 @@ const cols = items.length % 3 === 0 ? 'lg:grid-cols-3' : 'lg:grid-cols-4';
           )}
           <div class="p-6">
             {!isShot(h) && (
-              <span class="flex size-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600">
-                {h.image
-                  ? <Image src={h.image} alt="" width={64} class="size-7 object-contain" />
-                  : <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons[i % icons.length]} /></svg>}
-              </span>
+              h.image
+                ? <Image src={h.image} alt="" width={112} class="size-14 object-contain" />
+                : <span class="flex size-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons[i % icons.length]} /></svg></span>
             )}
             <h3 class:list={['text-lg font-semibold leading-snug', !isShot(h) && 'mt-5']}>{h.title}</h3>
             {h.text && <p class="mt-2 text-sm leading-relaxed text-muted">{h.text}</p>}

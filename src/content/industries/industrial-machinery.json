@@ -1,0 +1,107 @@
+{
+  "order": 1,
+  "eyebrow": "Industrial Machinery",
+  "title": "Machine Vision Solutions for Process Automation and Control",
+  "intro": [
+    "AI-powered machine vision solutions systems that ensure quality, enchance reliability and automate inspection across industrial machinery production lines."
+  ],
+  "seo": {
+    "title": "Machine Vision for Industrial Machinery | Sentinel Vision",
+    "description": "Machine vision solutions for industrial machinery, improving quality inspection, defect detection and automated production processes."
+  },
+  "heroImage": "../../assets/industries/industrial-machinery/hero.webp",
+  "benefitsTitle": "Benefits for Industrial Machinery Manufacturers",
+  "benefits": [
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_1.webp",
+      "title": "Improve Inspection Reliability",
+      "text": "Ensure consistent quality through accurate, automated inspection processes."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_2.webp",
+      "title": "Increase Production Efficiency",
+      "text": "Reduce cycle times and maximize overall manufacturing performance."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_3.webp",
+      "title": "Enhance Process Traceability",
+      "text": "Track every inspection with complete production and quality records."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_4.webp",
+      "title": "Optimize Manufacturing Performance",
+      "text": "Improve OEE while reducing downtime and operational costs."
+    }
+  ],
+  "featuresTitle": "Technical Features",
+  "features": [
+    {
+      "title": "Industrial Robustness and Reliability",
+      "text": "Built to operate under vibration, dust, oil, and variable lighting conditions."
+    },
+    {
+      "title": "Advanced Machine Vision and AI",
+      "text": "AI and deep learning algorithms for superior detection accuracy and fewer false rejects."
+    },
+    {
+      "title": "2D / 3D Measurement and Inspection",
+      "text": "Perform precise dimensional checks, geometry validation and volume measurement."
+    },
+    {
+      "title": "Easy Integration",
+      "text": "Seamlessly integrate with conveyors, robots, PLCs and MES systems."
+    },
+    {
+      "title": "Traceability and Reporting",
+      "text": "Comprehensive data logging and reporting for quality control and compliance."
+    }
+  ],
+  "applicationsTitle": "Applications in the Industrial Machinery",
+  "applications": [
+    {
+      "image": "../../assets/industries/industrial-machinery/app-1.webp",
+      "title": "Component Inspection"
+    },
+    {
+      "image": "../../assets/industries/industrial-machinery/app-2.webp",
+      "title": "Assembly Verification"
+    },
+    {
+      "image": "../../assets/industries/industrial-machinery/app-3.webp",
+      "title": "Dimension Measurement"
+    },
+    {
+      "image": "../../assets/industries/industrial-machinery/app-4.webp",
+      "title": "Surface Defect Detection"
+    },
+    {
+      "image": "../../assets/industries/industrial-machinery/app-5.webp",
+      "title": "Final Quality Inspection"
+    }
+  ],
+  "storyTitle": "Smarter Industrial Machinery",
+  "story": [
+    "As industrial machinery becomes more automated and connected, manufacturers need inspection systems that do more than identify defects. They need technologies that can support precise control, faster production cycles and reliable decision-making directly within the machine.",
+    "Sentinel Vision develops advanced machine vision solutions for machinery manufacturers and system integrators, combining 2D and 3D vision, artificial intelligence and real-time process monitoring. These systems can inspect dimensions and surfaces, verify component presence and positioning, guide robotic operations and validate critical assembly steps with high accuracy.",
+    "Designed for seamless integration with PLCs, industrial robots, MES and SCADA environments, our solutions help improve machine performance, reduce production errors and strengthen traceability across the entire process. From automated quality control and robot guidance to welding, sealing and assembly verification, Sentinel Vision enables OEMs and integrators to build more intelligent, flexible and efficient industrial equipment."
+  ],
+  "storyBullets": [],
+  "cases": [
+    {
+      "image": "../../assets/industries/industrial-machinery/case-1.webp",
+      "title": "Pick and Place Guidance",
+      "text": "Vision-guided robotic assistance for accurate pick and place of components in automated assembly lines"
+    },
+    {
+      "image": "../../assets/industries/industrial-machinery/case-2.webp",
+      "title": "Automated Quality Control",
+      "text": "Vision systems integrated in machines to inspect dimensions, surface defects and component presence in real time"
+    },
+    {
+      "image": "../../assets/industries/industrial-machinery/case-3.webp",
+      "title": "Process Monitoring and Validation",
+      "text": "Vision-based verification of critical process steps during the assembly of mechanical and electronic parts"
+    }
+  ],
+  "casesTitle": null
+}

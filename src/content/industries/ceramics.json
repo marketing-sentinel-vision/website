@@ -1,0 +1,105 @@
+{
+  "order": 7,
+  "eyebrow": "Ceramics",
+  "title": "Intelligent Vision For Ceramics Industry",
+  "intro": [
+    "Sentinel Vision combines Artificial Vision, AI and industrial automation to help ceramic manufacturers achieve superior product quality, consistent production and greater operational efficiency. Our intelligent inspection systems detect defects with precision, ensure process repeatability and support Industry 4.0 manufacturing through automated quality control and complete production traceability."
+  ],
+  "seo": {
+    "title": "Machine Vision for Ceramics | Sentinel Vision",
+    "description": "Machine vision solutions for the ceramics industry, ensuring quality inspection, surface defect detection and production automation."
+  },
+  "heroImage": "../../assets/industries/ceramics/hero.webp",
+  "benefitsTitle": "Benefits for Ceramic Manufacturers",
+  "benefits": [
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_1.webp",
+      "title": "Ensure Product Consistency",
+      "text": "Deliver uniform quality across every ceramic product and production batch."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_2.webp",
+      "title": "Reduce Waste & Rework",
+      "text": "Detect defects early to minimize scrap and production costs."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_3.webp",
+      "title": "Increase Production Efficiency",
+      "text": "Automate inspections for faster, more reliable manufacturing processes."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_4.webp",
+      "title": "Complete Quality Traceability",
+      "text": "Generate inspection records for audits, certifications and process control."
+    }
+  ],
+  "featuresTitle": "Our Technological Approach",
+  "features": [
+    {
+      "title": "Colour Classification",
+      "text": "Automatically identify shades, textures, granulation and visual inconsistencies."
+    },
+    {
+      "title": "Texture Inspection",
+      "text": "Detect surface irregularities that affect appearance and product consistency."
+    },
+    {
+      "title": "Dimensional Verification",
+      "text": "Measure shapes, dimensions, flatness and angles with high precision."
+    },
+    {
+      "title": "Structural Defect Detection",
+      "text": "Identify cracks, pores and micro-defects before final production stages."
+    },
+    {
+      "title": "Smart Production Integration",
+      "text": "Integrate seamlessly with production lines for continuous automated quality control."
+    }
+  ],
+  "applicationsTitle": "Applications in the Ceramic Industry",
+  "applications": [
+    {
+      "image": "../../assets/industries/ceramics/app-1.webp",
+      "title": "Surface Inspection"
+    },
+    {
+      "image": "../../assets/industries/ceramics/app-2.webp",
+      "title": "Colour & Texture Sorting"
+    },
+    {
+      "image": "../../assets/industries/ceramics/app-3.webp",
+      "title": "Geometry Validation"
+    },
+    {
+      "image": "../../assets/industries/ceramics/app-4.webp",
+      "title": "Tile Inspection"
+    },
+    {
+      "image": "../../assets/industries/ceramics/app-5.webp",
+      "title": "Tableware Inspection"
+    }
+  ],
+  "storyTitle": "Transforming Ceramic Manufacturing with Intelligent Inspection",
+  "story": [
+    "The ceramics industry relies on precision, consistency and efficient production to meet growing quality demands. Sentinel Vision delivers advanced machine vision solutions that automate the inspection of ceramic products throughout the manufacturing process, from shaping and glazing to final finishing. By combining high-resolution imaging, AI and real-time analysis, our systems help manufacturers identify defects earlier, optimize production performance, reduce waste and maintain consistent quality across every batch. With seamless integration into existing production lines, we enable smarter, more reliable and future-ready ceramic manufacturing."
+  ],
+  "storyBullets": [],
+  "cases": [
+    {
+      "image": "../../assets/industries/ceramics/case-1.webp",
+      "title": "Color & Texture Sorting",
+      "text": "Sorting of parts or products by surface color and texture variations"
+    },
+    {
+      "image": "../../assets/industries/ceramics/case-2.webp",
+      "title": "Geometry Validation",
+      "text": "Validation of geometry, dimensions and ceramic formats detection"
+    },
+    {
+      "image": "../../assets/industries/ceramics/case-3.webp",
+      "title": "Surface Inspection",
+      "text": "Detection of visual surface defects like scratches, cracks or missing material"
+    }
+  ],
+  "casesTitle": null
+}

@@ -90,7 +90,9 @@ The backend has not been chosen yet. Set `PUBLIC_CONTACT_FORM_ENDPOINT` (see `.e
 - [x] Homepage
 - [x] Solutions: hub, 6 category pages, 24 detail pages
 - [x] Software hub + Vision Core, KAI Maker, GUI Builder, HMI Statistics (`category: "software"` in `src/content/solutions/`)
-- [ ] Industries
-- [ ] About / Blog / Projects & ID
-- [ ] Contacts, legal pages
+- [x] Industries: hub + 10 pages (`src/content/industries/*.json`, also served at `/project/<slug>/`)
+- [x] About (`src/data/about.en.ts`) and Projects & ID (`src/data/rd-projects.ts`)
+- [ ] Blog, incl. the 4 R&D project posts linked from Projects & ID
+- [x] Contacts (offices in `src/data/offices.ts`, form shared with the homepage)
+- [ ] Legal pages (privacy, cookies, suppliers, ISO certificate)
 - [ ] PT / ES translations

@@ -1,0 +1,107 @@
+{
+  "order": 2,
+  "eyebrow": "Plastics",
+  "title": "Intelligent Vision for Plastics Industry",
+  "intro": [
+    "AI-powered machine vision systems that ensure quality, improve efficiency and drive innovation across plastics production lines."
+  ],
+  "seo": {
+    "title": "Machine Vision for Plastics | Sentinel Vision",
+    "description": "Machine vision solutions for the plastics industry, providing quality inspection, defect detection and automated production control."
+  },
+  "heroImage": "../../assets/industries/plastics/hero.webp",
+  "benefitsTitle": "Benefits for Plastics Manufacturers",
+  "benefits": [
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_1.webp",
+      "title": "Reduce Production Defects",
+      "text": "Automate inspections to minimize rejects and improve product quality."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_2.webp",
+      "title": "Increase Manufacturing Efficiency",
+      "text": "Boost OEE and optimize production with intelligent inspection systems."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_3.webp",
+      "title": "Fast Return on Investment",
+      "text": "Reduce rework and operational costs with rapid ROI."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_4.webp",
+      "title": "Flexible System Integration",
+      "text": "Connect seamlessly with existing machines and industrial communication protocols."
+    }
+  ],
+  "featuresTitle": "Technical Features",
+  "features": [
+    {
+      "title": "Industrial Robustness and Reliability",
+      "text": "Built to operate under vibration, lighting variations, and harsh environments."
+    },
+    {
+      "title": "Smart Lighting and Adapted Optics",
+      "text": "Optimized lighting and optics for reflective surfaces and complex finishes."
+    },
+    {
+      "title": "AI / Deep Learning Image Processing",
+      "text": "Advanced algorithms for superior detection accuracy and fewer false rejects."
+    },
+    {
+      "title": "Easy Integration",
+      "text": "Seamlessly integrate with existing production lines and Industry 4.0 systems."
+    },
+    {
+      "title": "Traceability and Reporting",
+      "text": "Comprehensive data logging and reporting for full process traceability."
+    }
+  ],
+  "applicationsTitle": "Aplications in Plastics Manufacturing",
+  "applications": [
+    {
+      "image": "../../assets/industries/plastics/app-1.webp",
+      "title": "Bottle & Container Inspection"
+    },
+    {
+      "image": "../../assets/industries/plastics/app-2.webp",
+      "title": "Cap & Closure Inspection"
+    },
+    {
+      "image": "../../assets/industries/plastics/app-3.webp",
+      "title": "Molded Part Inspection"
+    },
+    {
+      "image": "../../assets/industries/plastics/app-4.webp",
+      "title": "Perform Inspection"
+    },
+    {
+      "image": "../../assets/industries/plastics/app-5.webp",
+      "title": "Extursion Inspection"
+    }
+  ],
+  "storyTitle": "Smarter Plastic Manufacturing",
+  "story": [
+    "Plastic manufacturing demands consistent quality across every production stage, from injection and extrusion to finishing and final packaging. Maintaining dimensional accuracy, surface quality and process stability is essential to reduce waste, improve efficiency and deliver reliable products.",
+    "Sentinel Vision combines machine vision, artificial intelligence and advanced 2D and 3D inspection technologies to provide intelligent quality control solutions for plastic production. Our systems detect injection defects, dimensional variations, surface imperfections and contamination in real time, helping manufacturers identify issues before they impact downstream operations or final product quality.",
+    "With seamless integration into PLCs, SCADA and MES environments, our solutions deliver continuous process monitoring, complete production traceability and automated quality verification. Whether inspecting injected parts, extruded profiles, plastic packaging or complex molded components, Sentinel Vision helps manufacturers reduce scrap, increase productivity and build more efficient, data-driven production processes."
+  ],
+  "storyBullets": [],
+  "cases": [
+    {
+      "image": "../../assets/industries/plastics/case-1.webp",
+      "title": "Incomplete inspection on the conveyor system",
+      "text": "Detects unchecked parts on the conveyor to ensure 100% inspection."
+    },
+    {
+      "image": "../../assets/industries/plastics/case-2.webp",
+      "title": "Injection holes or joints detection",
+      "text": "Identifies holes and defective joints in the injection process."
+    },
+    {
+      "image": "../../assets/industries/plastics/case-3.webp",
+      "title": "Thermoplastic geometry inspection in injection process",
+      "text": "Checks thermoplastic geometry to prevent deformations and defects."
+    }
+  ],
+  "casesTitle": null
+}

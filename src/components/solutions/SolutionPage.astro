@@ -1,0 +1,84 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import Button from '@/components/ui/Button.astro';
+import Highlights from '@/components/solutions/Highlights.astro';
+import FeatureBlock from '@/components/solutions/FeatureBlock.astro';
+import Specs from '@/components/solutions/Specs.astro';
+import DatasheetDownload from '@/components/solutions/DatasheetDownload.astro';
+import VideoEmbed from '@/components/solutions/VideoEmbed.astro';
+import SolutionCard from '@/components/solutions/SolutionCard.astro';
+import { categoryByKey } from '@/data/solutions';
+import { softwareHub } from '@/data/software';
+import type { Solution } from '@/lib/solutions';
+
+interface Props { entry: Solution; all: Solution[] }
+/** Detail page for solutions and software (/project/<slug>/). */
+const { entry, all } = Astro.props;
+const d = entry.data;
+const isSoftware = d.category === 'software';
+// Software pages sit under /software/; everything else under /solutions/<category>/.
+const parent = d.category === 'software'
+  ? { title: softwareHub.title, path: softwareHub.path, crumbs: [] }
+  : (() => {
+      const c = categoryByKey[d.category];
+      return { title: c.title, path: c.path, crumbs: [{ label: 'Solutions', href: '/solutions/' }] };
+    })();
+const related = d.related
+  .map((slug) => all.find((e) => e.id === slug))
+  .filter((e): e is Solution => !!e);
+const description = d.seo.description ?? d.intro[0]?.slice(0, 155) ?? '';
+---
+<BaseLayout title={d.seo.title} description={description} headerOverlay ogImage={d.heroImage}>
+  <PageHero
+    title={d.title}
+    intro={d.intro}
+    subtitle={d.subtitle}
+    eyebrow={d.group ? `${parent.title} · ${d.group}` : parent.title}
+    breadcrumbs={[...parent.crumbs, { label: parent.title, href: parent.path }, { label: d.title }]}
+    image={d.heroImage}
+    imageAlt={d.title}
+    cutout={d.heroCutout}
+    wide={isSoftware}
+  >
+    <Button href="/contacts/" variant="light" size="lg" srContext={d.title}>Learn more</Button>
+    {d.datasheet && (
+      <a href="#datasheet" class="inline-flex items-center gap-2 rounded-full border border-white/40 px-7 py-3.5 font-display font-semibold text-white transition-colors hover:bg-white/10">
+        Datasheet
+        <svg class="size-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10.75 2.75a.75.75 0 0 0-1.5 0v8.61L6.3 8.24a.75.75 0 1 0-1.1 1.02l4.25 4.5a.75.75 0 0 0 1.1 0l4.25-4.5a.75.75 0 0 0-1.1-1.02l-2.95 3.12V2.75Z" /><path d="M3.5 12.75a.75.75 0 0 0-1.5 0v2.5A2.75 2.75 0 0 0 4.75 18h10.5A2.75 2.75 0 0 0 18 15.25v-2.5a.75.75 0 0 0-1.5 0v2.5c0 .69-.56 1.25-1.25 1.25H4.75c-.69 0-1.25-.56-1.25-1.25v-2.5Z" /></svg>
+      </a>
+    )}
+  </PageHero>
+
+  {d.highlights.length > 0 && <Highlights title={d.highlightsTitle} intro={d.highlightsIntro} items={d.highlights} />}
+
+  {d.blocks.map((b, i) => (
+    <FeatureBlock title={b.title} paragraphs={b.paragraphs} bullets={b.bullets} image={b.image} reverse={i % 2 === 1} tone={i % 2 === 1 ? 'surface' : 'white'} />
+  ))}
+
+  {d.specs.length > 0 && <Specs title={d.specsTitle} items={d.specs} />}
+
+  {(d.datasheet || d.video) && (
+    <section class="bg-white py-16 lg:py-24">
+      <div class:list={['container-page grid gap-8', d.datasheet && d.video ? 'lg:grid-cols-2' : 'max-w-4xl']}>
+        {d.datasheet && <DatasheetDownload href={d.datasheet} productTitle={d.title} />}
+        {d.video && <VideoEmbed id={d.video} title={d.title} />}
+      </div>
+    </section>
+  )}
+
+  {related.length > 0 && (
+    <section class="bg-surface py-16 lg:py-24" aria-labelledby="related-title">
+      <div class="container-page">
+        <h2 id="related-title" class="text-3xl font-bold tracking-tight sm:text-4xl">{isSoftware ? 'More Software Tools' : 'Related Products'}</h2>
+        <span aria-hidden="true" class="mt-5 block h-1 w-14 rounded-full bg-brand-500"></span>
+        <ul class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {related.map((r) => <li><SolutionCard item={r} /></li>)}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  <CtaBand />
+</BaseLayout>

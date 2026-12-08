@@ -1,0 +1,43 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { rdPage, rdProjects } from '@/data/rd-projects';
+import { about } from '@/data/about.en';
+import { getLangFromUrl, localizePath } from '@/i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+---
+<BaseLayout title={rdPage.seo.title} description={rdPage.seo.description} headerOverlay>
+  <PageHero
+    title={rdPage.title}
+    intro={[about.rd.text]}
+    breadcrumbs={[{ label: 'About', href: '/about-sentinel-vision/' }, { label: 'Projects & ID' }]}
+  />
+
+  <section class="bg-surface py-16 lg:py-24" aria-label="Co-financed projects">
+    <div class="container-page">
+      <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {rdProjects.map((p) => (
+          <li>
+            <article class="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-black/5 transition duration-300 hover:shadow-xl">
+              <div class="flex aspect-[16/9] items-center justify-center overflow-hidden border-b border-black/5 bg-white p-4">
+                <Image src={p.image} alt="" widths={[400, 640, 800]} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw" class="max-h-full w-full object-contain" />
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <p class="font-display text-xs font-semibold uppercase tracking-[0.18em] text-brand-700">{p.programme}</p>
+                <h2 class="mt-2 text-lg font-semibold leading-snug text-ink">
+                  {p.href ? <a href={localizePath(p.href, lang)} class="after:absolute after:inset-0">{p.title}</a> : p.title}
+                </h2>
+                {p.description && <p class="mt-2 flex-1 text-sm leading-relaxed text-muted">{p.description}</p>}
+              </div>
+            </article>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>

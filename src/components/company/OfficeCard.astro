@@ -1,0 +1,45 @@
+---
+import type { Office } from '@/data/offices';
+
+interface Props { office: Office; detailed?: boolean; headingLevel?: 'h2' | 'h3' }
+const { office, detailed = false, headingLevel: H = 'h3' } = Astro.props;
+const icon = {
+  pin: 'M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM19.5 10.5c0 7.14-7.5 11.25-7.5 11.25S4.5 17.64 4.5 10.5a7.5 7.5 0 1 1 15 0Z',
+  phone: 'M2.25 6.75c0 8.28 6.72 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.37c0-.52-.35-.97-.85-1.09l-4.42-1.1a1.13 1.13 0 0 0-1.17.42l-.97 1.29a1.13 1.13 0 0 1-1.21.38 12.04 12.04 0 0 1-7.14-7.14 1.13 1.13 0 0 1 .38-1.21l1.29-.97c.36-.27.52-.73.42-1.17l-1.1-4.42a1.13 1.13 0 0 0-1.09-.85H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z',
+  mail: 'M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.24a2.25 2.25 0 0 1-1.07 1.92l-7.5 4.61a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.92V6.75',
+};
+---
+<article class="flex h-full flex-col rounded-2xl bg-white p-6 shadow-sm ring-1 ring-black/5 sm:p-8">
+  <p class="font-display text-xs font-semibold uppercase tracking-[0.18em] text-brand-700">{office.role}</p>
+  <H class="mt-2 text-2xl font-bold">{office.name}</H>
+  <dl class="mt-6 flex-1 space-y-5 text-sm">
+    <div class="flex gap-3">
+      <dt><span class="sr-only">Phone</span><svg class="mt-0.5 size-5 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d={icon.phone} /></svg></dt>
+      <dd>
+        <a href={`tel:${office.phone.tel}`} class="font-display text-base font-semibold text-ink hover:text-brand-700">{office.phone.display}</a>
+        {office.phone.note && <span class="block text-xs text-muted">{office.phone.note}</span>}
+      </dd>
+    </div>
+    {detailed && (
+      <div class="flex gap-3">
+        <dt><span class="sr-only">Email</span><svg class="mt-0.5 size-5 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d={icon.mail} /></svg></dt>
+        <dd class="space-y-2">
+          {office.emails.map((e) => (
+            <p><span class="block text-xs text-muted">{e.label}</span><a href={`mailto:${e.address}`} class="font-semibold text-ink [overflow-wrap:anywhere] hover:text-brand-700">{e.address}</a></p>
+          ))}
+        </dd>
+      </div>
+    )}
+    <div class="flex gap-3">
+      <dt><span class="sr-only">Address</span><svg class="mt-0.5 size-5 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d={icon.pin} /></svg></dt>
+      <dd class="text-muted">
+        {office.company && <span class="block font-semibold text-ink">{office.company}</span>}
+        {office.address.map((line) => <span class="block">{line}</span>)}
+      </dd>
+    </div>
+  </dl>
+  <a href={office.map} target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-1.5 font-display text-sm font-semibold text-brand-700 hover:text-brand-800">
+    Visit<span class="sr-only"> our {office.name} office on Google Maps (opens in a new tab)</span>
+    <svg class="size-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.25 5.5a.75.75 0 0 0-.75.75v8.5c0 .41.34.75.75.75h8.5a.75.75 0 0 0 .75-.75v-4a.75.75 0 0 1 1.5 0v4A2.25 2.25 0 0 1 12.75 17h-8.5A2.25 2.25 0 0 1 2 14.75v-8.5A2.25 2.25 0 0 1 4.25 4h5a.75.75 0 0 1 0 1.5h-5Zm7.25-.75a.75.75 0 0 1 .75-.75h3.5a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0V6.56l-5.22 5.22a.75.75 0 1 1-1.06-1.06l5.22-5.22h-1.69a.75.75 0 0 1-.75-.75Z" clip-rule="evenodd" /></svg>
+  </a>
+</article>

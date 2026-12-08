@@ -1,0 +1,107 @@
+{
+  "order": 0,
+  "eyebrow": "Automotive",
+  "title": "Intelligent Vision for Automotive Manufacturing",
+  "intro": [
+    "AI-powered machine vision solutions that ensure reliable quality control, precise measurements, and complete production traceability."
+  ],
+  "seo": {
+    "title": "Automotive Machine Vision Solutions | Sentinel Vision",
+    "description": "Machine vision solutions for the automotive industry, delivering quality inspection, defect detection and automated production control."
+  },
+  "heroImage": "../../assets/industries/automotive/hero.webp",
+  "benefitsTitle": "Benefits for Automotive Manufacturers",
+  "benefits": [
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_1.webp",
+      "title": "Reduces Defects and Waste",
+      "text": "Detect defects early and ensure only perfect parts move forward."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_2.webp",
+      "title": "Increase Efficiency and Productivity",
+      "text": "Automate inspection processes and improve throughput."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_3.webp",
+      "title": "Traceability and Compliance",
+      "text": "Maintain full traceability and meet industry standards with ease."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_4.webp",
+      "title": "Data-Driven Improvement",
+      "text": "Use data and analytics to continuously improve quality and performance."
+    }
+  ],
+  "featuresTitle": "Technical Features",
+  "features": [
+    {
+      "title": "Industrial Robustness and Reliability",
+      "text": "Built to operate under vibration, lighting variations, and harsh environments."
+    },
+    {
+      "title": "Smart Lighting and Adapted Optics",
+      "text": "Optimized lighting and optics for reflective surfaces and complex finishes."
+    },
+    {
+      "title": "AI / Deep Learning Image Processing",
+      "text": "Advanced algorithms for superior detection accuracy and fewer false rejects."
+    },
+    {
+      "title": "Easy Integration",
+      "text": "Seamlessly integrate with existing production lines and Industry 4.0 systems."
+    },
+    {
+      "title": "Traceability and Reporting",
+      "text": "Comprehensive data logging and reporting for full process traceability."
+    }
+  ],
+  "applicationsTitle": "Applications in the Automotive Industry",
+  "applications": [
+    {
+      "image": "../../assets/industries/automotive/app-1.webp",
+      "title": "Body Inspection"
+    },
+    {
+      "image": "../../assets/industries/automotive/app-2.webp",
+      "title": "Interior & Trim Inspection"
+    },
+    {
+      "image": "../../assets/industries/automotive/app-3.webp",
+      "title": "Lighting Systems Inspection"
+    },
+    {
+      "image": "../../assets/industries/automotive/app-4.webp",
+      "title": "Powertrain Inspection"
+    },
+    {
+      "image": "../../assets/industries/automotive/app-5.webp",
+      "title": "Final Assembly Inspection"
+    }
+  ],
+  "storyTitle": "Driving Smarter Automotive Manufacturing",
+  "story": [
+    "As automotive manufacturing continues to evolve, quality inspection is no longer just about detecting defects, it is about creating smarter, more connected production processes.",
+    "Sentinel Vision combines Artificial Vision, AI, and Automated Optical Inspection (AOI) technologies to deliver intelligent inspection systems that improve product quality, optimize manufacturing performance, and provide complete production traceability. By transforming inspection data into actionable insights, manufacturers can reduce waste, increase efficiency, and support continuous improvement across every stage of production.",
+    "Whether inspecting body structures, lighting systems, powertrain components, or final assemblies, our solutions help manufacturers meet the highest industry standards while accelerating their Industry 4.0 journey."
+  ],
+  "storyBullets": [],
+  "cases": [
+    {
+      "image": "../../assets/industries/automotive/case-1.webp",
+      "title": "Adhesive Bead Inspection",
+      "text": "Real-time inspection of adhesive dispensing to ensure continuity, width, and position accuracy."
+    },
+    {
+      "image": "../../assets/industries/automotive/case-2.webp",
+      "title": "Tire marking inspection",
+      "text": "Detection and verification of dots, marks and barcodes on tire sidewalls for traceability and quality control."
+    },
+    {
+      "image": "../../assets/industries/automotive/case-3.webp",
+      "title": "Welding inspection",
+      "text": "Detection and validation of welding seams on metal components to ensure structural integrity."
+    }
+  ],
+  "casesTitle": null
+}

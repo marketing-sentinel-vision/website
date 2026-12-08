@@ -1,0 +1,102 @@
+{
+  "order": 8,
+  "eyebrow": "Cosmetics & Personal Care",
+  "title": "Intelligent Vision for Cosmetics & Personal Care",
+  "intro": [
+    "Sentinel Vision combines Artificial Vision, AI and industrial automation to help cosmetics and personal care manufacturers ensure superior product quality, packaging accuracy and complete production traceability. Our intelligent inspection systems detect defects, verify labeling and packaging integrity, and optimize manufacturing processes to deliver consistent quality, regulatory compliance and Industry 4.0-ready production."
+  ],
+  "seo": {
+    "title": "Machine Vision for Cosmetics | Sentinel Vision",
+    "description": "Machine vision solutions for the cosmetics industry, ensuring quality inspection, packaging verification and automated production control."
+  },
+  "heroImage": "../../assets/industries/cosmetics-personal-care/hero.webp",
+  "benefitsTitle": "Benefits for Cosmetic & Personal Care Manufacturers",
+  "benefits": [
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_1.webp",
+      "title": "Ensure Premium Quality",
+      "text": "Deliver consistent product appearance across every batch and production run."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_2.webp",
+      "title": "Reduce Waste & Rework",
+      "text": "Detect defects early to minimize rejects and production costs."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_3.webp",
+      "title": "Complete Product Traceability",
+      "text": "Track every product with automated inspection and quality records."
+    },
+    {
+      "icon": "../../assets/industries/_shared/auto_icon_4.webp",
+      "title": "Increase Manufacturing Efficiency",
+      "text": "Automate inspections for faster, smarter and more reliable production."
+    }
+  ],
+  "featuresTitle": "How Our Technology Works",
+  "features": [
+    {
+      "title": "Visual Product Inspection",
+      "text": "Detect packaging defects, scratches, bubbles and sealing issues automatically."
+    },
+    {
+      "title": "Label & Code Verification",
+      "text": "Verify labels, barcodes, QR codes and batch information accurately."
+    },
+    {
+      "title": "Complete Product Traceability",
+      "text": "Track every unit with integrated inspection and production records."
+    },
+    {
+      "title": "Production Line Integration",
+      "text": "Connect seamlessly with filling, labeling and packaging equipment."
+    },
+    {
+      "title": "Regulatory Compliance",
+      "text": "Support quality standards with automated documentation and inspection reporting."
+    }
+  ],
+  "applicationsTitle": "Applications in Cosmetics & Personal Care Manufacturing",
+  "applications": [
+    {
+      "image": "../../assets/industries/cosmetics-personal-care/app-1.webp",
+      "title": "Fill Level Inspection"
+    },
+    {
+      "image": "../../assets/industries/cosmetics-personal-care/app-2.webp",
+      "title": "Cap & Closure Inspection"
+    },
+    {
+      "image": "../../assets/industries/cosmetics-personal-care/app-3.webp",
+      "title": "Label & Print Inspection"
+    },
+    {
+      "image": "../../assets/industries/cosmetics-personal-care/app-4.webp",
+      "title": "Color & Surface Inspection"
+    },
+    {
+      "image": "../../assets/industries/cosmetics-personal-care/app-5.webp",
+      "title": "Assembly & Component Inspection"
+    }
+  ],
+  "storyTitle": "The importance of operating in this sector",
+  "story": [
+    "Cosmetic and personal care products come in a wide variety of packaging types, formats, materials, and finishes, including glass or plastic bottles, metal or polymer lids, printed labels, safety seals, and dispensing mechanisms with batch and date codes. To ensure product safety and efficacy, as well as compliance with market standards, it is essential to comply with regulations such as Regulation (EC) No. 1223/2009 and best practices such as ISO 22716.",
+    "Defects such as misapplied caps, misaligned labels, incorrect fill levels, faulty seals, contamination and unreadable code printing can compromise product performance, brand perception and regulatory compliance.",
+    "Therefore, machine vision technology is essential for inspecting 100% of units, automating control and recording every item to ensure high-quality standards."
+  ],
+  "storyBullets": [],
+  "cases": [
+    {
+      "image": "../../assets/industries/cosmetics-personal-care/case-1.webp",
+      "title": "Bottle Filling Level",
+      "text": "Detection of liquid level in bottles for underfill/overfill control"
+    },
+    {
+      "image": "../../assets/industries/cosmetics-personal-care/case-2.webp",
+      "title": "Transparent Parts Inspection",
+      "text": "Detection of defects or contamination in transparent or translucent parts"
+    }
+  ],
+  "casesTitle": null
+}
