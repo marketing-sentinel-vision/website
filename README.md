@@ -2,6 +2,10 @@
 
 New website for [sentinel-vision.com](https://sentinel-vision.com), rebuilt from the WordPress/Divi site with **Astro** and **Tailwind CSS v4**.
 
+## Work In Progress
+
+This website is still a draft and a preview.
+
 ## Getting started
 
 ```sh
