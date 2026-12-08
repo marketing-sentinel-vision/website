@@ -1,0 +1,74 @@
+---
+import { languages, publishedLangs, type Lang } from '@/i18n/ui';
+import { getLangFromUrl, useTranslations } from '@/i18n/utils';
+
+interface Props {
+  variant?: 'desktop' | 'mobile';
+}
+const { variant = 'desktop' } = Astro.props;
+const current = getLangFromUrl(Astro.url);
+const t = useTranslations(current);
+
+// Swap the locale prefix on the current path.
+const basePath = Astro.url.pathname.replace(/^\/(pt|es)(?=\/|$)/, '') || '/';
+const hrefFor = (lang: Lang) => (lang === 'en' ? basePath : `/${lang}${basePath}`);
+const entries = (Object.keys(languages) as Lang[]).map((code) => ({
+  code,
+  ...languages[code],
+  available: publishedLangs.includes(code),
+}));
+---
+{variant === 'desktop' ? (
+  <div class="group/lang relative">
+    <button
+      type="button"
+      class="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold transition-colors hover:text-brand-400"
+      aria-haspopup="true"
+      aria-label={t('nav.language')}
+    >
+      <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+      </svg>
+      {languages[current].short}
+    </button>
+    <ul class="invisible absolute right-0 top-full z-50 mt-1 w-44 translate-y-1 rounded-xl border border-black/5 bg-white p-1.5 text-ink opacity-0 shadow-xl transition-all duration-150 group-hover/lang:visible group-hover/lang:translate-y-0 group-hover/lang:opacity-100 group-focus-within/lang:visible group-focus-within/lang:translate-y-0 group-focus-within/lang:opacity-100">
+      {entries.map((l) => (
+        <li>
+          {l.available ? (
+            <a
+              href={hrefFor(l.code)}
+              lang={l.code}
+              aria-current={l.code === current ? 'true' : undefined}
+              class:list={['flex items-center justify-between rounded-lg px-3 py-2 text-sm hover:bg-brand-50', l.code === current && 'font-semibold text-brand-700']}
+            >
+              {l.label}<span class="text-xs text-muted">{l.short}</span>
+            </a>
+          ) : (
+            <span class="flex cursor-not-allowed items-center justify-between rounded-lg px-3 py-2 text-sm text-muted/60" aria-disabled="true" lang={l.code}>
+              {l.label}<span class="text-[10px] uppercase tracking-wide">Soon</span>
+            </span>
+          )}
+        </li>
+      ))}
+    </ul>
+  </div>
+) : (
+  <div class="flex gap-2" role="group" aria-label={t('nav.language')}>
+    {entries.map((l) =>
+      l.available ? (
+        <a
+          href={hrefFor(l.code)}
+          lang={l.code}
+          aria-current={l.code === current ? 'true' : undefined}
+          class:list={['rounded-full border px-3 py-1.5 text-xs font-semibold', l.code === current ? 'border-brand-500 bg-brand-500 text-white' : 'border-black/10 text-ink']}
+        >
+          {l.short}
+        </a>
+      ) : (
+        <span class="rounded-full border border-black/5 px-3 py-1.5 text-xs font-semibold text-muted/50" aria-disabled="true" title="Coming soon">
+          {l.short}
+        </span>
+      ),
+    )}
+  </div>
+)}

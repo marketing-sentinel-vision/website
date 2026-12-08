@@ -1,0 +1,37 @@
+---
+import { Image } from 'astro:assets';
+import SectionHeading from '@/components/ui/SectionHeading.astro';
+import type { Tile } from '@/data/home.en';
+
+interface Props {
+  id: string;
+  title: string;
+  items: Tile[];
+  eyebrow?: string;
+  class?: string;
+}
+const { id, title, items, eyebrow, class: className } = Astro.props;
+---
+<section class:list={['py-20 lg:py-28', className]} aria-labelledby={id}>
+  <div class="container-page">
+    <SectionHeading id={id} title={title} eyebrow={eyebrow} />
+    <ul class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {items.map((item) => (
+        <li class="group relative aspect-video overflow-hidden rounded-2xl bg-ink shadow-sm">
+          <Image
+            src={item.image}
+            alt=""
+            widths={[480, 720, 960]}
+            sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+            class="size-full object-cover transition-transform duration-700 group-hover:scale-105"
+          />
+          <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/20 to-transparent"></div>
+          <h3 class="absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 p-5 text-lg font-semibold text-white">
+            {item.href ? <a href={item.href} class="after:absolute after:inset-0">{item.title}</a> : item.title}
+            <span aria-hidden="true" class="h-0.5 w-8 rounded-full bg-brand-400 transition-all duration-300 group-hover:w-12"></span>
+          </h3>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

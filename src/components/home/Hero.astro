@@ -1,0 +1,40 @@
+---
+import { Image } from 'astro:assets';
+import Button from '@/components/ui/Button.astro';
+import type { HomeContent } from '@/data/home.en';
+
+interface Props { content: HomeContent['hero'] }
+const { content } = Astro.props;
+---
+<section class="relative isolate overflow-hidden bg-brand-950 text-white">
+  <!-- Background: gradient + subtle inspection grid -->
+  <div aria-hidden="true" class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_70%_40%,var(--color-brand-600)_0%,var(--color-brand-900)_45%,var(--color-brand-950)_100%)]"></div>
+  <div aria-hidden="true" class="absolute inset-0 -z-10 opacity-[0.12] [background-image:linear-gradient(to_right,white_1px,transparent_1px),linear-gradient(to_bottom,white_1px,transparent_1px)] [background-size:56px_56px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]"></div>
+
+  <div class="container-page grid items-center gap-10 pb-16 pt-32 lg:min-h-[88vh] lg:grid-cols-12 lg:gap-6 lg:pb-20 lg:pt-28">
+    <div class="lg:col-span-6">
+      <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 font-display text-xs font-semibold uppercase tracking-[0.18em] text-brand-200">
+        <span class="size-1.5 rounded-full bg-brand-300"></span>
+        {content.eyebrow}
+      </p>
+      <h1 class="text-4xl font-bold leading-[1.1] tracking-tight text-white sm:text-5xl xl:text-[3.5rem]">
+        {content.title}
+      </h1>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <Button href={content.cta.href} size="lg" variant="light" srContext="contact Sentinel Vision">{content.cta.label}</Button>
+      </div>
+    </div>
+    <div class="relative lg:col-span-6">
+      <div aria-hidden="true" class="absolute inset-x-10 bottom-4 h-10 rounded-[100%] bg-black/40 blur-2xl"></div>
+      <Image
+        src={content.image}
+        alt={content.imageAlt}
+        widths={[640, 960, 1280, 1672]}
+        sizes="(min-width: 1024px) 50vw, 100vw"
+        loading="eager"
+        fetchpriority="high"
+        class="relative w-full drop-shadow-2xl"
+      />
+    </div>
+  </div>
+</section>

@@ -1,0 +1,41 @@
+---
+import { Image } from 'astro:assets';
+import Button from '@/components/ui/Button.astro';
+import type { SplitSection } from '@/data/home.en';
+
+interface Props {
+  id: string;
+  content: SplitSection;
+  reverse?: boolean;
+  tone?: 'white' | 'surface' | 'dark';
+}
+const { id, content, reverse = false, tone = 'white' } = Astro.props;
+const dark = tone === 'dark';
+---
+<section
+  class:list={['py-20 lg:py-28', { 'bg-white': tone === 'white', 'bg-surface': tone === 'surface', 'bg-ink text-white/75': dark }]}
+  aria-labelledby={id}
+>
+  <div class="container-page grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+    <div class:list={[reverse && 'lg:order-2']}>
+      <h2 id={id} class:list={['text-3xl font-bold tracking-tight sm:text-4xl', dark && 'text-white']}>{content.title}</h2>
+      <span aria-hidden="true" class="mt-5 block h-1 w-14 rounded-full bg-brand-500"></span>
+      <div class:list={['mt-8 space-y-5 text-[1.05rem] leading-relaxed', !dark && 'text-muted']}>
+        {content.paragraphs.map((p) => <p>{p}</p>)}
+      </div>
+      <div class="mt-10">
+        <Button href={content.cta.href} variant={dark ? 'light' : 'primary'} srContext={content.title}>{content.cta.label}</Button>
+      </div>
+    </div>
+    <div class:list={['relative', reverse && 'lg:order-1']}>
+      <div aria-hidden="true" class:list={['absolute -inset-3 rounded-[2rem] sm:-inset-4', dark ? 'bg-brand-500/15' : 'bg-brand-50']}></div>
+      <Image
+        src={content.image}
+        alt={content.imageAlt}
+        widths={[480, 800, 1200]}
+        sizes="(min-width: 1024px) 45vw, 100vw"
+        class="relative aspect-[4/3] w-full rounded-3xl object-cover shadow-xl"
+      />
+    </div>
+  </div>
+</section>

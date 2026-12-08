@@ -1,0 +1,59 @@
+---
+import '@/styles/global.css';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import { getImage } from 'astro:assets';
+import ogDefault from '@/assets/images/brand/logo.png';
+import { getLangFromUrl } from '@/i18n/utils';
+import { publishedLangs } from '@/i18n/ui';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Transparent header over a dark hero. */
+  headerOverlay?: boolean;
+  ogImage?: ImageMetadata;
+}
+
+const { title, description, headerOverlay = false, ogImage = ogDefault } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const og = await getImage({ src: ogImage, width: 1200, format: 'png' });
+const ogLocale = { en: 'en_US', pt: 'pt_PT', es: 'es_ES' }[lang];
+const basePath = Astro.url.pathname.replace(/^\/(pt|es)(?=\/|$)/, '') || '/';
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {publishedLangs.length > 1 && publishedLangs.map((l) => (
+      <link rel="alternate" hreflang={l} href={new URL(l === 'en' ? basePath : `/${l}${basePath}`, Astro.site)} />
+    ))}
+
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#00968f" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={ogLocale} />
+    <meta property="og:site_name" content="Sentinel Vision | Industrial Artificial Vision" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL(og.src, Astro.site)} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="min-h-dvh">
+    <a href="#main" class="sr-only z-[100] rounded-md bg-white px-4 py-2 text-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to content</a>
+    <Header overlay={headerOverlay} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

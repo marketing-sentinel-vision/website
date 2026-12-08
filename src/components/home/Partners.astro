@@ -1,0 +1,20 @@
+---
+import { Image } from 'astro:assets';
+import SectionHeading from '@/components/ui/SectionHeading.astro';
+import type { HomeContent } from '@/data/home.en';
+
+interface Props { content: HomeContent['partners'] }
+const { content } = Astro.props;
+---
+<section class="bg-white py-20 lg:py-24" aria-labelledby="partners-title">
+  <div class="container-page">
+    <SectionHeading id="partners-title" title={content.title} />
+    <ul class="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-6 sm:grid-cols-3">
+      {content.logos.map((logo) => (
+        <li class="flex h-32 items-center justify-center rounded-2xl bg-white p-6 ring-1 ring-black/5 transition-shadow hover:shadow-lg">
+          <Image src={logo.image} alt={logo.name} height={120} class="max-h-20 w-auto object-contain" />
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,38 @@
+---
+import { Image } from 'astro:assets';
+import Button from '@/components/ui/Button.astro';
+import SectionHeading from '@/components/ui/SectionHeading.astro';
+import type { HomeContent } from '@/data/home.en';
+
+interface Props { content: HomeContent['software'] }
+const { content } = Astro.props;
+---
+<section class="bg-surface py-20 lg:py-28" aria-labelledby="software-title">
+  <div class="container-page">
+    <SectionHeading id="software-title" title={content.title} />
+    <div class="mt-14 grid gap-8 lg:grid-cols-2">
+      {content.products.map((p) => (
+        <article class="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-black/5 transition-shadow duration-300 hover:shadow-xl">
+          <div class="relative overflow-hidden bg-ink p-6 pb-0 sm:p-8 sm:pb-0">
+            <div aria-hidden="true" class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,var(--color-brand-800),transparent_70%)]"></div>
+            <Image
+              src={p.image}
+              alt={p.imageAlt}
+              widths={[480, 800, 1200]}
+              sizes="(min-width: 1024px) 40vw, 90vw"
+              class="relative w-full transition-transform duration-500 group-hover:-translate-y-1"
+            />
+          </div>
+          <div class="flex flex-1 flex-col p-8 sm:p-10">
+            <h3 class="sr-only">{p.name}</h3>
+            <Image src={p.logo} alt={p.name} height={36} class="h-8 w-auto self-start sm:h-9" />
+            <p class="mt-6 flex-1 leading-relaxed text-muted">{p.description}</p>
+            <div class="mt-8">
+              <Button href={p.cta.href} variant="outline" srContext={p.name}>{p.cta.label}</Button>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

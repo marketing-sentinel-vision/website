@@ -1,0 +1,29 @@
+---
+import { Image } from 'astro:assets';
+import SectionHeading from '@/components/ui/SectionHeading.astro';
+import type { HomeContent } from '@/data/home.en';
+import { getLangFromUrl, localizePath } from '@/i18n/utils';
+
+interface Props { content: HomeContent['industries'] }
+const { content } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+---
+<section class="relative isolate overflow-hidden bg-brand-800 py-20 text-white lg:py-28" aria-labelledby="industries-title">
+  <div aria-hidden="true" class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_left,var(--color-brand-600),transparent_60%),radial-gradient(ellipse_at_bottom_right,var(--color-brand-950),transparent_60%)]"></div>
+  <div class="container-page">
+    <SectionHeading id="industries-title" title={content.title} tone="light" />
+    <ul class="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+      {content.items.map((item) => (
+        <li class="group relative rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm transition-colors duration-300 hover:border-brand-300/50 hover:bg-white/10">
+          <div class="flex size-14 items-center justify-center rounded-xl bg-brand-500/30 ring-1 ring-white/10">
+            <Image src={item.icon} alt="" width={68} class="h-7 w-auto" />
+          </div>
+          <h3 class="mt-5 text-base font-semibold leading-snug text-white">
+            <a href={localizePath(item.href, lang)} class="after:absolute after:inset-0">{item.title}</a>
+          </h3>
+          <p class="mt-2 text-sm leading-relaxed text-white/70">{item.text}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

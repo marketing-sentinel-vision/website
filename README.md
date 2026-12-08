@@ -1,0 +1,73 @@
+# Sentinel Vision — Website
+
+New website for [sentinel-vision.com](https://sentinel-vision.com), rebuilt from the WordPress/Divi site with **Astro** and **Tailwind CSS v4**.
+
+## Getting started
+
+```sh
+npm install
+npm run dev       # http://localhost:4321
+npm run build     # type-check (astro check) + static build to dist/
+npm run preview   # serve the production build
+```
+
+Requires Node 22+.
+
+## Project structure
+
+```
+src/
+  layouts/BaseLayout.astro    # <head>, SEO/OG meta, header + footer
+  components/
+    Header.astro              # sticky header, mega menu, mobile drawer
+    Footer.astro              # contacts, socials, certifications, legal links
+    LanguageSwitcher.astro
+    ui/                       # Button, SectionHeading
+    home/                     # homepage sections
+  data/
+    navigation.ts             # menu tree, phone numbers, socials, legal links
+    home.en.ts                # all homepage copy + image imports (English)
+  i18n/
+    ui.ts                     # UI strings per language + published languages
+    utils.ts                  # getLangFromUrl, useTranslations, localizePath
+  assets/images/              # source images (optimized at build time by astro:assets)
+  styles/global.css           # Tailwind theme tokens (brand colours, fonts)
+public/                       # favicons, video, PDFs, robots.txt
+```
+
+## Brand tokens
+
+Defined in `src/styles/global.css` (`@theme`):
+
+- `brand-*` — teal scale around `#00968f` (`brand-500`). Use `brand-600` for filled buttons with white text (AA contrast).
+- `ink`, `ink-soft`, `muted`, `surface` — neutrals.
+- `font-display` (Montserrat) for headings, `font-sans` (Open Sans) for body. Fonts are self-hosted via Fontsource.
+
+## Languages
+
+URLs follow the current site: English at `/`, Portuguese at `/pt/`, Spanish at `/es/` (Astro i18n, `prefixDefaultLocale: false`).
+
+Only English is published for now. To add a language:
+
+1. Fill in the strings for it in `src/i18n/ui.ts`. Missing keys fall back to English.
+2. Copy `src/data/home.en.ts` to `home.pt.ts` and translate it.
+3. Create `src/pages/pt/index.astro` that renders the homepage with the PT data.
+4. Add the code to `publishedLangs` in `src/i18n/ui.ts`. This enables it in the switcher and adds `hreflang` tags.
+
+## Adding pages
+
+Internal links already point at the current site's paths (`/solutions/`, `/project/vision-core/`, …). They will 404 locally until those pages are migrated. Create the page at the same path under `src/pages/` and wrap it in `BaseLayout`.
+
+## Contact form
+
+The backend has not been chosen yet. Set `PUBLIC_CONTACT_FORM_ENDPOINT` (see `.env.example`) to a URL that accepts `POST` form data. Without it, the form validates but shows a "not connected yet" message.
+
+## Migration status
+
+- [x] Homepage
+- [ ] Solutions (products, applications, technology, equipments, Cognex, humanoids)
+- [ ] Software (Vision Core, KAI Maker, GUI Builder, HMI Statistics)
+- [ ] Industries
+- [ ] About / Blog / Projects & ID
+- [ ] Contacts, legal pages
+- [ ] PT / ES translations

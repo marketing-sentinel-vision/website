@@ -1,0 +1,29 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/home/Hero.astro';
+import SoftwareTools from '@/components/home/SoftwareTools.astro';
+import AiSolutions from '@/components/home/AiSolutions.astro';
+import Customers from '@/components/home/Customers.astro';
+import TileGrid from '@/components/home/TileGrid.astro';
+import SplitSection from '@/components/home/SplitSection.astro';
+import Industries from '@/components/home/Industries.astro';
+import ContactForm from '@/components/home/ContactForm.astro';
+import Testimonials from '@/components/home/Testimonials.astro';
+import Partners from '@/components/home/Partners.astro';
+import { home } from '@/data/home.en';
+---
+<BaseLayout title={home.meta.title} description={home.meta.description} headerOverlay>
+  <Hero content={home.hero} />
+  <SoftwareTools content={home.software} />
+  <AiSolutions content={home.ai} />
+  <Customers content={home.customers} />
+  <TileGrid id="applications-title" title={home.applications.title} items={home.applications.items} class="bg-white" />
+  <TileGrid id="technologies-title" title={home.technologies.title} items={home.technologies.items} class="bg-surface" />
+  <SplitSection id="custom-solutions-title" content={home.customSolutions} />
+  <SplitSection id="custom-projects-title" content={home.customProjects} reverse tone="surface" />
+  <SplitSection id="future-title" content={home.future} tone="dark" />
+  <Industries content={home.industries} />
+  <ContactForm content={home.contact} />
+  <Testimonials content={home.testimonials} />
+  <Partners content={home.partners} />
+</BaseLayout>

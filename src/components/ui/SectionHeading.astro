@@ -1,0 +1,26 @@
+---
+interface Props {
+  title: string;
+  eyebrow?: string;
+  align?: 'left' | 'center';
+  tone?: 'dark' | 'light';
+  as?: 'h1' | 'h2' | 'h3';
+  id?: string;
+  class?: string;
+}
+const { title, eyebrow, align = 'center', tone = 'dark', as: Tag = 'h2', id, class: className } = Astro.props;
+---
+<div class:list={[align === 'center' ? 'mx-auto text-center' : 'text-left', 'max-w-3xl', className]}>
+  {eyebrow && (
+    <p class:list={['mb-3 font-display text-xs font-semibold uppercase tracking-[0.2em]', tone === 'light' ? 'text-brand-200' : 'text-brand-600']}>
+      {eyebrow}
+    </p>
+  )}
+  <Tag id={id} class:list={['text-3xl font-bold tracking-tight sm:text-4xl', tone === 'light' ? 'text-white' : 'text-ink']}>
+    {title}
+  </Tag>
+  <span
+    aria-hidden="true"
+    class:list={['mt-5 block h-1 w-14 rounded-full bg-brand-500', align === 'center' && 'mx-auto']}
+  ></span>
+</div>

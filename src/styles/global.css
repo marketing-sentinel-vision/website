@@ -1,0 +1,63 @@
+@import '@fontsource-variable/montserrat';
+@import '@fontsource-variable/open-sans';
+@import 'tailwindcss';
+
+@theme {
+  /* Brand — teal #00968f is the primary colour from the current site */
+  --color-brand-50: #e8f6f5;
+  --color-brand-100: #c6ebe8;
+  --color-brand-200: #93d8d3;
+  --color-brand-300: #57c0b9;
+  --color-brand-400: #1fa9a1;
+  --color-brand-500: #00968f;
+  --color-brand-600: #007f79;
+  --color-brand-700: #006661;
+  --color-brand-800: #04504c;
+  --color-brand-900: #063f3c;
+  --color-brand-950: #032625;
+
+  /* Neutrals */
+  --color-ink: #0d1817;
+  --color-ink-soft: #313131;
+  --color-muted: #4e4e4e;
+  --color-surface: #f3f5f5;
+
+  --font-sans: 'Open Sans Variable', 'Open Sans', system-ui, sans-serif;
+  --font-display: 'Montserrat Variable', 'Montserrat', system-ui, sans-serif;
+
+  --animate-marquee: marquee 40s linear infinite;
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-white font-sans text-ink-soft;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-ink;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-500;
+  }
+}
+
+@utility container-page {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

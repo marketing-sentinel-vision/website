@@ -1,0 +1,186 @@
+---
+import { Image } from 'astro:assets';
+import logo from '@/assets/images/brand/logo.png';
+import logoWhite from '@/assets/images/brand/logo-white.png';
+import { mainNav } from '@/data/navigation';
+import { getLangFromUrl, localizePath, useTranslations } from '@/i18n/utils';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+
+interface Props {
+  /** Start transparent with white text (for pages with a dark hero). */
+  overlay?: boolean;
+}
+const { overlay = false } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const l = (href?: string) => (href ? localizePath(href, lang) : undefined);
+---
+<header
+  id="site-header"
+  data-overlay={overlay ? 'true' : 'false'}
+  class="group/header fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,color] duration-300"
+>
+  <div class="container-page flex h-18 items-center justify-between gap-6 lg:h-20">
+    <a href={l('/')} class="relative block h-9 w-[146px] shrink-0 lg:h-10 lg:w-[162px]" aria-label="Sentinel Vision — Home">
+      <Image src={logo} alt="" width={324} class="logo-dark absolute inset-0 h-full w-auto object-contain" loading="eager" />
+      <Image src={logoWhite} alt="" width={324} class="logo-light absolute inset-0 h-full w-auto object-contain" loading="eager" />
+    </a>
+
+    <!-- Desktop navigation -->
+    <nav class="hidden items-center gap-1 lg:flex" aria-label="Main">
+      {mainNav.map((item) => (
+        <div class="group/item relative">
+          {item.href ? (
+            <a href={l(item.href)} class="nav-link flex items-center gap-1 rounded-full px-4 py-2 font-display text-sm font-semibold transition-colors">
+              {item.label}
+              {item.children && <svg class="size-3.5 opacity-60" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.2 7.2a.75.75 0 0 1 1.06.02L10 11.17l3.74-3.95a.75.75 0 1 1 1.08 1.04l-4.28 4.5a.75.75 0 0 1-1.08 0l-4.28-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd" /></svg>}
+            </a>
+          ) : (
+            <button type="button" class="nav-link flex items-center gap-1 rounded-full px-4 py-2 font-display text-sm font-semibold transition-colors" aria-haspopup="true">
+              {item.label}
+              <svg class="size-3.5 opacity-60" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.2 7.2a.75.75 0 0 1 1.06.02L10 11.17l3.74-3.95a.75.75 0 1 1 1.08 1.04l-4.28 4.5a.75.75 0 0 1-1.08 0l-4.28-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd" /></svg>
+            </button>
+          )}
+
+          {item.children && (
+            item.children.some((c) => c.children) ? (
+              /* Mega menu */
+              <div class="invisible fixed inset-x-0 top-14 translate-y-1 pt-6 opacity-0 transition-all duration-150 group-hover/item:visible group-hover/item:translate-y-0 group-hover/item:opacity-100 group-focus-within/item:visible group-focus-within/item:translate-y-0 group-focus-within/item:opacity-100">
+                <div class="container-page">
+                  <div class="grid grid-cols-6 gap-6 rounded-2xl border border-black/5 bg-white p-8 text-ink shadow-2xl">
+                    {item.children.map((col) => (
+                      <div>
+                        <a href={l(col.href)} class="mb-3 flex items-center gap-2 font-display text-sm font-bold text-ink hover:text-brand-600">
+                          {col.label}
+                          {col.badge && <span class="rounded-full bg-brand-500 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white">{t('nav.new')}</span>}
+                        </a>
+                        <ul class="space-y-1.5 border-l border-brand-100 pl-3">
+                          {col.children?.map((link) => (
+                            <li><a href={l(link.href)} class="block text-[13px] leading-snug text-muted transition-colors hover:text-brand-600">{link.label}</a></li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ) : (
+              /* Simple dropdown */
+              <div class="invisible absolute left-0 top-full w-72 translate-y-1 pt-2 opacity-0 transition-all duration-150 group-hover/item:visible group-hover/item:translate-y-0 group-hover/item:opacity-100 group-focus-within/item:visible group-focus-within/item:translate-y-0 group-focus-within/item:opacity-100">
+                <ul class="rounded-xl border border-black/5 bg-white p-2 text-ink shadow-xl">
+                  {item.children.map((link) => (
+                    <li><a href={l(link.href)} class="block rounded-lg px-3 py-2 text-sm transition-colors hover:bg-brand-50 hover:text-brand-700">{link.label}</a></li>
+                  ))}
+                </ul>
+              </div>
+            )
+          )}
+        </div>
+      ))}
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <div class="hidden lg:block"><LanguageSwitcher /></div>
+      <a href={l('/contacts/')} class="hidden rounded-full bg-brand-600 px-5 py-2.5 font-display text-sm font-semibold text-white transition-colors hover:bg-brand-700 xl:inline-flex">
+        {t('cta.contact')}
+      </a>
+      <button
+        type="button"
+        id="menu-open"
+        class="nav-link -mr-2 inline-flex size-11 items-center justify-center rounded-full lg:hidden"
+        aria-controls="mobile-menu"
+        aria-expanded="false"
+        aria-label={t('nav.menu')}
+      >
+        <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile drawer -->
+<div id="mobile-menu" class="pointer-events-none fixed inset-0 z-[60] lg:hidden" inert>
+  <div data-backdrop class="absolute inset-0 bg-ink/50 opacity-0 backdrop-blur-sm transition-opacity duration-300"></div>
+  <div data-panel class="absolute inset-y-0 right-0 flex w-full max-w-sm translate-x-full flex-col bg-white shadow-2xl transition-transform duration-300">
+    <div class="flex h-18 items-center justify-between border-b border-black/5 px-5">
+      <Image src={logo} alt="Sentinel Vision" width={260} class="h-8 w-auto" />
+      <button type="button" id="menu-close" class="-mr-2 inline-flex size-11 items-center justify-center rounded-full text-ink" aria-label={t('nav.close')}>
+        <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6 6 18" /></svg>
+      </button>
+    </div>
+    <nav class="flex-1 overflow-y-auto px-5 py-4" aria-label="Mobile">
+      <ul class="divide-y divide-black/5">
+        {mainNav.map((item) => (
+          <li>
+            {item.children ? (
+              <details class="group/d">
+                <summary class="flex cursor-pointer list-none items-center justify-between py-3.5 font-display font-semibold text-ink">
+                  {item.label}
+                  <svg class="size-4 transition-transform group-open/d:rotate-180" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.2 7.2a.75.75 0 0 1 1.06.02L10 11.17l3.74-3.95a.75.75 0 1 1 1.08 1.04l-4.28 4.5a.75.75 0 0 1-1.08 0l-4.28-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd" /></svg>
+                </summary>
+                <ul class="mb-3 space-y-1 pl-3">
+                  {item.href && <li><a href={l(item.href)} class="block py-1.5 text-sm font-semibold text-brand-700">{item.label} — overview</a></li>}
+                  {item.children.map((c) => (
+                    <li>
+                      <a href={l(c.href)} class="flex items-center gap-2 py-1.5 text-sm text-ink-soft">
+                        {c.label}
+                        {c.badge && <span class="rounded-full bg-brand-500 px-1.5 py-0.5 text-[9px] font-bold uppercase text-white">{t('nav.new')}</span>}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            ) : (
+              <a href={l(item.href)} class="block py-3.5 font-display font-semibold text-ink">{item.label}</a>
+            )}
+          </li>
+        ))}
+      </ul>
+    </nav>
+    <div class="space-y-4 border-t border-black/5 p-5">
+      <LanguageSwitcher variant="mobile" />
+      <a href={l('/contacts/')} class="flex w-full justify-center rounded-full bg-brand-600 px-5 py-3 font-display font-semibold text-white">{t('cta.contact')}</a>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Header colour states: overlay (transparent, white text) until scrolled. */
+  #site-header { background: rgb(255 255 255 / 0.96); color: var(--color-ink); box-shadow: 0 1px 0 rgb(0 0 0 / 0.06); backdrop-filter: blur(8px); }
+  #site-header .logo-light { opacity: 0; }
+  #site-header[data-overlay='true']:not([data-scrolled]) { background: transparent; color: white; box-shadow: none; backdrop-filter: none; }
+  #site-header[data-overlay='true']:not([data-scrolled]) .logo-light { opacity: 1; }
+  #site-header[data-overlay='true']:not([data-scrolled]) .logo-dark { opacity: 0; }
+  #site-header .logo-dark, #site-header .logo-light { transition: opacity 0.3s; }
+  #site-header .nav-link:hover { color: var(--color-brand-500); }
+  #site-header[data-overlay='true']:not([data-scrolled]) .nav-link:hover { color: var(--color-brand-200); }
+
+  #mobile-menu[data-open] { pointer-events: auto; }
+  #mobile-menu[data-open] [data-backdrop] { opacity: 1; }
+  #mobile-menu[data-open] [data-panel] { translate: 0 0; }
+</style>
+
+<script>
+  const header = document.getElementById('site-header')!;
+  const onScroll = () => header.toggleAttribute('data-scrolled', window.scrollY > 24);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  const menu = document.getElementById('mobile-menu')!;
+  const openBtn = document.getElementById('menu-open')!;
+  const closeBtn = document.getElementById('menu-close')!;
+  const setOpen = (open: boolean) => {
+    menu.toggleAttribute('data-open', open);
+    menu.inert = !open;
+    openBtn.setAttribute('aria-expanded', String(open));
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+    if (open) closeBtn.focus();
+    else openBtn.focus();
+  };
+  openBtn.addEventListener('click', () => setOpen(true));
+  closeBtn.addEventListener('click', () => setOpen(false));
+  menu.querySelector('[data-backdrop]')!.addEventListener('click', () => setOpen(false));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && menu.hasAttribute('data-open')) setOpen(false);
+  });
+</script>
