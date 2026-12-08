@@ -97,35 +97,35 @@ export const home = {
     imageAlt: 'Sentinel Vision inspection cell with a humanoid robot, vision cameras and operator HMI',
     /**
      * Clickable regions on the hero image. Coordinates are pixels of the
-     * source image (1672×941); the component converts them to percentages.
+     * source image (1672×753); the component converts them to percentages.
      */
     hotspots: [
       {
         label: 'Vision Edge',
         href: '/project/vision-edge/',
-        marker: [128, 268],
-        areas: [[[18, 195], [238, 195], [238, 805], [18, 805]]],
+        marker: [128, 184],
+        areas: [[[18, 111], [238, 111], [238, 721], [18, 721]]],
       },
       {
         label: 'Smart Line',
         href: '/project/smart-line/',
-        marker: [600, 590],
+        marker: [600, 506],
         areas: [
-          [[338, 100], [842, 100], [842, 298], [742, 312], [742, 425], [866, 425], [866, 740], [212, 740], [212, 425], [338, 405]],
-          [[996, 378], [1250, 378], [1250, 695], [996, 695]],
+          [[338, 16], [842, 16], [842, 214], [742, 228], [742, 341], [866, 341], [866, 656], [212, 656], [212, 341], [338, 321]],
+          [[996, 294], [1250, 294], [1250, 611], [996, 611]],
         ],
       },
       {
         label: 'Humanoids',
         href: '/contacts/',
-        marker: [938, 245],
-        areas: [[[842, 128], [996, 128], [996, 735], [866, 735], [866, 425], [742, 425], [742, 312], [842, 298]]],
+        marker: [938, 161],
+        areas: [[[842, 44], [996, 44], [996, 651], [866, 651], [866, 341], [742, 341], [742, 228], [842, 214]]],
       },
       {
         label: '3D Laser Scan',
         href: '/project/3d-laser-scan/',
-        marker: [1478, 395],
-        areas: [[[1252, 88], [1545, 88], [1545, 290], [1655, 460], [1655, 785], [1236, 785], [1236, 470]]],
+        marker: [1478, 311],
+        areas: [[[1252, 4], [1545, 4], [1545, 206], [1655, 376], [1655, 701], [1236, 701], [1236, 386]]],
       },
     ] satisfies Hotspot[],
   },
