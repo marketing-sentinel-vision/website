@@ -1,10 +1,18 @@
 ---
 import { Image } from 'astro:assets';
 import Button from '@/components/ui/Button.astro';
-import type { HomeContent } from '@/data/home.en';
+import type { HomeContent, Point } from '@/data/home.en';
+import { localizePath, getLangFromUrl } from '@/i18n/utils';
 
 interface Props { content: HomeContent['hero'] }
 const { content } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+
+// Hotspot coordinates are in source-image pixels; convert to % of the image box.
+const W = content.image.width;
+const H = content.image.height;
+const pct = ([x, y]: Point) => `${((x / W) * 100).toFixed(2)}% ${((y / H) * 100).toFixed(2)}%`;
+const clip = (area: Point[]) => `polygon(${area.map(pct).join(', ')})`;
 ---
 <section class="relative isolate overflow-hidden bg-brand-950 text-white">
   <!-- Background: gradient + subtle inspection grid -->
@@ -35,6 +43,30 @@ const { content } = Astro.props;
         fetchpriority="high"
         class="relative w-full drop-shadow-2xl"
       />
+
+      <!-- Product hotspots: each link's hit area is clipped to the product's outline. -->
+      <nav aria-label="Explore our solutions" class="absolute inset-0">
+        {content.hotspots.map((h) => (
+          <a href={localizePath(h.href, lang)} class="hotspot group/hs pointer-events-none absolute inset-0 outline-none">
+            {h.areas.map((area) => (
+              <span aria-hidden="true" class="pointer-events-auto absolute inset-0 cursor-pointer" style={`clip-path: ${clip(area)}`}></span>
+            ))}
+            <span
+              class="pointer-events-auto absolute -translate-x-1/2 -translate-y-1/2"
+              style={`left: ${((h.marker[0] / W) * 100).toFixed(2)}%; top: ${((h.marker[1] / H) * 100).toFixed(2)}%`}
+            >
+              <span aria-hidden="true" class="absolute inset-0 animate-ping rounded-full bg-brand-300/60 motion-reduce:hidden"></span>
+              <span aria-hidden="true" class="relative flex size-5 items-center justify-center rounded-full border-2 border-white bg-brand-500 shadow-lg transition-transform duration-200 group-hover/hs:scale-125 group-focus-visible/hs:scale-125 group-focus-visible/hs:ring-4 group-focus-visible/hs:ring-white/60 lg:size-6">
+                <svg class="size-2.5 lg:size-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8" /></svg>
+              </span>
+              <span class="pointer-events-none absolute bottom-full left-1/2 mb-2 -translate-x-1/2 translate-y-1 whitespace-nowrap rounded-full bg-white px-3 py-1.5 font-display text-xs font-semibold text-ink opacity-0 shadow-xl transition-all duration-200 group-hover/hs:translate-y-0 group-hover/hs:opacity-100 group-focus-visible/hs:translate-y-0 group-focus-visible/hs:opacity-100">
+                {h.label}
+                <span class="text-brand-600"> →</span>
+              </span>
+            </span>
+          </a>
+        ))}
+      </nav>
     </div>
   </div>
 </section>

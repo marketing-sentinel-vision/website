@@ -65,6 +65,15 @@ export interface Tile {
   href?: string;
 }
 
+export type Point = [number, number];
+
+export interface Hotspot {
+  label: string;
+  href: string;
+  marker: Point;
+  areas: Point[][];
+}
+
 export interface SplitSection {
   title: string;
   paragraphs: string[];
@@ -86,6 +95,39 @@ export const home = {
     cta: { label: 'Learn More', href: '/contacts/' },
     image: hero,
     imageAlt: 'Sentinel Vision inspection cell with a humanoid robot, vision cameras and operator HMI',
+    /**
+     * Clickable regions on the hero image. Coordinates are pixels of the
+     * source image (1672×941); the component converts them to percentages.
+     */
+    hotspots: [
+      {
+        label: 'Vision Edge',
+        href: '/project/vision-edge/',
+        marker: [128, 268],
+        areas: [[[18, 195], [238, 195], [238, 805], [18, 805]]],
+      },
+      {
+        label: 'Smart Line',
+        href: '/project/smart-line/',
+        marker: [600, 590],
+        areas: [
+          [[338, 100], [842, 100], [842, 298], [742, 312], [742, 425], [866, 425], [866, 740], [212, 740], [212, 425], [338, 405]],
+          [[996, 378], [1250, 378], [1250, 695], [996, 695]],
+        ],
+      },
+      {
+        label: 'Humanoids',
+        href: '/contacts/',
+        marker: [938, 245],
+        areas: [[[842, 128], [996, 128], [996, 735], [866, 735], [866, 425], [742, 425], [742, 312], [842, 298]]],
+      },
+      {
+        label: '3D Laser Scan',
+        href: '/project/3d-laser-scan/',
+        marker: [1478, 395],
+        areas: [[[1252, 88], [1545, 88], [1545, 290], [1655, 460], [1655, 785], [1236, 785], [1236, 470]]],
+      },
+    ] satisfies Hotspot[],
   },
 
   software: {
