@@ -1,0 +1,44 @@
+---
+import { Image } from 'astro:assets';
+import Button from '@/components/ui/Button.astro';
+
+interface Props {
+  title: string;
+  bullets: string[];
+  image: ImageMetadata | null;
+  reverse?: boolean;
+  tone?: 'white' | 'surface';
+}
+const { title, bullets, image, reverse = false, tone = 'white' } = Astro.props;
+---
+<section class:list={['py-16 lg:py-24', tone === 'surface' ? 'bg-surface' : 'bg-white']}>
+  <div class:list={['container-page', image ? 'grid items-center gap-12 lg:grid-cols-2 lg:gap-20' : 'max-w-4xl']}>
+    <div class:list={[reverse && image && 'lg:order-2']}>
+      <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">{title}</h2>
+      <span aria-hidden="true" class="mt-5 block h-1 w-14 rounded-full bg-brand-500"></span>
+      <ul class="mt-8 space-y-5">
+        {bullets.map((b) => (
+          <li class="flex gap-4">
+            <span aria-hidden="true" class="mt-1 flex size-6 shrink-0 items-center justify-center rounded-full bg-brand-500 text-white">
+              <svg class="size-3.5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.58l7.3-7.3a1 1 0 0 1 1.4 0Z" clip-rule="evenodd" /></svg>
+            </span>
+            <p class="leading-relaxed text-muted">{b}</p>
+          </li>
+        ))}
+      </ul>
+      <div class="mt-10"><Button href="/contacts/" srContext={title}>Learn more</Button></div>
+    </div>
+    {image && (
+      <div class:list={['relative', reverse && 'lg:order-1']}>
+        <div aria-hidden="true" class="absolute -inset-3 rounded-[2rem] bg-brand-50 sm:-inset-4"></div>
+        <Image
+          src={image}
+          alt={title}
+          widths={[480, 800, 1200]}
+          sizes="(min-width: 1024px) 45vw, 100vw"
+          class="relative w-full rounded-3xl bg-white object-contain shadow-xl"
+        />
+      </div>
+    )}
+  </div>
+</section>

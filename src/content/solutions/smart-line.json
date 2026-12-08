@@ -1,0 +1,80 @@
+{
+  "title": "Smart Line",
+  "category": "products",
+  "order": 2,
+  "seo": {
+    "title": "Smart Line Machine Vision Inspection System | Sentinel Vision",
+    "description": "Smart Line is a machine vision inspection system for automated quality control, defect detection and industrial production."
+  },
+  "intro": [
+    "Smart Line is a high-performance industrial machine vision solution that ensures inspection, control, and continuous monitoring across the entire production line."
+  ],
+  "heroImage": "../../assets/solutions/smart-line/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "45 cameras",
+      "text": "Deployed along the production line."
+    },
+    {
+      "title": "+ 200 inspections",
+      "text": "Performed in an assembly process."
+    },
+    {
+      "title": "More computing power",
+      "text": "200 % compared to Smart Cameras."
+    },
+    {
+      "title": "Continuous Monitoring",
+      "text": "Real-time inspection across the entire production line."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Vision Station",
+      "bullets": [
+        "Production and rejection statistics, as well as defect heat maps by station.",
+        "Automatic reports with conformity records and trend charts, by batch, shift, or defect type.",
+        "Complete traceability of each inspected part, with date and time stamps and sensor data."
+      ],
+      "image": "../../assets/solutions/smart-line/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Operation screen",
+      "bullets": [
+        "View the detailed image of the defect or the out-of-tolerance measurement and record additional manual observations.",
+        "Activate automatic rejection or route the part to the rework station.",
+        "Generate reports or export data to MES or ERP systems."
+      ],
+      "image": "../../assets/solutions/smart-line/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/smart-line/spec-1.webp",
+      "title": "Parallel processing",
+      "text": "The solution enables parallel processing within a pipeline that combines multiple technologies, including 2D, 3D, and thermography."
+    },
+    {
+      "icon": "../../assets/solutions/smart-line/spec-2.webp",
+      "title": "A solution that evolves with the product",
+      "text": "The product allows you to add more cameras and configure additional control points along the production line with a reduced investment."
+    },
+    {
+      "icon": "../../assets/solutions/smart-line/spec-3.webp",
+      "title": "Centralised vision",
+      "text": "The Vision Station allows different machines on the line to be configured without interrupting production, with parameter adjustments based on production data."
+    }
+  ],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "3d-laser-scan",
+    "poka-yoke",
+    "bead-inspection"
+  ]
+}

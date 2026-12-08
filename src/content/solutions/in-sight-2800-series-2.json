@@ -1,0 +1,81 @@
+{
+  "title": "In-Sight 2800 Series",
+  "category": "cognex",
+  "order": 0,
+  "seo": {
+    "title": "In-Sight 2800 Series - Sentinel Vision | Industrial Artificial Vision",
+    "description": null
+  },
+  "intro": [
+    "The Cognex In-Sight 2800 Series combines artificial intelligence with traditional machine vision tools to deliver accurate, reliable and easy-to-deploy quality inspections directly on the production line."
+  ],
+  "heroImage": "../../assets/solutions/in-sight-2800-series-2/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "AI Powered Inspection",
+      "text": "Detect defects and classify products with intelligent vision tools."
+    },
+    {
+      "title": "Easy Configuration",
+      "text": "Intuitive software for quick setup without complex programming."
+    },
+    {
+      "title": "Reliable Quality Control",
+      "text": "Identify errors and verify components in real time."
+    },
+    {
+      "title": "Flexible and Compact Design",
+      "text": "Modular hardware with adaptable optics and integrated lighting."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "Automatic detection of missing components, assembly errors and product defects.",
+        "Classification and sorting of parts based on visual characteristics using artificial intelligence.",
+        "Optical character recognition (OCR), dimensional checks and quality verification."
+      ],
+      "image": "../../assets/solutions/in-sight-2800-series-2/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Intelligent Machine Vision",
+      "bullets": [
+        "AI-based inspection at critical production points, ensuring consistent quality control and reliable decision-making.",
+        "Combination of deep learning and traditional vision tools for accurate detection, measurement and classification.",
+        "Compact and flexible solution, easily integrated into existing production lines and industrial automation systems."
+      ],
+      "image": "../../assets/solutions/in-sight-2800-series-2/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical Specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/in-sight-2800-series-2/spec-1.webp",
+      "title": "AI in a Compact Device",
+      "text": "Powerful edge learning technology integrated into a compact vision system, enabling real-time defect detection and product classification."
+    },
+    {
+      "icon": "../../assets/solutions/in-sight-2800-series-2/spec-2.webp",
+      "title": "Smart Camera with Interface",
+      "text": "Web-based HMI for real-time visualization of inspection results, image analysis and easy adjustment of application parameters."
+    },
+    {
+      "icon": "../../assets/solutions/in-sight-2800-series-2/spec-3.webp",
+      "title": "Flexible Software and Hardware",
+      "text": "In-Sight Vision Suite software combined with modular lenses and lighting options, allowing the system to adapt to different inspection requirements."
+    }
+  ],
+  "datasheet": "/docs/datasheets/Datasheet_IS2800_EN-2.pdf",
+  "video": null,
+  "related": [
+    "mobile-humanoids",
+    "fixed-humanoids",
+    "dummy-cameras"
+  ],
+  "group": "2D Vision"
+}

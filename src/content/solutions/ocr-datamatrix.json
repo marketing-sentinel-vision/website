@@ -1,0 +1,71 @@
+{
+  "title": "OCR & Datamatrix",
+  "category": "applications",
+  "order": 0,
+  "seo": {
+    "title": "OCR & DataMatrix Inspection | Sentinel Vision",
+    "description": "Advanced OCR and DataMatrix inspection solutions for reliable code reading, traceability and quality control in industrial production."
+  },
+  "intro": [
+    "The OCR and Datamatrix solution is applied in processes where reading, verification and validation of printed information are critical to ensuring product quality, compliance and traceability."
+  ],
+  "heroImage": "../../assets/solutions/ocr-datamatrix/hero.webp",
+  "heroCutout": false,
+  "highlightsTitle": null,
+  "highlights": [
+    {
+      "title": "Reliable OCR Reading",
+      "text": "Accurate text and DataMatrix reading under demanding conditions."
+    },
+    {
+      "title": "Error Prevention",
+      "text": "Automatically detects incorrect dates, batches and printed codes."
+    },
+    {
+      "title": "100% Traceability",
+      "text": "Every code is linked to the correct product for full traceability."
+    },
+    {
+      "title": "Industrial Robustness",
+      "text": "Stable performance on high-speed production lines."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Reliable reading and verification",
+      "bullets": [
+        "Text reading in industrial environments requires robustness against variations in font, contrast, positioning and print quality. SENTINEL Vision’s OCR and Datamatrix solution ensures stable reading rates, even on high speed lines and under demanding conditions.",
+        "Reliable verification ensures that characters are correctly recognised on every unit, preventing reading failures or misinterpretations that could compromise the process."
+      ],
+      "image": "../../assets/solutions/ocr-datamatrix/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Surface agnostic",
+      "bullets": [
+        "Our OCR solution is capable of reading codes and text across a wide variety of surfaces and materials. It works reliably on metal parts, plastic, paper, glass and many other surface types.",
+        "Even under challenging conditions such as reflections, low contrast or texture variations, the system maintains high accuracy. This flexibility allows the technology to be applied across multiple industrial sectors. We ensure robust, stable reading adapted to real production environments."
+      ],
+      "image": "../../assets/solutions/ocr-datamatrix/block-2.webp",
+      "imageFirst": true
+    },
+    {
+      "title": "AI in character training",
+      "bullets": [
+        "With Sentinel’s KAI Maker, it is possible to train characters in more complex reading and detection scenarios. The platform learns character patterns automatically, quickly and accurately.",
+        "This enables the recognition of complex text, handwriting and different font types. The system continuously evolves through data analysis and feedback. The result is higher speed, accuracy and reliability in document reading."
+      ],
+      "image": "../../assets/solutions/ocr-datamatrix/block-3.webp",
+      "imageFirst": false
+    }
+  ],
+  "specsTitle": null,
+  "specs": [],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "bin-picking",
+    "360-view-inspection",
+    "robot-guidance"
+  ]
+}

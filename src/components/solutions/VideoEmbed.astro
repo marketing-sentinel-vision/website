@@ -1,0 +1,35 @@
+---
+/** Lightweight YouTube embed: shows the thumbnail and only loads the player on click. */
+interface Props { id: string; title: string }
+const { id, title } = Astro.props;
+---
+<div class="flex h-full flex-col">
+  <button
+    type="button"
+    class="yt-lite group relative block aspect-video w-full overflow-hidden rounded-3xl bg-ink shadow-xl"
+    data-id={id}
+    aria-label={`Play video: ${title}`}
+  >
+    <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" class="size-full object-cover opacity-80 transition-opacity group-hover:opacity-100" />
+    <span class="absolute inset-0 flex items-center justify-center">
+      <span class="flex size-20 items-center justify-center rounded-full bg-brand-600 text-white shadow-2xl transition-transform group-hover:scale-110">
+        <svg class="ml-1 size-8" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z" /></svg>
+      </span>
+    </span>
+  </button>
+  <p class="mt-4 font-display font-semibold text-ink">Would you like to find out more? <span class="font-normal text-muted">Watch our YouTube video.</span></p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.yt-lite').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.id}?autoplay=1&rel=0`;
+      iframe.title = btn.getAttribute('aria-label') ?? 'YouTube video';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      iframe.allowFullscreen = true;
+      iframe.className = 'aspect-video w-full rounded-3xl shadow-xl';
+      btn.replaceWith(iframe);
+    });
+  });
+</script>

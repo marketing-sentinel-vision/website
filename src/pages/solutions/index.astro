@@ -1,0 +1,67 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { categories, solutionsHub } from '@/data/solutions';
+import { getSolutions, solutionUrl } from '@/lib/solutions';
+import { getLangFromUrl, localizePath, useTranslations } from '@/i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const all = await getSolutions();
+const cards = categories.flatMap((c) => {
+  const items = all.filter((s) => s.data.category === c.key);
+  const cover = items[0];
+  return cover ? [{ ...c, items, cover }] : [];
+});
+---
+<BaseLayout title={solutionsHub.seo.title} description={solutionsHub.seo.description} headerOverlay>
+  <PageHero title={solutionsHub.title} intro={solutionsHub.intro} breadcrumbs={[{ label: 'Solutions' }]} />
+
+  <section class="bg-surface py-16 lg:py-24" aria-label="Solution categories">
+    <ul class="container-page grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {cards.map((c) => (
+        <li class="group relative flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-black/5 transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+          <div class:list={['aspect-[16/10] overflow-hidden', c.cover.data.heroCutout ? 'bg-[radial-gradient(circle_at_center,white_0%,var(--color-brand-50)_75%)] p-8' : 'bg-ink']}>
+            <Image
+              src={c.cover.data.heroImage}
+              alt=""
+              widths={[480, 800]}
+              sizes="(min-width: 1024px) 30vw, (min-width: 768px) 45vw, 100vw"
+              class:list={['size-full transition-transform duration-500 group-hover:scale-105', c.cover.data.heroCutout ? 'object-contain' : 'object-cover']}
+            />
+          </div>
+          <div class="flex flex-1 flex-col p-7">
+            <h2 class="flex items-center gap-2 text-2xl font-bold">
+              <a href={localizePath(c.path, lang)} class="after:absolute after:inset-0">{c.title}</a>
+              {c.badge && <span class="rounded-full bg-brand-600 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">{t('nav.new')}</span>}
+            </h2>
+            <p class="mt-3 text-sm leading-relaxed text-muted">{c.summary}</p>
+            <ul class="relative z-10 mt-5 flex flex-wrap gap-2">
+              {c.items.map((i) => (
+                <li>
+                  <a href={localizePath(solutionUrl(i.id), lang)} class="block rounded-full bg-surface px-3 py-1 text-xs font-semibold text-ink-soft transition-colors hover:bg-brand-600 hover:text-white">{i.data.title}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="bg-white py-16 lg:py-24">
+    <div class="container-page grid gap-12 lg:grid-cols-2 lg:gap-20">
+      {solutionsHub.sections.map((s) => (
+        <div>
+          <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">{s.title}</h2>
+          <span aria-hidden="true" class="mt-5 block h-1 w-14 rounded-full bg-brand-500"></span>
+          <div class="mt-6 space-y-4 leading-relaxed text-muted">{s.paragraphs.map((p) => <p>{p}</p>)}</div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>

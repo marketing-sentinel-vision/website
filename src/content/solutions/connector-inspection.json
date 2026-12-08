@@ -1,0 +1,71 @@
+{
+  "title": "Connector Inspection",
+  "category": "applications",
+  "order": 4,
+  "seo": {
+    "title": "Connector Inspection Systems | Sentinel Vision",
+    "description": "Machine vision connector inspection systems for accurate pin verification, defect detection and automated quality control."
+  },
+  "intro": [
+    "The Connector Inspection solution ensures automatic and rigorous inspection of connectors, guaranteeing dimensional conformity and maintaining high robustness against natural variations in pins and plastic"
+  ],
+  "heroImage": "../../assets/solutions/connector-inspection/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": null,
+  "highlights": [
+    {
+      "title": "Pin Position Verification",
+      "text": "Precisely verifies the position and alignment of every connector pin."
+    },
+    {
+      "title": "100% Assembly Inspection",
+      "text": "Checks every connector for missing, bent or damaged components."
+    },
+    {
+      "title": "High-Speed Inspection",
+      "text": "Reliable quality control at full production speed."
+    },
+    {
+      "title": "Micrometric Accuracy",
+      "text": "Detects even the smallest dimensional deviations and defects."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "High Speed Inline Inspection",
+      "bullets": [
+        "This configuration uses multiple synchronised cameras positioned around the connector to inspect all critical features simultaneously. It enables real time inspections at full line speed, with automatic rejection of defective parts.",
+        "This solution ensures continuous quality control even on high throughput production lines."
+      ],
+      "image": "../../assets/solutions/connector-inspection/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "3D Inspection of Pins and Terminals",
+      "bullets": [
+        "This solution integrates 3D vision to accurately measure pin height, coplanarity and terminal positioning. It is ideal for high density connectors where micrometric deviations cause electrical failures.",
+        "Through this data, microscopic variations that compromise electrical contact and final product reliability can be identified."
+      ],
+      "image": "../../assets/solutions/connector-inspection/block-2.webp",
+      "imageFirst": true
+    },
+    {
+      "title": "Connector Inspection with Single Camera and AI",
+      "bullets": [
+        "This compact solution uses a high resolution camera combined with artificial intelligence to detect defects in a single image. It is a cost effective approach for small connectors or localised inspection areas.",
+        "It simplifies integration in limited spaces while maintaining high defect detection accuracy, enabling fast implementation in existing lines without complex mechanical changes or long production interruptions."
+      ],
+      "image": "../../assets/solutions/connector-inspection/block-3.webp",
+      "imageFirst": false
+    }
+  ],
+  "specsTitle": null,
+  "specs": [],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "ocr-datamatrix",
+    "bin-picking",
+    "360-view-inspection"
+  ]
+}

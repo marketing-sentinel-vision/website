@@ -1,0 +1,62 @@
+{
+  "title": "Deflectometry",
+  "category": "technology",
+  "order": 1,
+  "seo": {
+    "title": "Deflectometry Inspection | Sentinel Vision",
+    "description": "Deflectometry inspection systems for reflective surfaces, defect detection, surface analysis and industrial quality control."
+  },
+  "intro": [
+    "The deflectometry solution is an optical method used to measure deformations, curvature and defects on reflective surfaces. It analyzes how light patterns reflected by the surface are distorted and, based on these distortions, calculates surface shape and geometric deviations with high accuracy."
+  ],
+  "heroImage": "../../assets/solutions/deflectometry/hero.webp",
+  "heroCutout": false,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "Reflective Surface Inspection",
+      "text": "Accurately inspects mirror-like and highly reflective surfaces."
+    },
+    {
+      "title": "Micro Defect Detection",
+      "text": "Identifies scratches, dents, inclusions and surface imperfections."
+    },
+    {
+      "title": "High Spatial Resolution",
+      "text": "Detects extremely small defects with exceptional precision."
+    },
+    {
+      "title": "Quantitative Measurements",
+      "text": "Provides traceable data for quality control and process validation."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "One Technology, Multiple Defect Types Detected",
+      "bullets": [
+        "SENTINEL’s deflectometry solution combines advanced illumination techniques with anomaly detection algorithms applied to reflective materials.",
+        "It automatically detects defects such as inclusions, bumps, grinding marks, craters, notches, lint and surface contamination.",
+        "Detection within the SENTINEL solution is based on the analysis of visual characteristics of each part. Key parameters include shape, size and position, ensuring the correct component is in the correct location."
+      ],
+      "image": "../../assets/solutions/deflectometry/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Key Detection Features",
+      "bullets": [
+        "Color, brightness and texture help distinguish materials and component types. Edges, curvature and contours enable precise profile recognition. The combination of these parameters ensures reliable and accurate detection on production lines.",
+        "SENTINEL’s deflectometry solution is highly flexible and adaptable to each industrial process:",
+        "✔ Higher Product Quality – Early defect detection prevents out of specification parts from reaching customers. ✔ Cost Reduction – Less rework, less waste and fewer returns. ✔ Increased Production Efficiency – Fast, automated inspection without stopping production."
+      ],
+      "image": "../../assets/solutions/deflectometry/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": null,
+  "specs": [],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "presence-absence"
+  ]
+}

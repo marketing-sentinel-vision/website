@@ -1,0 +1,81 @@
+{
+  "title": "In-Sight 8900 Series",
+  "category": "cognex",
+  "order": 3,
+  "seo": {
+    "title": "In-Sight 8900 Series - Sentinel Vision | Industrial Artificial Vision",
+    "description": null
+  },
+  "intro": [
+    "The Cognex In-Sight 8900 Series combines advanced artificial intelligence, high-speed image processing and a compact design to deliver accurate and reliable quality inspections directly on the production line."
+  ],
+  "heroImage": "../../assets/solutions/in-sight-8900-series-3/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "Compact and Powerful Design",
+      "text": "High-performance machine vision in a small, space-saving device."
+    },
+    {
+      "title": "Advanced AI Technology",
+      "text": "Detect defects and classify products with intelligent vision tools."
+    },
+    {
+      "title": "High-Speed Inspection",
+      "text": "Fast image acquisition for demanding production environments."
+    },
+    {
+      "title": "High-Resolution Imaging",
+      "text": "Capture fine details for accurate and reliable quality control."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "Automatic detection of product defects, missing components and assembly errors, ensuring consistent quality control.",
+        "AI-powered product classification, optical character recognition (OCR) and automated traceability verification.",
+        "Dimensional measurement, part positioning and visual inspection using advanced image analysis."
+      ],
+      "image": "../../assets/solutions/in-sight-8900-series-3/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Compact and Intelligent Machine Vision",
+      "bullets": [
+        "Powerful AI-based inspection directly within the camera, eliminating the need for an external processing PC.",
+        "Combination of edge learning and traditional vision tools for accurate detection, measurement and classification of components.",
+        "Compact design and flexible integration, ideal for space-constrained machines and automated production lines."
+      ],
+      "image": "../../assets/solutions/in-sight-8900-series-3/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical Specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/in-sight-8900-series-3/spec-1.webp",
+      "title": "Embedded AI Processing",
+      "text": "Advanced onboard processing combines artificial intelligence and traditional machine vision tools for reliable, high-speed quality inspections."
+    },
+    {
+      "icon": "../../assets/solutions/in-sight-8900-series-3/spec-2.webp",
+      "title": "High-Resolution Imaging",
+      "text": "CMOS global shutter sensors with resolutions up to 12 MP provide detailed image acquisition for precise inspection and defect detection."
+    },
+    {
+      "icon": "../../assets/solutions/in-sight-8900-series-3/spec-3.webp",
+      "title": "Flexible Software and Connectivity",
+      "text": "In-Sight Vision Suite software enables intuitive configuration, while industrial communication protocols and flexible lens options simplify integration into automated production systems."
+    }
+  ],
+  "datasheet": "/docs/datasheets/Datasheet_IS8900_EN.pdf",
+  "video": null,
+  "related": [
+    "mobile-humanoids",
+    "fixed-humanoids",
+    "dummy-cameras"
+  ],
+  "group": "2D Vision"
+}

@@ -1,0 +1,80 @@
+{
+  "title": "3D Laser Scan",
+  "category": "products",
+  "order": 0,
+  "seo": {
+    "title": "3D Laser Scanning Solutions | Sentinel Vision",
+    "description": "Advanced 3D laser scanning solutions for precision measurement, surface inspection, dimensional analysis and industrial quality control."
+  },
+  "intro": [
+    "The Sentinel Vision 3D Laser Scan solution enables non-contact inspections, micrometric measurements, the creation of dense point clouds, and access to a toolbox with more than 50 functionalities, thereby ensuring quality and dimensional control."
+  ],
+  "heroImage": "../../assets/solutions/3d-laser-scan/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "0 s setup time",
+      "text": "The system starts its inspection immediately, without any preparation."
+    },
+    {
+      "title": "0 defects or incomplete parts",
+      "text": "No error goes undetected."
+    },
+    {
+      "title": "100 % production control",
+      "text": "Each part is fully inspected."
+    },
+    {
+      "title": "High-Precision Industrial 3D Inspection",
+      "text": "Designed for demanding industrial environments"
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Toolbox with more than 50 tools",
+      "bullets": [
+        "Advanced geometric measurement and analysis, including planes, cylinders, angles, volumes, deformations, and nominal versus actual comparison with visual heat maps.",
+        "Automatic defect detection and intelligent processing, with identification of burrs, depressions, protrusions, misalignments, and gaps, as well as filters to reduce noise, glare, and reflections.",
+        "Comprehensive reporting and digital integration, with export to PDF or CSV, 3D alignment and registration, and compatibility with CAD, BIM, and reverse engineering processes."
+      ],
+      "image": "../../assets/solutions/3d-laser-scan/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "High 3D precision",
+      "bullets": [
+        "Micrometric precision and high repeatability, ensured by advanced calibration and high-quality industrial sensors.",
+        "Accurate scanning without blind zones, resulting from the dual-view configuration and the elimination of manual measurement errors.",
+        "Robustness in demanding industrial environments, maintaining measurement quality even under vibration, contamination, or thermal variations."
+      ],
+      "image": "../../assets/solutions/3d-laser-scan/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/3d-laser-scan/spec-1.webp",
+      "title": "Touch Screen Monitor",
+      "text": "The screen allows users to view the images captured by the system, check for potential defects, and make minor parameter adjustments."
+    },
+    {
+      "icon": "../../assets/solutions/3d-laser-scan/spec-2.webp",
+      "title": "3D Camera (Dual View)",
+      "text": "With dual sensors, this 3D camera provides comprehensive scans with minimal occlusions, outperforming conventional cameras."
+    },
+    {
+      "icon": "../../assets/solutions/3d-laser-scan/spec-3.webp",
+      "title": "Industrial Computer",
+      "text": "Adapted to Sentinel software, this high-performance computer integrates seamlessly into electrical cabinets, providing robust and efficient processing."
+    }
+  ],
+  "datasheet": "/docs/datasheets/Flyer-SENTINEL-3D-Laser-Scan.pdf",
+  "video": "LAbHxlgj1Zc",
+  "related": [
+    "poka-yoke",
+    "smart-line",
+    "bead-inspection"
+  ]
+}

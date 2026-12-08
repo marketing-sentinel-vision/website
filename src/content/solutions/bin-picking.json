@@ -1,0 +1,62 @@
+{
+  "title": "Bin Picking",
+  "category": "applications",
+  "order": 1,
+  "seo": {
+    "title": "Bin Picking Solutions | Sentinel Vision",
+    "description": "Advanced bin picking solutions using machine vision for robotic guidance, accurate part detection and automated industrial handling."
+  },
+  "intro": [
+    "The Bin Picking solution automates the detection, localization and picking of randomly positioned parts using advanced 3D vision and robotic guidance. Designed for demanding industrial environments, it enables reliable bulk metal part picking, automated assembly line feeding, component separation and orientation, robotic container loading and unloading, and seamless part transfer between production processes, improving efficiency, accuracy and productivity."
+  ],
+  "heroImage": "../../assets/solutions/bin-picking/hero.webp",
+  "heroCutout": false,
+  "highlightsTitle": null,
+  "highlights": [
+    {
+      "title": "3D Part Detection",
+      "text": "Accurately detects the position and orientation of every part."
+    },
+    {
+      "title": "Precise Robot Guidance",
+      "text": "Provides reliable pick coordinates for robotic handling."
+    },
+    {
+      "title": "Random Part Picking",
+      "text": "Handles unordered components directly from bins."
+    },
+    {
+      "title": "Flexible Automation",
+      "text": "Adapts to different part geometries and industrial applications."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "3D Localization",
+      "bullets": [
+        "In bin picking applications, critical gripping references such as axes, surfaces and reference points are calculated from 3D data.",
+        "This analysis enables the selection of the optimal gripping strategy, considering part geometry, gripper type and the presence of neighbouring parts, reducing gripping failures and collision risks during robot motion."
+      ],
+      "image": "../../assets/solutions/bin-picking/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Robot – Camera Calibration",
+      "bullets": [
+        "In bin picking applications, robot camera calibration is a semi automated, step by step guided process that ensures overall system accuracy. Using a calibration panel, the software computes the transformation between the camera coordinate system and the robot coordinate system.",
+        "This allows the robot to know exactly where each detected part is located, ensuring high precision picking even when parts are disorganised and defining the inspection workspace."
+      ],
+      "image": "../../assets/solutions/bin-picking/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": null,
+  "specs": [],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "ocr-datamatrix",
+    "360-view-inspection",
+    "robot-guidance"
+  ]
+}

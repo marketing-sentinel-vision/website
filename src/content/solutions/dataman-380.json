@@ -1,0 +1,81 @@
+{
+  "title": "DataMan 380",
+  "category": "cognex",
+  "order": 7,
+  "seo": {
+    "title": "DataMan 380 - Sentinel Vision | Industrial Artificial Vision",
+    "description": null
+  },
+  "intro": [
+    "The Cognex DataMan 380 Series combines high-resolution imaging, advanced barcode decoding algorithms and a wide field of view to deliver fast and reliable 1D and 2D code reading. Designed for demanding industrial and logistics environments, it enables accurate identification of multiple codes across large areas, helping manufacturers improve traceability, reduce reading errors and maintain efficiency in high-throughput operations."
+  ],
+  "heroImage": "../../assets/solutions/dataman-380/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "High-Resolution Code Reading",
+      "text": "Capture and decode codes with image resolutions up to 16 MP."
+    },
+    {
+      "title": "High-Speed Decoding",
+      "text": "Read multiple codes efficiently in demanding production environments."
+    },
+    {
+      "title": "Wide Field of View",
+      "text": "Cover large reading areas with fewer devices."
+    },
+    {
+      "title": "Flexible Optical Configuration",
+      "text": "Adapt lenses and lighting to different code reading requirements."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "High-speed reading of 1D and 2D barcodes on packages, labels and products moving through automated production and logistics lines.",
+        "Simultaneous identification of multiple codes across large areas, supporting automated sorting and product traceability.",
+        "Reliable reading of codes in different positions and orientations, enabling efficient identification in complex industrial processes."
+      ],
+      "image": "../../assets/solutions/dataman-380/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "High-Performance Barcode Reading",
+      "bullets": [
+        "Reliable identification of products and packages at critical points in production and logistics, supporting continuous traceability and automated data collection.",
+        "Advanced decoding technology for reading multiple 1D and 2D codes, even when code positions and orientations vary.",
+        "High-resolution sensors, flexible optics and adaptable illumination options, enabling efficient code reading across different distances and fields of view."
+      ],
+      "image": "../../assets/solutions/dataman-380/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical Specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/dataman-380/spec-1.webp",
+      "title": "High-Resolution Imaging",
+      "text": "CMOS image sensors with 8 MP, 12 MP and 16 MP options provide detailed image acquisition for reliable reading across large inspection areas."
+    },
+    {
+      "icon": "../../assets/solutions/dataman-380/spec-2.webp",
+      "title": "Advanced Barcode Decoding",
+      "text": "High-performance decoding algorithms support omnidirectional 1D and 2D code reading, including Data Matrix and QR Code, for automated identification and traceability."
+    },
+    {
+      "icon": "../../assets/solutions/dataman-380/spec-3.webp",
+      "title": "Industrial Connectivity",
+      "text": "Dual Gigabit Ethernet ports, industrial I/O and flexible optical options support integration into automated production lines and high-throughput logistics systems."
+    }
+  ],
+  "datasheet": "/docs/datasheets/Datasheet_DM380_03-2025_EN.pdf",
+  "video": null,
+  "related": [
+    "mobile-humanoids",
+    "fixed-humanoids",
+    "dummy-cameras"
+  ],
+  "group": "Readers"
+}

@@ -1,0 +1,81 @@
+{
+  "title": "In-Sight 7000 Series",
+  "category": "cognex",
+  "order": 2,
+  "seo": {
+    "title": "In-Sight 7000 Series - Sentinel Vision | Industrial Artificial Vision",
+    "description": null
+  },
+  "intro": [
+    "The Cognex In-Sight 7000 Series combines advanced machine vision tools, flexible hardware and reliable industrial connectivity to deliver accurate and consistent quality inspections directly on the production line. Designed for demanding industrial environments, it enables precise component verification, dimensional measurement and defect detection, helping manufacturers improve quality control and reduce production errors."
+  ],
+  "heroImage": "../../assets/solutions/in-sight-7000-series-2/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "Precise 2D Inspection",
+      "text": "Detect defects and verify components with reliable vision tools."
+    },
+    {
+      "title": "Flexible Vision Software",
+      "text": "Configure inspection applications with intuitive software."
+    },
+    {
+      "title": "Adaptable Optics and Lighting",
+      "text": "Adjust lenses and illumination to different inspection requirements."
+    },
+    {
+      "title": "Industrial Connectivity",
+      "text": "Communicate directly with PLCs and industrial automation systems."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "Automatic detection of missing components, assembly errors and incorrect part positioning, ensuring consistent quality control.",
+        "Dimensional measurement, pattern recognition and component verification using advanced 2D image analysis.",
+        "Barcode reading, optical character recognition (OCR) and product identification for industrial traceability."
+      ],
+      "image": "../../assets/solutions/in-sight-7000-series-2/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Reliable Industrial Inspection",
+      "bullets": [
+        "Accurate inspection at critical production points, ensuring consistent verification of components and manufacturing processes.",
+        "Advanced rule-based vision tools for precise measurement, part location and detection of assembly errors.",
+        "Modular hardware with adaptable optics and lighting, allowing integration into different industrial environments and production lines."
+      ],
+      "image": "../../assets/solutions/in-sight-7000-series-2/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical Specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/in-sight-7000-series-2/spec-1.webp",
+      "title": "Advanced Vision Processing",
+      "text": "Integrated processing with rule-based vision tools for accurate component detection, dimensional measurement and automated quality inspection."
+    },
+    {
+      "icon": "../../assets/solutions/in-sight-7000-series-2/spec-2.webp",
+      "title": "Flexible Optics and Lighting",
+      "text": "Image sensors with resolutions up to 5 MP, combined with interchangeable lenses and modular illumination options for different inspection requirements."
+    },
+    {
+      "icon": "../../assets/solutions/in-sight-7000-series-2/spec-3.webp",
+      "title": "Intuitive Software and Connectivity",
+      "text": "In-Sight Explorer software simplifies inspection setup, while industrial communication protocols enable integration with PLCs and automated production systems."
+    }
+  ],
+  "datasheet": "/docs/datasheets/In-Sight-7000-Datasheet.pdf",
+  "video": null,
+  "related": [
+    "mobile-humanoids",
+    "fixed-humanoids",
+    "dummy-cameras"
+  ],
+  "group": "2D Vision"
+}

@@ -27,6 +27,15 @@ src/
   data/
     navigation.ts             # menu tree, phone numbers, socials, legal links
     home.en.ts                # all homepage copy + image imports (English)
+    solutions.ts              # Solutions hub + category pages (copy, SEO, grouping)
+  content/solutions/*.json    # one file per solution detail page (/project/<slug>/)
+  content.config.ts           # schema for the content collections
+  lib/solutions.ts            # helpers to query solutions
+  pages/
+    index.astro               # homepage
+    solutions/index.astro     # /solutions/
+    solutions/[category].astro# /solutions/products/, /solutions/cognex-equipments/, …
+    project/[slug].astro      # /project/<slug>/ detail pages
   i18n/
     ui.ts                     # UI strings per language + published languages
     utils.ts                  # getLangFromUrl, useTranslations, localizePath
@@ -58,6 +67,20 @@ Only English is published for now. To add a language:
 
 Internal links already point at the current site's paths (`/solutions/`, `/project/vision-core/`, …). They will 404 locally until those pages are migrated. Create the page at the same path under `src/pages/` and wrap it in `BaseLayout`.
 
+## Solutions pages
+
+Each solution page (e.g. `/project/3d-laser-scan/`) is a JSON file in `src/content/solutions/`. The schema is in `src/content.config.ts`. Sections render only when they have data:
+
+- `intro`, `heroImage` (+ `heroCutout`: `true` for transparent product shots, which are shown on a light background)
+- `highlights`: the 4 feature cards
+- `blocks`: alternating text + image sections with bullet points
+- `specs`: technical specification cards
+- `datasheet`: PDF in `public/docs/datasheets/`, gated behind an email field
+- `video`: YouTube id (loads only on click)
+- `related`: slugs of related solution pages
+
+To add a solution, drop a new JSON file and its images in `src/assets/solutions/<slug>/`. It then appears automatically in its category page, the hub, and anywhere it's listed in `related`.
+
 ## Contact form
 
 The backend has not been chosen yet. Set `PUBLIC_CONTACT_FORM_ENDPOINT` (see `.env.example`) to a URL that accepts `POST` form data. Without it, the form validates but shows a "not connected yet" message.
@@ -65,7 +88,7 @@ The backend has not been chosen yet. Set `PUBLIC_CONTACT_FORM_ENDPOINT` (see `.e
 ## Migration status
 
 - [x] Homepage
-- [ ] Solutions (products, applications, technology, equipments, Cognex, humanoids)
+- [x] Solutions: hub, 6 category pages, 24 detail pages
 - [ ] Software (Vision Core, KAI Maker, GUI Builder, HMI Statistics)
 - [ ] Industries
 - [ ] About / Blog / Projects & ID

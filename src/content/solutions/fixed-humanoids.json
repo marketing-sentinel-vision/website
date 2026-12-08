@@ -1,0 +1,80 @@
+{
+  "title": "Fixed Humanoids",
+  "category": "humanoids",
+  "order": 1,
+  "seo": {
+    "title": "Fixed Humanoids - Sentinel Vision | Industrial Artificial Vision",
+    "description": null
+  },
+  "intro": [
+    "Fixed humanoid robots bring advanced robotic manipulation and artificial intelligence to industrial workstations. Combining human-like upper-body movements, coordinated robotic arms and intelligent vision systems, these solutions are designed to perform repetitive and complex tasks in structured production environments. Their adaptable configuration enables manufacturers to automate component handling, assembly assistance and machine operations while improving flexibility, consistency and production efficiency."
+  ],
+  "heroImage": "../../assets/solutions/fixed-humanoids/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "Dual-Arm Manipulation",
+      "text": "Coordinated robotic arms for handling components, tools and materials with greater flexibility."
+    },
+    {
+      "title": "AI-Powered Operation",
+      "text": "Artificial intelligence technologies supporting object recognition, task learning and robotic manipulation."
+    },
+    {
+      "title": "Advanced Machine Vision",
+      "text": "Integration of 2D and 3D vision systems for accurate object detection, positioning and robotic guidance."
+    },
+    {
+      "title": "Flexible Workstation Integration",
+      "text": "Adaptable configurations designed for integration into industrial workstations and automated production processes."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "Automated component handling, picking and positioning at industrial workstations, supporting repetitive manufacturing and material handling operations.",
+        "Dual-arm manipulation for assembly assistance, machine loading and unloading, and coordinated interaction with industrial equipment.",
+        "Vision-guided robotic operations for identifying, locating and manipulating components with different shapes, sizes and orientations."
+      ],
+      "image": "../../assets/solutions/fixed-humanoids/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Intelligent Manipulation for Industrial Production",
+      "bullets": [
+        "Human-like upper-body configurations with coordinated robotic arms, enabling flexible manipulation of components and interaction with industrial equipment.",
+        "Integration of artificial intelligence and advanced vision systems to support object localization, gripping, positioning and task execution in structured production environments.",
+        "Customized end effectors, application software and integration with PLC, MES and other industrial systems, enabling robotic solutions adapted to specific manufacturing requirements."
+      ],
+      "image": "../../assets/solutions/fixed-humanoids/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical Capabilities",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/fixed-humanoids/spec-1.webp",
+      "title": "Advanced Dual-Arm Robotics",
+      "text": "Robotic platforms with multiple degrees of freedom, coordinated arm movements and adaptable end effectors for component handling and industrial manipulation."
+    },
+    {
+      "icon": "../../assets/solutions/fixed-humanoids/spec-2.webp",
+      "title": "Intelligent Vision and Perception",
+      "text": "Integration of RGB-D cameras, 2D and 3D vision technologies and AI-based perception to support object recognition, localization and vision-guided manipulation."
+    },
+    {
+      "icon": "../../assets/solutions/fixed-humanoids/spec-3.webp",
+      "title": "Industrial Control and Integration",
+      "text": "Support for compatible robotic SDKs, APIs and industrial communication systems, enabling application development, equipment coordination and integration into automated production workstations."
+    }
+  ],
+  "datasheet": null,
+  "video": "5--K1iwENKc",
+  "related": [
+    "mobile-humanoids",
+    "dummy-cameras",
+    "dataman-8700-series"
+  ]
+}

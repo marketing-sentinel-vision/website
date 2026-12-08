@@ -1,0 +1,81 @@
+{
+  "title": "In-Sight 3D L38",
+  "category": "cognex",
+  "order": 5,
+  "seo": {
+    "title": "In-Sight 3D L38 - Sentinel Vision | Industrial Artificial Vision",
+    "description": null
+  },
+  "intro": [
+    "The Cognex In-Sight L38 Series combines advanced 3D laser scanning, artificial intelligence and powerful onboard processing to deliver precise and reliable industrial inspections. Designed for demanding manufacturing environments, it enables accurate height measurement, surface defect detection and complex component verification, helping manufacturers improve quality control, identify subtle imperfections and optimize production processes."
+  ],
+  "heroImage": "../../assets/solutions/in-sight-3d-l38/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": null,
+  "highlights": [
+    {
+      "title": "Advanced 3D Inspection",
+      "text": "Capture detailed surface profiles and measure depth variations."
+    },
+    {
+      "title": "AI-Powered Defect Detection",
+      "text": "Identify subtle defects using intelligent 3D analysis."
+    },
+    {
+      "title": "High-Precision Measurement",
+      "text": "Measure height, width and surface variations with accuracy."
+    },
+    {
+      "title": "Integrated Laser Technology",
+      "text": "High-contrast laser scanning for reliable 3D image acquisition."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "Three-dimensional inspection of industrial components, detecting surface defects, deformations and dimensional variations.",
+        "Precise measurement of heights, depths and surface profiles for automated dimensional and quality control.",
+        "Inspection of adhesive beads, gaskets and sealing applications, verifying material height, width and consistency."
+      ],
+      "image": "../../assets/solutions/in-sight-3d-l38/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Intelligent 3D Surface Inspection",
+      "bullets": [
+        "Detailed three-dimensional surface analysis, identifying subtle defects and geometric variations that conventional 2D inspection may not detect.",
+        "Combination of artificial intelligence and rule-based 3D measurement tools for accurate defect classification and dimensional verification.",
+        "Advanced laser scanning with integrated optics and flexible measurement ranges, enabling reliable inspection across different industrial applications."
+      ],
+      "image": "../../assets/solutions/in-sight-3d-l38/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical Specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/in-sight-3d-l38/spec-1.webp",
+      "title": "AI-Powered 3D Processing",
+      "text": "Embedded AI and advanced 3D vision tools enable accurate defect detection, surface analysis and dimensional measurement using detailed point cloud data."
+    },
+    {
+      "icon": "../../assets/solutions/in-sight-3d-l38/spec-2.webp",
+      "title": "High-Precision Laser Profiling",
+      "text": "Integrated laser technology with 1,920 points per profile and measurement ranges adapted to different inspection requirements, delivering detailed 3D surface information."
+    },
+    {
+      "icon": "../../assets/solutions/in-sight-3d-l38/spec-3.webp",
+      "title": "Flexible Software and Connectivity",
+      "text": "In-Sight Vision Suite software combines intuitive configuration with advanced 2D and 3D tools, while industrial communication protocols enable integration with PLCs and automated production systems."
+    }
+  ],
+  "datasheet": "/docs/datasheets/Datasheet_ISL38_EN.pdf",
+  "video": null,
+  "related": [
+    "mobile-humanoids",
+    "fixed-humanoids",
+    "dummy-cameras"
+  ],
+  "group": "3D Vision"
+}

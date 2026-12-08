@@ -1,0 +1,80 @@
+{
+  "title": "Bead Inspection",
+  "category": "products",
+  "order": 3,
+  "seo": {
+    "title": "Bead Inspection Systems | Sentinel Vision",
+    "description": "Advanced bead inspection systems for accurate sealant and adhesive verification, ensuring quality control and reliable industrial production."
+  },
+  "intro": [
+    "Our Bead Inspection solution implements a high-precision industrial machine vision system designed to immediately and automatically verify the application of beads , adhesive fillets , sealant , resin , or other dispensed materials on parts or components ."
+  ],
+  "heroImage": "../../assets/solutions/bead-inspection/hero.webp",
+  "heroCutout": false,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "360º Inspection",
+      "text": "Carried out along the adhesive path."
+    },
+    {
+      "title": "0 defects",
+      "text": "The correction is performed automatically."
+    },
+    {
+      "title": "Speed",
+      "text": "Up to 200 mm/s."
+    },
+    {
+      "title": "In-line Inspection",
+      "text": "Inspection during the dispensing process minimises time and defects, eliminating additional cycle time. A single inspection system ensures comprehensive coverage without dimensional limitations."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "In-line inspection",
+      "bullets": [
+        "Immediate results enable instant rejection or automatic correction, reducing waste, rework, and the risk of failures in critical applications.",
+        "Interconnected sensors enable the analysis of each produced unit, ensuring complete individual inspection and full traceability.",
+        "Material verification during or immediately after application of the solution, without the need for pauses."
+      ],
+      "image": "../../assets/solutions/bead-inspection/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Dispensing quality inspection",
+      "bullets": [
+        "Verification of the trajectory and correct position of the bead on the part, ensuring that the material has been applied in the intended location.",
+        "Measurement of the bead width, height, and volume, as well as the detection of discontinuities, adhesion failures, texture variations, or irregular application.",
+        "Automatic generation of records and reports with data for each part, time, measured parameters, and conformity or rejection."
+      ],
+      "image": "../../assets/solutions/bead-inspection/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/bead-inspection/spec-1.webp",
+      "title": "Dispensing with real-time inspection",
+      "text": "Inspection during the dispensing process, enabling online measurements and trajectory corrections. Integration with Cartesian robots or 6-axis robots."
+    },
+    {
+      "icon": "../../assets/solutions/bead-inspection/spec-2.webp",
+      "title": "High precision",
+      "text": "Blue Laser Camera, class 2. Working distance: Z: 57 to 192 mm. X: 45 to 100 mm. Resolution: Z: 10 to 20 µm. X: 40 to 70 µm."
+    },
+    {
+      "icon": "../../assets/solutions/bead-inspection/spec-3.webp",
+      "title": "Easy Configuration",
+      "text": "Creation of 3D images with automatic trajectory detection and continuous learning capability. A single software solution for all applications, enabling additional inspections to be performed simultaneously."
+    }
+  ],
+  "datasheet": "/docs/datasheets/Flyer-SENTINEL-Bead-Inspection.pdf",
+  "video": null,
+  "related": [
+    "3d-laser-scan",
+    "poka-yoke",
+    "smart-line"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Mobile Humanoids",
+  "category": "humanoids",
+  "order": 0,
+  "seo": {
+    "title": "Mobile Humanoids - Sentinel Vision | Industrial Artificial Vision",
+    "description": null
+  },
+  "intro": [
+    "Mobile humanoid robots combine advanced mobility, artificial intelligence and robotic manipulation to support flexible industrial automation. Equipped with intelligent navigation systems, coordinated robotic arms and machine vision technologies, these solutions can move between workstations and perform different tasks within structured production environments. Their adaptable design enables manufacturers to explore new possibilities in material handling, machine tending and industrial operations, improving flexibility and efficiency across manufacturing processes."
+  ],
+  "heroImage": "../../assets/solutions/mobile-humanoids/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "Autonomous Navigation",
+      "text": "Intelligent mobility and navigation technologies for movement between industrial workstations and production areas."
+    },
+    {
+      "title": "Advanced Robotic Manipulation",
+      "text": "Coordinated robotic arms and adaptable gripping systems for handling components, tools and materials."
+    },
+    {
+      "title": "AI and Machine Vision",
+      "text": "Integration of artificial intelligence and 2D and 3D vision technologies for object recognition, positioning and robotic guidance."
+    },
+    {
+      "title": "Flexible Industrial Integration",
+      "text": "Adaptable robotic platforms designed for integration with production equipment, industrial systems and manufacturing processes."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "Automated transportation and handling of components, boxes and materials between different production stations, supporting flexible manufacturing and intralogistics operations.",
+        "Machine loading and unloading, component picking and positioning across multiple workstations, reducing the need for dedicated automation at every production point.",
+        "Vision-guided robotic manipulation for identifying, locating and handling components with different shapes, dimensions and orientations in industrial environments."
+      ],
+      "image": "../../assets/solutions/mobile-humanoids/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Intelligent Mobility for Industrial Automation",
+      "bullets": [
+        "Mobile humanoid platforms with bipedal or wheeled configurations, combining autonomous movement and robotic manipulation to support operations across different manufacturing areas.",
+        "Advanced perception technologies, including machine vision, depth cameras and LiDAR, enabling environmental awareness, object localization and navigation in structured industrial environments.",
+        "Customized gripping solutions, application software and integration with PLC, MES and other industrial systems, supporting reliable task execution and coordination with existing production equipment."
+      ],
+      "image": "../../assets/solutions/mobile-humanoids/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical Capabilities",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/mobile-humanoids/spec-1.webp",
+      "title": "Intelligent Navigation and Mobility",
+      "text": "Integration of autonomous navigation technologies, LiDAR, depth sensors and motion control systems to support movement, obstacle detection and positioning within industrial facilities."
+    },
+    {
+      "icon": "../../assets/solutions/mobile-humanoids/spec-2.webp",
+      "title": "Advanced Vision and Manipulation",
+      "text": "Combination of coordinated robotic arms, adaptable end effectors, 2D and 3D machine vision and AI-based perception for component recognition, handling and vision-guided operations."
+    },
+    {
+      "icon": "../../assets/solutions/mobile-humanoids/spec-3.webp",
+      "title": "Industrial Control and Connectivity",
+      "text": "Support for compatible robotic SDKs, APIs, ROS 2 and industrial communication systems, enabling customized application development, equipment coordination and integration into automated production processes."
+    }
+  ],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "fixed-humanoids",
+    "dummy-cameras",
+    "dataman-8700-series"
+  ]
+}

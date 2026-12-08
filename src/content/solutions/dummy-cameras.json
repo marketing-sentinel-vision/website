@@ -1,0 +1,81 @@
+{
+  "title": "Dummy Cameras",
+  "category": "cognex",
+  "order": 9,
+  "seo": {
+    "title": "Dummy Cameras - Sentinel Vision | Industrial Artificial Vision",
+    "description": null
+  },
+  "intro": [
+    "Cognex Industrial Cameras (CIC) deliver high-quality image acquisition for demanding machine vision applications. With a wide range of area scan and line scan cameras, high-resolution sensors and flexible connectivity options, the CIC portfolio supports accurate industrial inspection and automated quality control. Designed for integration with external vision processing systems, these cameras provide the flexibility needed for different production environments and inspection requirements."
+  ],
+  "heroImage": "../../assets/solutions/dummy-cameras/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "High-Resolution Imaging",
+      "text": "Capture detailed images with industrial sensors offering resolutions up to 65 MP."
+    },
+    {
+      "title": "Area Scan and Line Scan",
+      "text": "Flexible imaging technologies for inspecting individual components or continuous materials."
+    },
+    {
+      "title": "High-Speed Data Transfer",
+      "text": "Multiple interface options, including GigE, 5GigE, 10GigE and USB 3.0."
+    },
+    {
+      "title": "Flexible System Integration",
+      "text": "Adaptable camera configurations for integration into industrial machine vision systems."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "High-resolution inspection of industrial components, enabling dimensional measurement, defect detection and quality control across different manufacturing processes.",
+        "Continuous inspection of moving materials, including textiles, films, labels and packaging, using line scan technology for detailed image acquisition.",
+        "Accurate image acquisition for automated assembly verification, component positioning and product traceability in industrial production environments."
+      ],
+      "image": "../../assets/solutions/dummy-cameras/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Flexible Imaging for Industrial Vision",
+      "bullets": [
+        "A comprehensive range of area scan and line scan cameras designed to meet different resolution, speed and field-of-view requirements.",
+        "Monochrome and color sensor options, combined with global and rolling shutter technologies, enable image acquisition adapted to different inspection conditions.",
+        "Industrial connectivity, compact designs and integration with compatible vision processing software provide the flexibility required for reliable automated inspection systems."
+      ],
+      "image": "../../assets/solutions/dummy-cameras/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical Specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/dummy-cameras/spec-1.webp",
+      "title": "High-Resolution Image Sensors",
+      "text": "CMOS sensor options with resolutions ranging from standard industrial imaging to 65 MP, supporting detailed image acquisition for demanding machine vision applications."
+    },
+    {
+      "icon": "../../assets/solutions/dummy-cameras/spec-2.webp",
+      "title": "Area Scan and Line Scan Technology",
+      "text": "Area scan cameras capture complete images of individual components, while line scan cameras acquire successive image lines for inspecting continuous materials and moving products."
+    },
+    {
+      "icon": "../../assets/solutions/dummy-cameras/spec-3.webp",
+      "title": "Industrial Interfaces and Integration",
+      "text": "Las opciones de comunicación incluyen GigE, 5GigE, 10GigE y USB 3.0, con diferentes tipos de montura de objetivos, tecnologías de obturador y opciones de protección industrial, según el modelo seleccionado."
+    }
+  ],
+  "datasheet": "/docs/datasheets/CIC-Datasheet_8-7-23.pdf",
+  "video": null,
+  "related": [
+    "mobile-humanoids",
+    "fixed-humanoids",
+    "dataman-8700-series"
+  ],
+  "group": "Accessories"
+}

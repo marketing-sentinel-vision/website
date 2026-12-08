@@ -1,0 +1,70 @@
+{
+  "title": "360º View Inspection",
+  "category": "applications",
+  "order": 2,
+  "seo": {
+    "title": "360 Degree Inspection | Sentinel Vision",
+    "description": "360 degree inspection systems for machine vision, ensuring complete quality control, defect detection and production automation."
+  },
+  "intro": [
+    "The 360° View Inspection provides complete inspection of the external surface of cylindrical and circular components, ensuring reliable quality control throughout the production process. It is ideal for bottle and container inspection, cap and closure verification, tube and cylinder quality control, circular metal component inspection, and printing and marking validation, detecting defects, contamination, dimensional deviations and coding errors with high accuracy and speed."
+  ],
+  "heroImage": "../../assets/solutions/360-view-inspection/hero.webp",
+  "heroCutout": false,
+  "highlightsTitle": null,
+  "highlights": [
+    {
+      "title": "360° Surface Coverage",
+      "text": "Inspects the entire external surface of cylindrical objects."
+    },
+    {
+      "title": "High-Speed Inspection",
+      "text": "Keeps up with high-volume production without reducing throughput."
+    },
+    {
+      "title": "Flexible Configurations",
+      "text": "Available with multi-camera, rotating part or single-camera setups."
+    },
+    {
+      "title": "Reliable Defect Detection",
+      "text": "Identifies scratches, cracks, print defects and surface imperfections."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "360º High Speed Production Line Inspection",
+      "bullets": [
+        "This solution uses three cameras positioned at 90º intervals around the object to capture its entire surface as it moves. It enables very fast inspections without interrupting production flow and is ideal for high volume, high speed industrial environments.",
+        "This solution allows full visualization of the object’s side surface from top to base, ensuring continuous and uniform inspection of the entire surface."
+      ],
+      "image": "../../assets/solutions/360-view-inspection/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "360º Inspection with Part Rotation",
+      "bullets": [
+        "This solution combines 360º inspection with advanced image and industrial data analysis systems, enabling detection of micro defects, quality deviations and failure patterns as production runs.",
+        "Using this information, it is possible to act immediately on recurring issues, optimize process parameters and reduce waste, increasing quality consistency and overall production line efficiency."
+      ],
+      "image": "../../assets/solutions/360-view-inspection/block-2.webp",
+      "imageFirst": true
+    },
+    {
+      "title": "360º Inspection with a Single Camera",
+      "bullets": [
+        "This solution uses a 2D camera equipped with a 360º lens to inspect the entire side surface of the object in a single image. It is a simple and cost effective solution, suitable for small objects and inspection areas close to the top. It offers good coverage with lower hardware complexity."
+      ],
+      "image": null,
+      "imageFirst": false
+    }
+  ],
+  "specsTitle": null,
+  "specs": [],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "ocr-datamatrix",
+    "bin-picking",
+    "robot-guidance"
+  ]
+}

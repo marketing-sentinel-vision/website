@@ -1,0 +1,80 @@
+{
+  "title": "Vision Edge",
+  "category": "equipments",
+  "order": 0,
+  "seo": {
+    "title": "Vision Edge AI Vision System | Sentinel Vision",
+    "description": "Vision Edge is Sentinel Vision's Edge AI vision system for real-time inspection, defect detection, quality control and industrial automation."
+  },
+  "intro": [
+    "The Vision Edge from Sentinel Vision is a compact industrial system that brings together, in a single unit, the entire ecosystem required for a machine vision solution on the factory floor. From the industrial PC running the Vision Core software, to the touchscreen monitor and the various communication interfaces with cameras and other peripherals, it is a complete, robust and standardized solution, widely used across SENTINEL projects."
+  ],
+  "heroImage": "../../assets/solutions/vision-edge/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "Standard and compact solution",
+      "text": "Adaptable to the production line to reduce footprint and optimize space usage."
+    },
+    {
+      "title": "Electrical cabinet with all components",
+      "text": "Integrates industrial PC, UPS, digital I/O board, touchscreen monitor, 24V power supply and all required peripherals."
+    },
+    {
+      "title": "Direct connection to the production line",
+      "text": "24V UPS ensures continuous operation, even in case of power failure."
+    },
+    {
+      "title": "Real-Time AI Processing",
+      "text": "High-speed AI inspection for demanding production lines."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "Steel enclosure.",
+        "Ventilation to handle temperature variations.",
+        "External signaling in addition to the graphical interface."
+      ],
+      "image": "../../assets/solutions/vision-edge/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "On-site operation",
+      "bullets": [
+        "Installation next to the production line with all components integrated.",
+        "Direct connection to machine signals and external devices.",
+        "Structure designed for cable organization and continuous operation."
+      ],
+      "image": "../../assets/solutions/vision-edge/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/vision-edge/spec-1.webp",
+      "title": "Industrial touchscreen monitor",
+      "text": "Resistive touchscreen designed for industrial environments, usable with gloves and suitable for direct operation on the factory floor."
+    },
+    {
+      "icon": "../../assets/solutions/vision-edge/spec-2.webp",
+      "title": "System with integrated 24V UPS",
+      "text": "Ensures the system continues operating in case of power failure, including both monitor and PC."
+    },
+    {
+      "icon": "../../assets/solutions/vision-edge/spec-3.webp",
+      "title": "Digital inputs and outputs (8 IN / 8 OUT)",
+      "text": "Allows connection of sensors and control of actuators, including activation of pneumatic systems or part rejection mechanisms."
+    }
+  ],
+  "datasheet": "/docs/datasheets/Flyer-Vision-Edge.pdf",
+  "video": null,
+  "related": [
+    "mobile-humanoids",
+    "fixed-humanoids",
+    "dummy-cameras"
+  ]
+}

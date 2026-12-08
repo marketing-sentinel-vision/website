@@ -1,0 +1,81 @@
+{
+  "title": "3D Area Scanning",
+  "category": "cognex",
+  "order": 6,
+  "seo": {
+    "title": "3D Area Scanning - Sentinel Vision | Industrial Artificial Vision",
+    "description": null
+  },
+  "intro": [
+    "The Cognex 3D Area Scanning system combines high-resolution 3D imaging, advanced acquisition technology and powerful machine vision tools to deliver accurate and reliable industrial inspections. Designed for demanding manufacturing environments, it captures detailed three-dimensional data for precise dimensional measurement, assembly verification and robotic guidance, helping manufacturers improve quality control, automate complex tasks and optimize production efficiency."
+  ],
+  "heroImage": "../../assets/solutions/3d-area-scanning/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "High-Resolution 3D Imaging",
+      "text": "Capture detailed 3D point clouds with over 1.5 million data points."
+    },
+    {
+      "title": "Rapid 3D Acquisition",
+      "text": "Acquire complete 3D images in as little as 200 milliseconds."
+    },
+    {
+      "title": "Accurate 3D Measurement",
+      "text": "Measure component geometry with factory-calibrated precision."
+    },
+    {
+      "title": "Advanced 3D Vision Tools",
+      "text": "Locate and inspect complex parts using powerful VisionPro technology."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "Three-dimensional inspection of industrial components, verifying assembly completeness, positioning and geometric characteristics.",
+        "Precise dimensional measurement and surface analysis using high-resolution 3D point cloud data for automated quality control.",
+        "Robotic guidance and part localization, enabling accurate positioning and handling of components in automated production systems."
+      ],
+      "image": "../../assets/solutions/3d-area-scanning/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "High-Precision 3D Area Inspection",
+      "bullets": [
+        "Detailed three-dimensional inspection of complete areas, capturing complex component geometries and fine features in a single acquisition.",
+        "Advanced 3D LightBurst technology with high dynamic range imaging, enabling reliable acquisition of detailed surfaces under challenging contrast conditions.",
+        "Flexible fields of view and factory-calibrated measurement capabilities, supporting accurate inspection of components of different sizes and geometries."
+      ],
+      "image": "../../assets/solutions/3d-area-scanning/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical Specifications",
+  "specs": [
+    {
+      "icon": null,
+      "title": "High-Resolution 3D Acquisition",
+      "text": "3D LightBurst technology captures over 1.5 million 3D data points in as little as 200 milliseconds, enabling detailed inspection of complete areas."
+    },
+    {
+      "icon": null,
+      "title": "Factory-Calibrated 3D Measurement",
+      "text": "Factory-calibrated 3D imaging with multiple fields of view and measurement ranges, delivering accurate and repeatable dimensional results in real-world units."
+    },
+    {
+      "icon": null,
+      "title": "VisionPro 3D Integration",
+      "text": "Powerful VisionPro 3D tools, including PatMax 3D, support advanced part localization, assembly verification and robotic guidance through high-speed 10 Gigabit Ethernet connectivity."
+    }
+  ],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "mobile-humanoids",
+    "fixed-humanoids",
+    "dummy-cameras"
+  ],
+  "group": "3D Vision"
+}

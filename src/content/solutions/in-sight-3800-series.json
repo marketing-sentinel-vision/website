@@ -1,0 +1,81 @@
+{
+  "title": "In-Sight 3800 Series",
+  "category": "cognex",
+  "order": 1,
+  "seo": {
+    "title": "In-Sight 3800 Series - Sentinel Vision | Industrial Artificial Vision",
+    "description": null
+  },
+  "intro": [
+    "The Cognex In-Sight 3800 Series combines high-speed image processing, advanced artificial intelligence and traditional machine vision tools to deliver accurate and reliable quality inspections, even in demanding industrial environments."
+  ],
+  "heroImage": "../../assets/solutions/in-sight-3800-series/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "High-Speed Inspection",
+      "text": "Fast image processing for demanding production lines."
+    },
+    {
+      "title": "Advanced AI Technology",
+      "text": "Detect defects and classify products with intelligent vision tools."
+    },
+    {
+      "title": "High-Resolution Imaging",
+      "text": "Capture fine details for precise and reliable inspections."
+    },
+    {
+      "title": "Flexible Integration",
+      "text": "Adaptable hardware and software for different industrial applications."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "Automatic detection of product defects, missing components and assembly errors, ensuring consistent quality control.",
+        "High-precision dimensional measurement, part positioning and visual inspection using advanced image analysis.",
+        "AI-powered product classification, optical character recognition (OCR) and automated quality verification."
+      ],
+      "image": "../../assets/solutions/in-sight-3800-series/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "High-Performance Machine Vision",
+      "bullets": [
+        "High-speed inspection at critical production points, ensuring reliable quality control without compromising productivity.",
+        "Combination of artificial intelligence and traditional vision tools for accurate detection, measurement and classification of components.",
+        "High-resolution imaging and flexible illumination options, allowing reliable inspection of complex parts and challenging surfaces."
+      ],
+      "image": "../../assets/solutions/in-sight-3800-series/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical Specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/in-sight-3800-series/spec-1.webp",
+      "title": "High-Speed AI Processing",
+      "text": "Powerful onboard processing combines edge learning and traditional vision tools to deliver fast, reliable inspection results directly on the production line."
+    },
+    {
+      "icon": "../../assets/solutions/in-sight-3800-series/spec-2.webp",
+      "title": "High-Resolution Vision",
+      "text": "Image sensors with resolutions up to 16 MP capture fine details, enabling accurate inspection, measurement and defect detection."
+    },
+    {
+      "icon": "../../assets/solutions/in-sight-3800-series/spec-3.webp",
+      "title": "Flexible Software and Connectivity",
+      "text": "In-Sight Vision Suite software simplifies application setup, while industrial communication protocols and configurable optics support integration into existing production systems."
+    }
+  ],
+  "datasheet": "/docs/datasheets/Datasheet_IS3800_EN.pdf",
+  "video": null,
+  "related": [
+    "mobile-humanoids",
+    "fixed-humanoids",
+    "dummy-cameras"
+  ],
+  "group": "2D Vision"
+}

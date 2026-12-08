@@ -1,0 +1,62 @@
+{
+  "title": "Robot Guidance",
+  "category": "applications",
+  "order": 3,
+  "seo": {
+    "title": "Robot Guidance Systems | Sentinel Vision",
+    "description": "Robot guidance systems using machine vision for accurate positioning, object detection and automated industrial processes."
+  },
+  "intro": [
+    "The Robot Guidance solution provides precise guidance for industrial robots, using machine vision for positioning, alignment and task execution with high accuracy and flexibility"
+  ],
+  "heroImage": "../../assets/solutions/robot-guidance/hero.webp",
+  "heroCutout": false,
+  "highlightsTitle": null,
+  "highlights": [
+    {
+      "title": "Real-Time Positioning",
+      "text": "Identifies the exact position and orientation of every part instantly."
+    },
+    {
+      "title": "Precise Robot Guidance",
+      "text": "Guides robotic movements with high accuracy and reliability."
+    },
+    {
+      "title": "Flexible Automation",
+      "text": "Handles random, moving and irregularly positioned components."
+    },
+    {
+      "title": "2D & 3D Vision",
+      "text": "Advanced vision systems ensure intelligent robotic guidance."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Robot Guidance with 3D Vision",
+      "bullets": [
+        "The Robot Guidance solution with 3D vision combines three dimensional sensors with advanced image processing algorithms to create an accurate spatial reconstruction of parts in a real environment. The robot becomes able to understand depth, inclination, volume and the exact geometry of objects before handling.",
+        "By allowing complete perception of space, 3D vision enables smarter movements, avoids collisions, improves fitting accuracy and reduces waste, significantly increasing the overall efficiency of the robotic cell."
+      ],
+      "image": "../../assets/solutions/robot-guidance/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Robot Guidance with Simplified System",
+      "bullets": [
+        "This solution uses a single high resolution camera for applications where parts have regular geometry and more predictable positions. Through artificial vision algorithms, the system quickly identifies the location and orientation of objects, guiding the robot with high reliability.",
+        "Despite the lower hardware complexity, it offers excellent performance in terms of precision and speed, making it a very efficient option for automation of stable and standardised processes."
+      ],
+      "image": "../../assets/solutions/robot-guidance/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": null,
+  "specs": [],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "ocr-datamatrix",
+    "bin-picking",
+    "360-view-inspection"
+  ]
+}

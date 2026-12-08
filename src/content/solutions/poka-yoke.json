@@ -1,0 +1,80 @@
+{
+  "title": "Poka Yoke",
+  "category": "products",
+  "order": 1,
+  "seo": {
+    "title": "Poka Yoke Machine Vision Solutions | Sentinel Vision",
+    "description": "Machine vision Poka Yoke solutions for error proofing, assembly verification, quality inspection and automated manufacturing."
+  },
+  "intro": [
+    "The Sentinel Vision Poka Yoke solution applies the mistake proofing principle to prevent failures in assembly processes, particularly in the automotive sector. It combines 2D and 3D machine vision with artificial intelligence to ensure 100 percent component inspection, complete image traceability, and reliable detection."
+  ],
+  "heroImage": "../../assets/solutions/poka-yoke/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "0 missing components",
+      "text": "Automatic detection of assembly errors."
+    },
+    {
+      "title": "100% customisable for different product models",
+      "text": "Adaptation to different product models."
+    },
+    {
+      "title": "100% image traceability",
+      "text": "Visual record of all inspections."
+    },
+    {
+      "title": "AI-Powered Vision",
+      "text": "Advanced 2D and 3D machine vision with artificial intelligence."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Graphical and mobile interface",
+      "bullets": [
+        "An intuitive graphical dashboard that allows the configuration of 2D and 3D cameras, electric axes, and machine signals, with real-time control.",
+        "Visualisation of statistics, alarms, and results directly on a mobile device.",
+        "Real-time parameter adjustments without the need to stop the production line."
+      ],
+      "image": "../../assets/solutions/poka-yoke/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "AI for the control of multiple components",
+      "bullets": [
+        "The KAI Maker platform connects the system to the cloud and enables predictive analytics, real-time processing of 2D and 3D images, and automatic adjustments based on production data.",
+        "Machine learning algorithms identify correct assembly patterns and anomalies such as mispositioned or missing parts, ensuring validation of each component before proceeding in the process.",
+        "The system provides adaptive feedback to adjust tolerances or positioning and maintains a complete history for traceability, continuous improvement, and future model training."
+      ],
+      "image": "../../assets/solutions/poka-yoke/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/poka-yoke/spec-1.webp",
+      "title": "Standard solution for automotive doors",
+      "text": "A standard solution that can be adapted to different door shapes and sizes, with a configuration of more than 100 inspection checks completed in 30 seconds."
+    },
+    {
+      "icon": "../../assets/solutions/poka-yoke/spec-2.webp",
+      "title": "Precision solution",
+      "text": "An innovative solution to analyse the quality of automotive door components. It achieves an accuracy of 0.1 mm in the positioning of certain components, such as connectors or springs."
+    },
+    {
+      "icon": "../../assets/solutions/poka-yoke/spec-3.webp",
+      "title": "Perfect combination of 3D, 2D, and AI",
+      "text": "With multiple cameras using different technologies, we combine artificial intelligence algorithms to inspect all product characteristics."
+    }
+  ],
+  "datasheet": "/docs/datasheets/Flyer-SENTINEL-Poka-Yoke.pdf",
+  "video": null,
+  "related": [
+    "3d-laser-scan",
+    "smart-line",
+    "bead-inspection"
+  ]
+}

@@ -1,0 +1,35 @@
+---
+import { getLangFromUrl, localizePath } from '@/i18n/utils';
+
+export interface Crumb { label: string; href?: string }
+interface Props { items: Crumb[]; tone?: 'light' | 'dark' }
+const { items, tone = 'light' } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const all: Crumb[] = [{ label: 'Home', href: '/' }, ...items];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: all.map((c, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.label,
+    ...(c.href ? { item: new URL(localizePath(c.href, lang), Astro.site).href } : {}),
+  })),
+};
+---
+<nav aria-label="Breadcrumb" class:list={['text-sm', tone === 'light' ? 'text-white/60' : 'text-muted']}>
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    {all.map((c, i) => (
+      <li class="flex items-center gap-2">
+        {i > 0 && <span aria-hidden="true" class="opacity-50">/</span>}
+        {c.href && i < all.length - 1 ? (
+          <a href={localizePath(c.href, lang)} class:list={['transition-colors', tone === 'light' ? 'hover:text-white' : 'hover:text-brand-700']}>{c.label}</a>
+        ) : (
+          <span aria-current="page" class:list={[tone === 'light' ? 'text-white' : 'text-ink', 'font-semibold']}>{c.label}</span>
+        )}
+      </li>
+    ))}
+  </ol>
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />

@@ -1,0 +1,81 @@
+{
+  "title": "In-Sight 9000 Series",
+  "category": "cognex",
+  "order": 4,
+  "seo": {
+    "title": "In-Sight 9000 Series - Sentinel Vision | Industrial Artificial Vision",
+    "description": null
+  },
+  "intro": [
+    "The Cognex In-Sight 9000 Series combines ultra-high-resolution imaging, advanced machine vision tools and powerful onboard processing to deliver accurate and reliable industrial inspections. Designed for demanding manufacturing environments, it enables precise dimensional measurement, defect detection and component verification across large inspection areas, helping manufacturers improve quality control while maintaining efficient production processes."
+  ],
+  "heroImage": "../../assets/solutions/in-sight-9000-series/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "Ultra-High-Resolution Imaging",
+      "text": "Capture fine details across large inspection areas."
+    },
+    {
+      "title": "Area and Line Scan Technology",
+      "text": "Inspect stationary and continuously moving products."
+    },
+    {
+      "title": "Advanced Vision Tools",
+      "text": "Perform accurate measurements, detection and part positioning."
+    },
+    {
+      "title": "Industrial Connectivity",
+      "text": "Integrate seamlessly with PLCs and automated production systems."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "High-resolution inspection of large components and surfaces, detecting visual defects and verifying product quality.",
+        "Precise dimensional measurement, pattern recognition and component positioning using advanced 2D image analysis.",
+        "Continuous inspection of moving materials, cylindrical products and industrial surfaces using line scan technology."
+      ],
+      "image": "../../assets/solutions/in-sight-9000-series/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Ultra-High-Resolution Industrial Vision",
+      "bullets": [
+        "Detailed inspection of large production areas, capturing small features without compromising the overall field of view.",
+        "Flexible area scan and line scan configurations for accurate inspection of stationary parts and continuously moving materials.",
+        "Advanced rule-based vision tools and integrated processing for reliable measurement, defect detection and automated quality control."
+      ],
+      "image": "../../assets/solutions/in-sight-9000-series/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical Specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/in-sight-9000-series/spec-1.webp",
+      "title": "High-Resolution Image Acquisition",
+      "text": "Area scan sensors with resolutions up to 12 MP and line scan technology producing images up to 32 MP for detailed industrial inspection."
+    },
+    {
+      "icon": "../../assets/solutions/in-sight-9000-series/spec-2.webp",
+      "title": "Advanced Vision Processing",
+      "text": "Integrated processing with powerful rule-based vision tools for precise measurement, pattern recognition and reliable quality verification."
+    },
+    {
+      "icon": "../../assets/solutions/in-sight-9000-series/spec-3.webp",
+      "title": "Flexible Software and Connectivity",
+      "text": "In-Sight Explorer software simplifies inspection configuration, while industrial communication protocols enable integration with PLCs and automated production systems."
+    }
+  ],
+  "datasheet": "/docs/datasheets/Datasheet_IS9000.pdf",
+  "video": null,
+  "related": [
+    "mobile-humanoids",
+    "fixed-humanoids",
+    "dummy-cameras"
+  ],
+  "group": "2D Vision"
+}

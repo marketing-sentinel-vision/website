@@ -1,0 +1,81 @@
+{
+  "title": "DataMan 8700 Series",
+  "category": "cognex",
+  "order": 8,
+  "seo": {
+    "title": "DataMan 8700 Series - Sentinel Vision | Industrial Artificial Vision",
+    "description": null
+  },
+  "intro": [
+    "The Cognex DataMan 8700 Series delivers reliable handheld barcode reading in demanding industrial environments. Designed to decode 1D, 2D and direct part mark (DPM) codes, these rugged readers combine advanced decoding algorithms, flexible illumination and ergonomic operation. With corded and wireless configurations, the series supports efficient product identification and traceability throughout manufacturing, assembly and quality control processes."
+  ],
+  "heroImage": "../../assets/solutions/dataman-8700-series/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "Main Features",
+  "highlights": [
+    {
+      "title": "Advanced Barcode Decoding",
+      "text": "Reliable reading of 1D, 2D and challenging direct part mark codes."
+    },
+    {
+      "title": "Industrial-Grade Durability",
+      "text": "IP67-rated housing designed to withstand harsh industrial conditions and repeated drops."
+    },
+    {
+      "title": "Flexible Illumination Technology",
+      "text": "Adaptable lighting options for reading codes on different materials and surfaces."
+    },
+    {
+      "title": "Corded and Wireless Options",
+      "text": "Flexible connectivity for industrial workstations and mobile scanning operations."
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Multiple Applications",
+      "bullets": [
+        "Reading Data Matrix and other direct part mark codes on metal, plastic and electronic components, ensuring reliable identification throughout manufacturing processes.",
+        "Tracking parts and assemblies across production stations, supporting accurate product identification and complete traceability.",
+        "Scanning printed labels, packaging and components during quality control, material handling and logistics operations."
+      ],
+      "image": "../../assets/solutions/dataman-8700-series/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Reliable Handheld Barcode Reading",
+      "bullets": [
+        "Advanced decoding algorithms designed to read damaged, low-contrast and difficult codes, reducing manual reading errors and improving production efficiency.",
+        "Ergonomic design with an integrated OLED display and immediate operator feedback, making everyday scanning and configuration easier.",
+        "Robust construction, flexible illumination and multiple communication options, enabling reliable operation across demanding industrial environments."
+      ],
+      "image": "../../assets/solutions/dataman-8700-series/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": "Technical Specifications",
+  "specs": [
+    {
+      "icon": "../../assets/solutions/dataman-8700-series/spec-1.webp",
+      "title": "Advanced 1D, 2D and DPM Reading",
+      "text": "High-performance decoding technology supports a wide range of industrial symbologies, including Code 128, Data Matrix, QR Code and PDF417, as well as challenging direct part marks."
+    },
+    {
+      "icon": "../../assets/solutions/dataman-8700-series/spec-2.webp",
+      "title": "Rugged Industrial Protection",
+      "text": "IP67-rated construction provides protection against dust and water, with resistance to repeated drops from heights of up to 2.5 metres onto concrete."
+    },
+    {
+      "icon": "../../assets/solutions/dataman-8700-series/spec-3.webp",
+      "title": "Flexible Industrial Connectivity",
+      "text": "Corded and wireless configurations support Ethernet, USB, RS-232, Bluetooth and Wi-Fi, depending on the selected model, for integration with industrial systems and workflows."
+    }
+  ],
+  "datasheet": "/docs/datasheets/Datasheet_DM8700_EN.pdf",
+  "video": null,
+  "related": [
+    "mobile-humanoids",
+    "fixed-humanoids",
+    "dummy-cameras"
+  ],
+  "group": "Readers"
+}

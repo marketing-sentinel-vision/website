@@ -1,0 +1,57 @@
+---
+/**
+ * Gated datasheet download. Mirrors the current site: the visitor leaves an email
+ * and the PDF opens. If PUBLIC_DATASHEET_FORM_ENDPOINT (or the contact endpoint) is set,
+ * the email + page info are POSTed there first.
+ */
+interface Props { href: string; productTitle: string }
+const { href, productTitle } = Astro.props;
+const uid = `ds-email-${productTitle.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+const endpoint =
+  (import.meta.env.PUBLIC_DATASHEET_FORM_ENDPOINT as string | undefined) ||
+  (import.meta.env.PUBLIC_CONTACT_FORM_ENDPOINT as string | undefined) ||
+  '';
+---
+<div id="datasheet" class="flex h-full flex-col rounded-3xl bg-brand-800 p-8 text-white sm:p-10">
+  <span class="flex size-12 items-center justify-center rounded-xl bg-white/10">
+    <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.63a3.38 3.38 0 0 0-3.38-3.37h-1.5A1.13 1.13 0 0 1 13.5 7.13v-1.5a3.38 3.38 0 0 0-3.38-3.38H8.25m.75 12 3 3m0 0 3-3m-3 3v-6m-1.5-9H5.63c-.62 0-1.13.5-1.13 1.13v17.25c0 .62.5 1.12 1.13 1.12h12.75c.62 0 1.12-.5 1.12-1.12V11.25a9 9 0 0 0-9-9Z" /></svg>
+  </span>
+  <h2 class="mt-6 text-2xl font-bold text-white">Technical Specification</h2>
+  <p class="mt-2 text-white/75">Download the {productTitle} datasheet (PDF).</p>
+  <form class="datasheet-form mt-8 flex flex-col gap-3 sm:flex-row" data-href={href} data-endpoint={endpoint} data-product={productTitle}>
+    <label class="sr-only" for={uid}>Email Address</label>
+    <input
+      id={uid}
+      type="email"
+      name="email"
+      required
+      autocomplete="email"
+      placeholder="Email Address"
+      class="min-w-0 flex-1 rounded-full border-0 bg-white px-5 py-3 text-ink placeholder:text-muted/60 focus:outline-none focus:ring-2 focus:ring-brand-300"
+    />
+    <button type="submit" class="rounded-full bg-white px-6 py-3 font-display font-semibold text-brand-800 transition-colors hover:bg-brand-50">Download</button>
+  </form>
+  <p class="datasheet-status mt-3 hidden text-sm text-brand-100" role="status" aria-live="polite"></p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('.datasheet-form').forEach((form) => {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const { href = '', endpoint, product } = form.dataset;
+      const status = form.parentElement?.querySelector<HTMLElement>('.datasheet-status');
+      if (endpoint) {
+        const data = new FormData(form);
+        data.set('page_info', `${document.title} (${location.href})`);
+        data.set('product', product ?? '');
+        // Fire-and-forget: never block the download on the lead capture.
+        fetch(endpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } }).catch(() => {});
+      }
+      window.open(href, '_blank', 'noopener');
+      if (status) {
+        status.textContent = 'Thank you! Your download has started.';
+        status.classList.remove('hidden');
+      }
+    });
+  });
+</script>
