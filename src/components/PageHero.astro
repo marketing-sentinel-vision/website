@@ -11,8 +11,11 @@ interface Props {
   imageAlt?: string;
   /** Transparent cut-out: shown on a light stage with object-contain. */
   cutout?: boolean;
+  /** 16:9 frame (software screenshots) instead of 4:3. */
+  wide?: boolean;
+  subtitle?: string | null;
 }
-const { title, intro = [], eyebrow, breadcrumbs, image, imageAlt = '', cutout = true } = Astro.props;
+const { title, subtitle, intro = [], eyebrow, breadcrumbs, image, imageAlt = '', cutout = true, wide = false } = Astro.props;
 ---
 <section class="relative isolate overflow-hidden bg-brand-950 text-white">
   <div aria-hidden="true" class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_80%_30%,var(--color-brand-700)_0%,var(--color-brand-900)_45%,var(--color-brand-950)_100%)]"></div>
@@ -25,6 +28,7 @@ const { title, intro = [], eyebrow, breadcrumbs, image, imageAlt = '', cutout = 
         <p class="mt-8 font-display text-xs font-semibold uppercase tracking-[0.2em] text-brand-200">{eyebrow}</p>
       )}
       <h1 class:list={['font-bold tracking-tight text-white', eyebrow ? 'mt-3' : 'mt-8', 'text-4xl sm:text-5xl']}>{title}</h1>
+      {subtitle && <p class="mt-5 font-display text-xl font-semibold leading-snug text-brand-100 sm:text-2xl">{subtitle}</p>}
       {intro.length > 0 && (
         <div class="mt-6 space-y-4 text-lg leading-relaxed text-white/75">
           {intro.map((p) => <p>{p}</p>)}
@@ -41,7 +45,7 @@ const { title, intro = [], eyebrow, breadcrumbs, image, imageAlt = '', cutout = 
           sizes="(min-width: 1024px) 45vw, 100vw"
           loading="eager"
           fetchpriority="high"
-          class:list={['w-full', cutout ? 'aspect-[4/3] object-contain' : 'aspect-[4/3] object-cover']}
+          class:list={['w-full', wide ? 'aspect-video' : 'aspect-[4/3]', cutout ? 'object-contain' : 'object-cover object-top']}
         />
       </div>
     )}

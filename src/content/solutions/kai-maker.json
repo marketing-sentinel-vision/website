@@ -1,0 +1,90 @@
+{
+  "title": "KAI Maker",
+  "category": "software",
+  "order": 1,
+  "seo": {
+    "title": "KAI Maker AI Vision Software | Sentinel Vision",
+    "description": "KAI Maker is Sentinel Vision's AI vision software for training, deploying and optimizing machine vision models for industrial inspection."
+  },
+  "subtitle": "Artificial Intelligence Applied to Machine Vision",
+  "intro": [
+    "From data to deployment: create powerful machine vision algorithms entirely in the cloud."
+  ],
+  "heroImage": "../../assets/solutions/kai-maker/hero.webp",
+  "heroCutout": false,
+  "highlightsTitle": "Artificial Intelligence Applied to Machine Vision",
+  "highlightsIntro": null,
+  "highlights": [
+    {
+      "title": "Data Modeling",
+      "text": "Management of customer data and images to develop a more effective and viable strategy for the customer.",
+      "image": "../../assets/solutions/kai-maker/feature-1.webp"
+    },
+    {
+      "title": "Labeling",
+      "text": "Simple image classification through a one click button, with data cross checking between users.",
+      "image": "../../assets/solutions/kai-maker/feature-2.webp"
+    },
+    {
+      "title": "Modelling",
+      "text": "Test different machine learning models and compare the final results.",
+      "image": "../../assets/solutions/kai-maker/feature-3.webp"
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Create your machine vision solution in a simple way",
+      "paragraphs": [
+        "Where traditional vision falls short, artificial intelligence steps in",
+        "KAI MAKER is Sentinel’s platform designed to transform complex computer vision challenges into intelligent, robust, and scalable solutions.",
+        "In industrial environments where products vary greatly in appearance or where there is low contrast between the defects and features being analyzed, artificial intelligence enables higher levels of effectiveness, consistency, and adaptability compared to traditional technological approaches."
+      ],
+      "bullets": [],
+      "image": null,
+      "imageFirst": false
+    },
+    {
+      "title": "Feel the power of artificial intelligence!",
+      "paragraphs": [
+        "A web based application to build the most powerful artificial intelligence algorithms. The application allows the creation of a solution pipeline where deep learning algorithms can be combined with rule based algorithms. Training is performed in the cloud, accelerating development and increasing computing power without the need for hardware investment."
+      ],
+      "bullets": [],
+      "image": "../../assets/solutions/kai-maker/block-2.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Data Control",
+      "paragraphs": [
+        "At each training stage, it is possible to analyse and validate all the data used, ensuring full control over the information that feeds the Artificial Intelligence models.",
+        "The platform allows users to check data distribution, identify class imbalances and test different scenarios before deployment in a real environment."
+      ],
+      "bullets": [],
+      "image": "../../assets/solutions/kai-maker/block-3.webp",
+      "imageFirst": true
+    },
+    {
+      "title": "Use Cases",
+      "paragraphs": [
+        "KAI Maker enables a wide range of real world applications, adapting to different industrial contexts and machine vision challenges.",
+        "From OCR reading in environments with high contrast variation to welding inspection and the detection of pores or defects on metal surfaces, the platform demonstrates high robustness and reliability, even in complex scenarios.",
+        "Through advanced techniques such as object detection, classification, segmentation and anomaly detection, KAI Maker enables:"
+      ],
+      "bullets": [
+        "The development of flexible and scalable solutions for quality control.",
+        "Automated inspection processes.",
+        "Advanced visual analysis for industrial applications."
+      ],
+      "image": "../../assets/solutions/kai-maker/block-4.webp",
+      "imageFirst": false
+    }
+  ],
+  "specsTitle": null,
+  "specs": [],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "vision-core",
+    "gui-builder",
+    "hmi-statistics"
+  ]
+}

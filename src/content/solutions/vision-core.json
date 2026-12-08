@@ -1,0 +1,88 @@
+{
+  "title": "Vision Core",
+  "category": "software",
+  "order": 0,
+  "seo": {
+    "title": "Vision Core | Industrial Machine Vision | Sentinel Vision",
+    "description": "Vision Core uses industrial machine vision to detect, inspect and analyse components with high accuracy and reliable performance."
+  },
+  "subtitle": "Create your machine vision solution in a simple way",
+  "intro": [
+    "Vision Core processes 2D and 3D images using a powerful library of computer vision features. Its interface is very easy to use, and no programming is required to develop anything from the simplest applications to the most complex."
+  ],
+  "heroImage": "../../assets/solutions/vision-core/hero.webp",
+  "heroCutout": true,
+  "highlightsTitle": "A complete toolbox!",
+  "highlightsIntro": null,
+  "highlights": [
+    {
+      "title": "Rule based image processing, including OCR, contour detection and 3D measurements.",
+      "text": "",
+      "image": null
+    },
+    {
+      "title": "Simple and efficient processing of 3D point clouds, with the possibility of conversion to 2.5D.",
+      "text": "",
+      "image": null
+    },
+    {
+      "title": "Communication with different industrial systems through standard protocols such as OPC UA.",
+      "text": "",
+      "image": null
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Detect Defective Parts",
+      "paragraphs": [
+        "The software enables the detection of defective parts on production lines through the use of inspection tools."
+      ],
+      "bullets": [],
+      "image": "../../assets/solutions/vision-core/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Image Mode",
+      "paragraphs": [
+        "The platform includes a complete set of tools that enable:"
+      ],
+      "bullets": [
+        "Rule based image processing, including OCR, contour detection and 3D measurements.",
+        "Simple and efficient processing of 3D point clouds, with the possibility of conversion to 2.5D.",
+        "Inference of previously trained Artificial Intelligence models.",
+        "Communication with different industrial systems through standard protocols such as OPC UA."
+      ],
+      "image": "../../assets/solutions/vision-core/block-2.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Flowchart Blocks",
+      "paragraphs": [
+        "The creation mode based on interconnected blocks allows the development of more complex solutions in an intuitive way, benefiting from the simplicity of a low code approach, without compromising flexibility or process control.",
+        "The different operating modes of the platform facilitate debugging and allow the creation of specific programs for testing or calibration, making application development, validation and maintenance faster and more efficient."
+      ],
+      "bullets": [],
+      "image": "../../assets/solutions/vision-core/block-3.webp",
+      "imageFirst": true
+    },
+    {
+      "title": "Compatibility",
+      "paragraphs": [
+        "Vision Core Software is compatible with around 95% of camera brands and industrial equipment available on the market, enabling fast and flexible integration into new or existing production lines, without the need for significant infrastructure changes.",
+        "The platform allows multiple cameras to be interconnected within the same system to create intelligent Smart Lines, ensuring full product tracking throughout the production process. All collected information can be centralised and sent in a structured way to MES systems, ensuring complete traceability."
+      ],
+      "bullets": [],
+      "image": "../../assets/solutions/vision-core/block-4.webp",
+      "imageFirst": false
+    }
+  ],
+  "specsTitle": null,
+  "specs": [],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "kai-maker",
+    "gui-builder",
+    "hmi-statistics"
+  ]
+}

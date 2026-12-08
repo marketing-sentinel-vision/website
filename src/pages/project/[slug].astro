@@ -10,6 +10,7 @@ import DatasheetDownload from '@/components/solutions/DatasheetDownload.astro';
 import VideoEmbed from '@/components/solutions/VideoEmbed.astro';
 import SolutionCard from '@/components/solutions/SolutionCard.astro';
 import { categoryByKey } from '@/data/solutions';
+import { softwareHub } from '@/data/software';
 import { getSolutions, type Solution } from '@/lib/solutions';
 
 export async function getStaticPaths() {
@@ -20,7 +21,14 @@ export async function getStaticPaths() {
 interface Props { entry: Solution; all: Solution[] }
 const { entry, all } = Astro.props;
 const d = entry.data;
-const category = categoryByKey[d.category];
+const isSoftware = d.category === 'software';
+// Software pages sit under /software/; everything else under /solutions/<category>/.
+const parent = d.category === 'software'
+  ? { title: softwareHub.title, path: softwareHub.path, crumbs: [] }
+  : (() => {
+      const c = categoryByKey[d.category];
+      return { title: c.title, path: c.path, crumbs: [{ label: 'Solutions', href: '/solutions/' }] };
+    })();
 const related = d.related
   .map((slug) => all.find((e) => e.id === slug))
   .filter((e): e is Solution => !!e);
@@ -30,15 +38,13 @@ const description = d.seo.description ?? d.intro[0]?.slice(0, 155) ?? '';
   <PageHero
     title={d.title}
     intro={d.intro}
-    eyebrow={d.group ? `${category.title} · ${d.group}` : category.title}
-    breadcrumbs={[
-      { label: 'Solutions', href: '/solutions/' },
-      { label: category.title, href: category.path },
-      { label: d.title },
-    ]}
+    subtitle={d.subtitle}
+    eyebrow={d.group ? `${parent.title} · ${d.group}` : parent.title}
+    breadcrumbs={[...parent.crumbs, { label: parent.title, href: parent.path }, { label: d.title }]}
     image={d.heroImage}
     imageAlt={d.title}
     cutout={d.heroCutout}
+    wide={isSoftware}
   >
     <Button href="/contacts/" variant="light" size="lg" srContext={d.title}>Learn more</Button>
     {d.datasheet && (
@@ -49,10 +55,10 @@ const description = d.seo.description ?? d.intro[0]?.slice(0, 155) ?? '';
     )}
   </PageHero>
 
-  {d.highlights.length > 0 && <Highlights title={d.highlightsTitle} items={d.highlights} />}
+  {d.highlights.length > 0 && <Highlights title={d.highlightsTitle} intro={d.highlightsIntro} items={d.highlights} />}
 
   {d.blocks.map((b, i) => (
-    <FeatureBlock title={b.title} bullets={b.bullets} image={b.image} reverse={i % 2 === 1} tone={i % 2 === 1 ? 'surface' : 'white'} />
+    <FeatureBlock title={b.title} paragraphs={b.paragraphs} bullets={b.bullets} image={b.image} reverse={i % 2 === 1} tone={i % 2 === 1 ? 'surface' : 'white'} />
   ))}
 
   {d.specs.length > 0 && <Specs title={d.specsTitle} items={d.specs} />}
@@ -69,7 +75,7 @@ const description = d.seo.description ?? d.intro[0]?.slice(0, 155) ?? '';
   {related.length > 0 && (
     <section class="bg-surface py-16 lg:py-24" aria-labelledby="related-title">
       <div class="container-page">
-        <h2 id="related-title" class="text-3xl font-bold tracking-tight sm:text-4xl">Related Products</h2>
+        <h2 id="related-title" class="text-3xl font-bold tracking-tight sm:text-4xl">{isSoftware ? 'More Software Tools' : 'Related Products'}</h2>
         <span aria-hidden="true" class="mt-5 block h-1 w-14 rounded-full bg-brand-500"></span>
         <ul class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {related.map((r) => <li><SolutionCard item={r} /></li>)}

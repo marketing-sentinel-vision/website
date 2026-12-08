@@ -1,24 +1,41 @@
 ---
-interface Props { title: string | null; items: { title: string; text: string }[] }
-const { title, items } = Astro.props;
+import { Image } from 'astro:assets';
+
+interface Item { title: string; text: string; image?: ImageMetadata | null }
+interface Props { title: string | null; intro?: string | null; items: Item[] }
+const { title, intro, items } = Astro.props;
 const icons = [
   'M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z',
   'M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z',
   'M2.04 12.32a1.01 1.01 0 0 1 0-.64C3.42 7.51 7.36 4.5 12 4.5c4.64 0 8.57 3.01 9.96 7.18.07.21.07.43 0 .64C20.58 16.49 16.64 19.5 12 19.5c-4.64 0-8.57-3.01-9.96-7.18ZM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
   'M9.59 3.94c.09-.54.56-.94 1.11-.94h2.6c.55 0 1.02.4 1.11.94l.21 1.28c.07.42.37.77.76.93.39.16.84.12 1.19-.13l1.06-.75a1.13 1.13 0 0 1 1.45.12l1.84 1.84c.39.39.44 1 .12 1.45l-.75 1.06c-.25.35-.29.8-.13 1.19.16.39.51.69.93.76l1.28.21c.54.09.94.56.94 1.11v2.6c0 .55-.4 1.02-.94 1.11l-1.28.21c-.42.07-.77.37-.93.76-.16.39-.12.84.13 1.19l.75 1.06c.32.45.27 1.06-.12 1.45l-1.84 1.84a1.13 1.13 0 0 1-1.45.12l-1.06-.75c-.35-.25-.8-.29-1.19-.13-.39.16-.69.51-.76.93l-.21 1.28c-.09.54-.56.94-1.11.94h-2.6c-.55 0-1.02-.4-1.11-.94l-.21-1.28a1.2 1.2 0 0 0-.76-.93 1.2 1.2 0 0 0-1.19.13l-1.06.75a1.13 1.13 0 0 1-1.45-.12l-1.84-1.84a1.13 1.13 0 0 1-.12-1.45l.75-1.06c.25-.35.29-.8.13-1.19a1.2 1.2 0 0 0-.93-.76l-1.28-.21A1.13 1.13 0 0 1 3 13.3v-2.6c0-.55.4-1.02.94-1.11l1.28-.21c.42-.07.77-.37.93-.76.16-.39.12-.84-.13-1.19l-.75-1.06a1.13 1.13 0 0 1 .12-1.45l1.84-1.84a1.13 1.13 0 0 1 1.45-.12l1.06.75c.35.25.8.29 1.19.13.39-.16.69-.51.76-.93l.21-1.28ZM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
 ];
+/** Images up to this width are treated as icons; larger ones as screenshots. */
+const ICON_MAX = 160;
+const isShot = (i: Item) => !!i.image && i.image.width > ICON_MAX;
+const cols = items.length % 3 === 0 ? 'lg:grid-cols-3' : 'lg:grid-cols-4';
 ---
 <section class="relative bg-surface py-16 lg:py-20" aria-labelledby={title ? 'highlights-title' : undefined} aria-label={title ? undefined : 'Key features'}>
   <div class="container-page">
-    {title && <h2 id="highlights-title" class="mb-10 text-center text-3xl font-bold tracking-tight sm:text-4xl">{title}</h2>}
-    <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    {title && <h2 id="highlights-title" class="text-center text-3xl font-bold tracking-tight sm:text-4xl">{title}</h2>}
+    {intro && <p class="mx-auto mt-4 max-w-2xl text-center text-lg leading-relaxed text-muted">{intro}</p>}
+    <ul class:list={['grid gap-5 sm:grid-cols-2', cols, (title || intro) && 'mt-10']}>
       {items.map((h, i) => (
-        <li class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-black/5">
-          <span class="flex size-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600">
-            <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons[i % icons.length]} /></svg>
-          </span>
-          <h3 class="mt-5 text-lg font-semibold leading-snug">{h.title}</h3>
-          {h.text && <p class="mt-2 text-sm leading-relaxed text-muted">{h.text}</p>}
+        <li class="flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-black/5">
+          {isShot(h) && (
+            <Image src={h.image!} alt="" widths={[400, 640, 800]} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw" class="aspect-video w-full bg-ink object-cover object-top" />
+          )}
+          <div class="p-6">
+            {!isShot(h) && (
+              <span class="flex size-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600">
+                {h.image
+                  ? <Image src={h.image} alt="" width={64} class="size-7 object-contain" />
+                  : <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons[i % icons.length]} /></svg>}
+              </span>
+            )}
+            <h3 class:list={['text-lg font-semibold leading-snug', !isShot(h) && 'mt-5']}>{h.title}</h3>
+            {h.text && <p class="mt-2 text-sm leading-relaxed text-muted">{h.text}</p>}
+          </div>
         </li>
       ))}
     </ul>

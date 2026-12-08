@@ -1,0 +1,65 @@
+{
+  "title": "HMI Statistics",
+  "category": "software",
+  "order": 3,
+  "seo": {
+    "title": "HMI Statistics | Sentinel Vision",
+    "description": "HMI statistics for machine vision, providing real-time production data, inspection analytics and performance monitoring."
+  },
+  "subtitle": "Real, well-organized data helps avoid analysis based on guesswork",
+  "intro": [
+    "Sentinel’s Statistics provides a powerful HMI environment that enables the creation of fully customized interfaces connected to your databases. This allows you to access, visualize, and interpret key information in a clear, intuitive, and organized way, turning complex data into actionable insights for your industrial processes."
+  ],
+  "heroImage": "../../assets/solutions/hmi-statistics/hero.webp",
+  "heroCutout": false,
+  "highlightsTitle": "Applications Benefits",
+  "highlightsIntro": "Each interface is designed to make the process simpler, faster and safer for line operators.",
+  "highlights": [
+    {
+      "title": "Show data according to the application",
+      "text": "Display information dynamically so each user sees only what is relevant for their process.",
+      "image": "../../assets/solutions/hmi-statistics/feature-1.webp"
+    },
+    {
+      "title": "SQL machine database connection",
+      "text": "Enable seamless integration with the machine SQL database for reliable and continuous data flow.",
+      "image": "../../assets/solutions/hmi-statistics/feature-2.webp"
+    },
+    {
+      "title": "Download a fully detailed report easily",
+      "text": "Generate and download reports easily to support traceability, analysis and quality control.",
+      "image": "../../assets/solutions/hmi-statistics/feature-3.webp"
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Backend",
+      "paragraphs": [
+        "The Backend is the engineering environment where data sources, variables and database connections are configured. This layer defines how information flows from the machine and Vision Core into the analytics system.",
+        "In each project, a tailored interface is created, allowing the client to evolve it over time. Here, the focus is on data structure, connectivity and reliability, ensuring safe integration with SQL databases and production systems. Proper data organisation and highlighting the most relevant information enable clear and well-grounded decision making."
+      ],
+      "bullets": [],
+      "image": "../../assets/solutions/hmi-statistics/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Frontend",
+      "paragraphs": [
+        "The Frontend is the visual environment where dashboards are created and customized. Users can design layouts, organize charts and adapt visual elements to operational needs.",
+        "In this mode, the priority is clarity, usability and real time visibility, enabling operators and engineers to quickly interpret system performance."
+      ],
+      "bullets": [],
+      "image": "../../assets/solutions/hmi-statistics/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": null,
+  "specs": [],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "vision-core",
+    "kai-maker",
+    "gui-builder"
+  ]
+}

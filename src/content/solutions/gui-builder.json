@@ -1,0 +1,80 @@
+{
+  "title": "GUI Builder",
+  "category": "software",
+  "order": 2,
+  "seo": {
+    "title": "Machine Vision GUI Builder | Sentinel Vision",
+    "description": "GUI Builder software for machine vision, enabling intuitive interfaces, inspection control and industrial automation."
+  },
+  "subtitle": "Create your machine vision solution in a simple way!",
+  "intro": [
+    "Sentinel's GUI builder (Graphical User Interface builder) is a tool for creating graphical user interfaces (windows, buttons, menus, text fields, etc.) visually, using drag and drop."
+  ],
+  "heroImage": "../../assets/solutions/gui-builder/hero.webp",
+  "heroCutout": false,
+  "highlightsTitle": "Applications Benefits",
+  "highlightsIntro": "Each interface is designed to make the process simpler, faster and safer for line operators.",
+  "highlights": [
+    {
+      "title": "Project tailored interface",
+      "text": "Show users only the data that truly matters.",
+      "image": "../../assets/solutions/gui-builder/feature-1.webp"
+    },
+    {
+      "title": "Intuitive navigation",
+      "text": "Create different styles according to the customer and enable actuation of machine components in test mode.",
+      "image": "../../assets/solutions/gui-builder/feature-2.webp"
+    },
+    {
+      "title": "Vision Core integration",
+      "text": "Real time updates of the most important images and variables.",
+      "image": "../../assets/solutions/gui-builder/feature-3.webp"
+    },
+    {
+      "title": "Configure main parameters",
+      "text": "Adjust defect detection sensitivity levels according to the product.",
+      "image": "../../assets/solutions/gui-builder/feature-4.webp"
+    },
+    {
+      "title": "Custom functionalities",
+      "text": "Enable actuation of machine components in test mode.",
+      "image": "../../assets/solutions/gui-builder/feature-5.webp"
+    },
+    {
+      "title": "Annotation Mask",
+      "text": "Select specific ROIs for AI training and enable actuation of machine components in test mode.",
+      "image": "../../assets/solutions/gui-builder/feature-6.webp"
+    }
+  ],
+  "blocks": [
+    {
+      "title": "Design Mode",
+      "paragraphs": [
+        "Design Mode is the configuration and engineering environment of the system. This is where the graphical interface is built, visual components are organized and the connections between cameras, variables, vision algorithms and control elements are established.",
+        "In this mode, the focus is on architecture and logic. It allows layout testing, rule parameterization, data flow adjustment and integration validation without direct impact on production operation."
+      ],
+      "bullets": [],
+      "image": "../../assets/solutions/gui-builder/block-1.webp",
+      "imageFirst": false
+    },
+    {
+      "title": "Run Mode",
+      "paragraphs": [
+        "Run Mode corresponds to the system in real operation, typically in an industrial context. The interface reflects real time data, algorithms run continuously and results are presented to the operator.",
+        "Here, the priority is stability, performance and reliability. The system is no longer in configuration and instead supports operational decisions, quality control and continuous process monitoring."
+      ],
+      "bullets": [],
+      "image": "../../assets/solutions/gui-builder/block-2.webp",
+      "imageFirst": true
+    }
+  ],
+  "specsTitle": null,
+  "specs": [],
+  "datasheet": null,
+  "video": null,
+  "related": [
+    "vision-core",
+    "kai-maker",
+    "hmi-statistics"
+  ]
+}

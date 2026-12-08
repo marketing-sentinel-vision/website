@@ -3,7 +3,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 /**
- * Solution detail pages (/project/<slug>/). One JSON file per page in
+ * Solution and software detail pages (/project/<slug>/). One JSON file per page in
  * src/content/solutions/. The file name is the URL slug.
  */
 const solutions = defineCollection({
@@ -11,22 +11,27 @@ const solutions = defineCollection({
   schema: ({ image }) =>
     z.object({
       title: z.string(),
-      category: z.enum(['products', 'applications', 'technology', 'equipments', 'cognex', 'humanoids']),
+      category: z.enum(['products', 'applications', 'technology', 'equipments', 'cognex', 'humanoids', 'software']),
       /** Sort order inside its category. */
       order: z.number(),
       /** Optional sub-group (used for Cognex: 2D Vision, 3D Vision, Readers…). */
       group: z.string().optional(),
       seo: z.object({ title: z.string(), description: z.string().nullable() }),
+      /** Optional tagline shown under the title. */
+      subtitle: z.string().nullable().optional(),
       intro: z.array(z.string()),
       heroImage: image(),
       /** True when the hero image is a transparent product cut-out (shown on a light stage). */
       heroCutout: z.boolean(),
       highlightsTitle: z.string().nullable(),
-      highlights: z.array(z.object({ title: z.string(), text: z.string() })),
+      highlightsIntro: z.string().nullable().optional(),
+      /** Small images (≤160px) render as icons, larger ones as screenshots. */
+      highlights: z.array(z.object({ title: z.string(), text: z.string(), image: image().nullable().optional() })),
       blocks: z.array(
         z.object({
           title: z.string(),
-          bullets: z.array(z.string()),
+          paragraphs: z.array(z.string()).default([]),
+          bullets: z.array(z.string()).default([]),
           image: image().nullable(),
           imageFirst: z.boolean(),
         }),

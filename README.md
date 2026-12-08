@@ -89,7 +89,7 @@ The backend has not been chosen yet. Set `PUBLIC_CONTACT_FORM_ENDPOINT` (see `.e
 
 - [x] Homepage
 - [x] Solutions: hub, 6 category pages, 24 detail pages
-- [ ] Software (Vision Core, KAI Maker, GUI Builder, HMI Statistics)
+- [x] Software hub + Vision Core, KAI Maker, GUI Builder, HMI Statistics (`category: "software"` in `src/content/solutions/`)
 - [ ] Industries
 - [ ] About / Blog / Projects & ID
 - [ ] Contacts, legal pages

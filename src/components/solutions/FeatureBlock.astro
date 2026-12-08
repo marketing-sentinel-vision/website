@@ -4,19 +4,25 @@ import Button from '@/components/ui/Button.astro';
 
 interface Props {
   title: string;
+  paragraphs?: string[];
   bullets: string[];
   image: ImageMetadata | null;
   reverse?: boolean;
   tone?: 'white' | 'surface';
 }
-const { title, bullets, image, reverse = false, tone = 'white' } = Astro.props;
+const { title, paragraphs = [], bullets, image, reverse = false, tone = 'white' } = Astro.props;
 ---
 <section class:list={['py-16 lg:py-24', tone === 'surface' ? 'bg-surface' : 'bg-white']}>
   <div class:list={['container-page', image ? 'grid items-center gap-12 lg:grid-cols-2 lg:gap-20' : 'max-w-4xl']}>
     <div class:list={[reverse && image && 'lg:order-2']}>
       <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">{title}</h2>
       <span aria-hidden="true" class="mt-5 block h-1 w-14 rounded-full bg-brand-500"></span>
-      <ul class="mt-8 space-y-5">
+      {paragraphs.length > 0 && (
+        <div class="mt-8 space-y-4 text-[1.05rem] leading-relaxed text-muted">
+          {paragraphs.map((p) => <p>{p}</p>)}
+        </div>
+      )}
+      {bullets.length > 0 && <ul class="mt-8 space-y-5">
         {bullets.map((b) => (
           <li class="flex gap-4">
             <span aria-hidden="true" class="mt-1 flex size-6 shrink-0 items-center justify-center rounded-full bg-brand-500 text-white">
@@ -25,7 +31,7 @@ const { title, bullets, image, reverse = false, tone = 'white' } = Astro.props;
             <p class="leading-relaxed text-muted">{b}</p>
           </li>
         ))}
-      </ul>
+      </ul>}
       <div class="mt-10"><Button href="/contacts/" srContext={title}>Learn more</Button></div>
     </div>
     {image && (

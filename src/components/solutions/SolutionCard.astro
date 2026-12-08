@@ -6,16 +6,17 @@ import { solutionUrl, type Solution } from '@/lib/solutions';
 interface Props { item: Solution; headingLevel?: 'h2' | 'h3' }
 const { item, headingLevel: H = 'h3' } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
-const { title, heroImage, heroCutout, intro } = item.data;
+const { title, heroImage, heroCutout, intro, category } = item.data;
+const wide = category === 'software';
 ---
 <article class="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-black/5 transition duration-300 hover:-translate-y-1 hover:shadow-xl">
-  <div class:list={['aspect-[4/3] overflow-hidden', heroCutout ? 'bg-[radial-gradient(circle_at_center,white_0%,var(--color-brand-50)_75%)] p-8' : 'bg-ink']}>
+  <div class:list={['overflow-hidden', wide ? 'aspect-video' : 'aspect-[4/3]', heroCutout ? 'bg-[radial-gradient(circle_at_center,white_0%,var(--color-brand-50)_75%)] p-8' : 'bg-ink']}>
     <Image
       src={heroImage}
       alt=""
       widths={[400, 640, 800]}
       sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw"
-      class:list={['size-full transition-transform duration-500 group-hover:scale-105', heroCutout ? 'object-contain' : 'object-cover']}
+      class:list={['size-full transition-transform duration-500 group-hover:scale-105', heroCutout ? 'object-contain' : 'object-cover object-top']}
     />
   </div>
   <div class="flex flex-1 flex-col p-6">
