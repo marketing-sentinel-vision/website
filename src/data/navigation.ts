@@ -88,6 +88,10 @@ export const mainNav: NavItem[] = [
     ],
   },
   {
+    label: 'Projects',
+    children: [{ label: 'EyePick3D', href: '/project/eyepick3d/', badge: 'new' }],
+  },
+  {
     label: 'Industry',
     href: '/industries/',
     children: [
