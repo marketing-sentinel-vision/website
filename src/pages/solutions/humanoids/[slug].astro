@@ -1,0 +1,16 @@
+---
+/** /solutions/humanoids/<slug>/ — fixed and mobile humanoid configurations, nested under the landing. */
+import SolutionPage from '@/components/solutions/SolutionPage.astro';
+import { getSolutions, type Solution } from '@/lib/solutions';
+
+export async function getStaticPaths() {
+  const all = await getSolutions();
+  return all
+    .filter((e) => e.data.category === 'humanoids')
+    .map((entry) => ({ params: { slug: entry.id }, props: { entry, all } }));
+}
+
+interface Props { entry: Solution; all: Solution[] }
+const { entry, all } = Astro.props;
+---
+<SolutionPage entry={entry} all={all} />

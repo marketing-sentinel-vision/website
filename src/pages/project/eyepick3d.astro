@@ -1,0 +1,362 @@
+---
+/**
+ * /project/eyepick3d/ — EyePick3D flexible 3D picking (cell + software licence).
+ * A dedicated page (not a JSON entry) because its layout goes beyond the solution template.
+ * Copy lives in src/data/eyepick3d.ts.
+ */
+import { Image } from 'astro:assets';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import Button from '@/components/ui/Button.astro';
+import SectionHeading from '@/components/ui/SectionHeading.astro';
+import { eyepick3d as d } from '@/data/eyepick3d';
+import { getLangFromUrl, localizePath } from '@/i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const check = 'M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.58l7.3-7.3a1 1 0 0 1 1.4 0Z';
+---
+<BaseLayout title={d.seo.title} description={d.seo.description} headerOverlay ogImage={d.hero.image}>
+  <PageHero
+    title={d.title}
+    subtitle={d.hero.tagline}
+    intro={[d.hero.intro]}
+    eyebrow={d.hero.eyebrow}
+    breadcrumbs={[{ label: 'Solutions', href: '/solutions/' }, { label: 'Products', href: '/solutions/products/' }, { label: d.title }]}
+    image={d.hero.image}
+    imageAlt={d.hero.imageAlt}
+    cutout={false}
+    stage="bg-linear-to-b from-[#8d9aad] to-[#bec5cf]"
+  >
+    <Button href="#free-test" variant="light" size="lg">Request a free test</Button>
+    <Button href="#offers" variant="ghost-light" size="lg">Cell or licence?</Button>
+  </PageHero>
+
+  <!-- The challenge -->
+  <section class="bg-white py-16 lg:py-24" aria-labelledby="challenge-title">
+    <div class="container-page">
+      <SectionHeading id="challenge-title" eyebrow={d.challenge.eyebrow} title={d.challenge.title} />
+      <ul class="mt-12 grid gap-6 md:grid-cols-3">
+        {d.challenge.items.map((c, i) => (
+          <li class="rounded-2xl bg-surface p-7 ring-1 ring-black/5">
+            <span class="font-display text-sm font-bold text-brand-600">0{i + 1}</span>
+            <h3 class="mt-3 text-lg font-semibold">{c.title}</h3>
+            <p class="mt-2 leading-relaxed text-muted">{c.text}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Our answer: three pillars -->
+  <section class="relative isolate overflow-hidden bg-brand-950 py-16 text-white lg:py-24" aria-labelledby="answer-title">
+    <div aria-hidden="true" class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_20%_0%,var(--color-brand-800),transparent_60%)]"></div>
+    <div class="container-page">
+      <SectionHeading id="answer-title" eyebrow="Our answer" title="The platform that makes flexible 3D picking accessible" tone="light" />
+      <ul class="mt-12 grid gap-6 md:grid-cols-3">
+        {d.pillars.map((p) => (
+          <li class="rounded-2xl bg-white/5 p-8 ring-1 ring-white/10">
+            <p class="font-display text-2xl font-bold uppercase tracking-wide text-brand-300">{p.label}</p>
+            <p class="mt-4 leading-relaxed text-white/80">{p.text}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- One platform, three disciplines -->
+  <section class="bg-white py-16 lg:py-24" aria-labelledby="platform-title">
+    <div class="container-page">
+      <SectionHeading id="platform-title" eyebrow={d.platform.eyebrow} title={d.platform.title} />
+      <div class="mx-auto mt-12 max-w-5xl">
+        <ol class="grid gap-4 sm:grid-cols-3">
+          {d.platform.disciplines.map((x) => (
+            <li class="rounded-2xl border-2 border-brand-100 bg-brand-50/50 p-6 text-center">
+              <h3 class="text-lg font-semibold">{x.title}</h3>
+              <p class="mt-1 text-sm text-muted">{x.text}</p>
+            </li>
+          ))}
+        </ol>
+        <div class="mt-4 rounded-2xl bg-brand-600 px-6 py-4 text-center font-display font-semibold text-white">
+          No code · one step-by-step wizard for all three
+        </div>
+        <div class="mt-10 grid gap-8 sm:grid-cols-2">
+          {d.platform.notes.map((n) => (
+            <div>
+              <h3 class="text-lg font-semibold">{n.title}</h3>
+              <p class="mt-2 leading-relaxed text-muted">{n.text}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- From new part to production -->
+  <section class="bg-surface py-16 lg:py-24" aria-labelledby="steps-title">
+    <div class="container-page">
+      <SectionHeading id="steps-title" eyebrow={d.steps.eyebrow} title={d.steps.title} />
+      <ol class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {d.steps.items.map((s, i) => (
+          <li class="relative rounded-2xl bg-white p-7 shadow-sm ring-1 ring-black/5">
+            <span class="flex size-10 items-center justify-center rounded-full bg-brand-600 font-display font-bold text-white">{i + 1}</span>
+            <h3 class="mt-5 text-lg font-semibold">{s.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">{s.text}</p>
+          </li>
+        ))}
+      </ol>
+      <p class="mx-auto mt-10 max-w-3xl text-center text-lg font-semibold text-ink">{d.steps.note}</p>
+    </div>
+  </section>
+
+  <!-- 3D vision with 2D cameras -->
+  <section class="bg-white py-16 lg:py-24" aria-labelledby="vision-title">
+    <div class="container-page grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+      <div>
+        <SectionHeading id="vision-title" eyebrow={d.vision.eyebrow} title={d.vision.title} align="left" />
+        <p class="mt-8 text-lg leading-relaxed text-muted">{d.vision.intro}</p>
+        <ol class="mt-8 space-y-6">
+          {d.vision.items.map((v, i) => (
+            <li class="flex gap-4">
+              <span class="flex size-9 shrink-0 items-center justify-center rounded-full bg-brand-50 font-display font-bold text-brand-700">{i + 1}</span>
+              <div>
+                <h3 class="font-semibold">{v.title}</h3>
+                <p class="mt-1 text-muted">{v.text}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+      <div class="relative">
+        <div aria-hidden="true" class="absolute -inset-3 rounded-[2rem] bg-brand-50 sm:-inset-4"></div>
+        <Image src={d.vision.image} alt={d.vision.imageAlt} widths={[640, 960, 1400]} sizes="(min-width: 1024px) 45vw, 100vw" class="relative w-full rounded-2xl shadow-xl" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Picks the part as it lands -->
+  <section class="bg-surface py-16 lg:py-24" aria-labelledby="poses-title">
+    <div class="container-page">
+      <SectionHeading id="poses-title" title={d.poses.title} />
+      <ul class="mt-12 grid gap-6 md:grid-cols-3">
+        {d.poses.items.map((p) => (
+          <li class="rounded-2xl bg-white p-7 shadow-sm ring-1 ring-black/5">
+            <h3 class="text-lg font-semibold">{p.title}</h3>
+            <p class="mt-2 leading-relaxed text-muted">{p.text}</p>
+          </li>
+        ))}
+      </ul>
+      <p class="mx-auto mt-10 max-w-3xl rounded-2xl border-l-4 border-brand-500 bg-white px-6 py-5 text-muted">{d.poses.note}</p>
+    </div>
+  </section>
+
+  <!-- Where 3D makes the difference -->
+  <section class="bg-white py-16 lg:py-24" aria-labelledby="difference-title">
+    <div class="container-page">
+      <SectionHeading id="difference-title" eyebrow={d.difference.eyebrow} title={d.difference.title} />
+      <ul class="mt-12 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+        {d.difference.items.map((x) => (
+          <li class="border-t-2 border-brand-500 pt-5">
+            <h3 class="text-lg font-semibold">{x.title}</h3>
+            <p class="mt-2 leading-relaxed text-muted">{x.text}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Applications and sectors -->
+  <section class="bg-surface py-16 lg:py-24" aria-labelledby="applications-title">
+    <div class="container-page">
+      <SectionHeading id="applications-title" title={d.applications.title} />
+      <div class="mt-12 grid gap-6 lg:grid-cols-2">
+        <div class="rounded-2xl bg-white p-8 shadow-sm ring-1 ring-black/5">
+          <h3 class="font-display text-xs font-semibold uppercase tracking-[0.2em] text-brand-600">Applications</h3>
+          <ul class="mt-5 space-y-3">
+            {d.applications.applications.map((a) => (
+              <li class="flex gap-3"><svg class="mt-1 size-4 shrink-0 text-brand-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d={check} /></svg>{a}</li>
+            ))}
+          </ul>
+        </div>
+        <div class="rounded-2xl bg-white p-8 shadow-sm ring-1 ring-black/5">
+          <h3 class="font-display text-xs font-semibold uppercase tracking-[0.2em] text-brand-600">Sectors</h3>
+          <ul class="mt-5 flex flex-wrap gap-3">
+            {d.applications.sectors.map((s) => (
+              <li><a href={localizePath(s.href, lang)} class="inline-block rounded-full bg-brand-50 px-4 py-2 text-sm font-semibold text-brand-800 transition-colors hover:bg-brand-100">{s.label}</a></li>
+            ))}
+          </ul>
+          <p class="mt-8 text-sm font-semibold text-ink">{d.applications.range}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What you gain -->
+  <section class="bg-white py-16 lg:py-24" aria-labelledby="gain-title">
+    <div class="container-page max-w-5xl">
+      <SectionHeading id="gain-title" title={d.comparison.title} />
+      <div class="mt-12 overflow-x-auto rounded-2xl ring-1 ring-black/10">
+        <table class="w-full min-w-[36rem] text-left">
+          <thead class="bg-surface font-display text-sm">
+            <tr>
+              <th scope="col" class="px-6 py-4"><span class="sr-only">Aspect</span></th>
+              <th scope="col" class="px-6 py-4 font-semibold text-muted">Today</th>
+              <th scope="col" class="bg-brand-600 px-6 py-4 font-semibold text-white">With EyePick3D</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-black/5">
+            {d.comparison.rows.map((r) => (
+              <tr>
+                <th scope="row" class="px-6 py-4 font-semibold text-ink">{r.label}</th>
+                <td class="px-6 py-4 text-muted">{r.today}</td>
+                <td class="bg-brand-50 px-6 py-4 font-semibold text-brand-800">{r.with}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4 text-sm text-muted">{d.comparison.footnote}</p>
+    </div>
+  </section>
+
+  <!-- The cell -->
+  <section class="relative isolate overflow-hidden bg-brand-950 py-16 text-white lg:py-24" aria-labelledby="cell-title">
+    <div aria-hidden="true" class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_80%_20%,var(--color-brand-800),transparent_60%)]"></div>
+    <div class="container-page grid items-center gap-12 lg:grid-cols-[2fr_3fr] lg:gap-16">
+      <Image src={d.cell.image} alt={d.cell.imageAlt} widths={[480, 800]} sizes="(min-width: 1024px) 35vw, 100vw" class="mx-auto w-full max-w-md rounded-3xl shadow-2xl" />
+      <div>
+        <SectionHeading id="cell-title" eyebrow={d.cell.eyebrow} title={d.cell.title} tone="light" align="left" />
+        <dl class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
+          {d.cell.figures.map((f) => (
+            <div class="rounded-2xl bg-white/5 p-4 ring-1 ring-white/10">
+              <dt class="sr-only">{f.unit}</dt>
+              <dd class="font-display text-2xl font-bold text-white">{f.value}</dd>
+              <dd class="mt-1 text-xs leading-snug text-white/70">{f.unit}</dd>
+            </div>
+          ))}
+        </dl>
+        <dl class="mt-8 divide-y divide-white/10 border-y border-white/10">
+          {d.cell.specs.map((s) => (
+            <div class="grid gap-1 py-3 sm:grid-cols-[9rem_1fr]">
+              <dt class="font-display text-sm font-semibold text-brand-200">{s.label}</dt>
+              <dd class="text-white/85">{s.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- Designed for the factory -->
+  <section class="bg-white py-16 lg:py-24" aria-labelledby="factory-title">
+    <div class="container-page grid gap-12 lg:grid-cols-[3fr_2fr] lg:gap-16">
+      <div>
+        <SectionHeading id="factory-title" title={d.factory.title} align="left" />
+        <ul class="mt-10 grid gap-x-8 gap-y-6 sm:grid-cols-2">
+          {d.factory.items.map((x) => (
+            <li>
+              <h3 class="font-semibold">{x.title}</h3>
+              <p class="mt-1 text-sm leading-relaxed text-muted">{x.text}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div class="relative self-center">
+        <div aria-hidden="true" class="absolute -inset-3 rounded-[2rem] bg-brand-50 sm:-inset-4"></div>
+        <Image src={d.factory.image} alt={d.factory.imageAlt} widths={[480, 800, 1100]} sizes="(min-width: 1024px) 38vw, 100vw" class="relative w-full rounded-3xl shadow-xl" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 360° inspection -->
+  <section class="bg-surface py-16 lg:py-24" aria-labelledby="inspection-title">
+    <div class="container-page">
+      <SectionHeading id="inspection-title" eyebrow={d.inspection.eyebrow} title={d.inspection.title} />
+      <p class="mx-auto mt-8 max-w-3xl text-center text-lg leading-relaxed text-muted">{d.inspection.intro}</p>
+      <div class="mt-12 grid gap-6 md:grid-cols-2">
+        {d.inspection.modes.map((m) => (
+          <div class="rounded-2xl bg-white p-8 shadow-sm ring-1 ring-black/5">
+            <div class="flex items-baseline justify-between gap-4">
+              <h3 class="text-xl font-semibold">{m.title}</h3>
+              <span class="font-display font-bold text-brand-700">{m.rate}</span>
+            </div>
+            <ol class="mt-5 space-y-3">
+              {m.steps.map((s, i) => (
+                <li class="flex gap-3 text-muted"><span class="font-display font-bold text-brand-600">{i + 1}.</span>{s}</li>
+              ))}
+            </ol>
+          </div>
+        ))}
+      </div>
+      <p class="mx-auto mt-10 max-w-3xl text-center text-lg font-semibold text-ink">{d.inspection.note}</p>
+      <p class="mt-4 text-center">
+        <a href={localizePath('/project/360-view-inspection/', lang)} class="font-display text-sm font-semibold text-brand-700 hover:text-brand-800">See 360º View Inspection →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Cell vs licence -->
+  <section id="offers" class="scroll-mt-24 bg-white py-16 lg:py-24" aria-labelledby="offers-title">
+    <div class="container-page">
+      <SectionHeading id="offers-title" eyebrow={d.offers.eyebrow} title={d.offers.title} />
+      <div class="mt-12 grid gap-6 lg:grid-cols-2">
+        {d.offers.items.map((o) => (
+          <article class="flex flex-col rounded-3xl p-8 ring-1 ring-black/10 sm:p-10">
+            <p class="font-display text-xs font-semibold uppercase tracking-[0.2em] text-brand-600">{o.audience}</p>
+            <h3 class="mt-3 text-2xl font-bold">{o.title}</h3>
+            <p class="mt-4 leading-relaxed text-muted">{o.text}</p>
+            <ul class="mt-6 flex-1 space-y-3">
+              {o.bullets.map((b) => (
+                <li class="flex gap-3 text-sm"><svg class="mt-0.5 size-4 shrink-0 text-brand-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d={check} /></svg>{b}</li>
+              ))}
+            </ul>
+            <div class="mt-8"><Button href="/contacts/" variant="outline" srContext={o.title}>Talk to us</Button></div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Free test -->
+  <section id="free-test" class="scroll-mt-24 bg-surface py-16 lg:py-24" aria-labelledby="trial-title">
+    <div class="container-page">
+      <SectionHeading id="trial-title" eyebrow={d.trial.eyebrow} title={d.trial.title} />
+      <p class="mt-6 text-center text-lg text-muted">{d.trial.intro}</p>
+      <ol class="mt-12 grid gap-6 md:grid-cols-3">
+        {d.trial.steps.map((s, i) => (
+          <li class="rounded-2xl bg-white p-7 shadow-sm ring-1 ring-black/5">
+            <span class="flex size-10 items-center justify-center rounded-full bg-brand-600 font-display font-bold text-white">{i + 1}</span>
+            <h3 class="mt-5 text-lg font-semibold">{s.title}</h3>
+            <p class="mt-2 leading-relaxed text-muted">{s.text}</p>
+          </li>
+        ))}
+      </ol>
+      <div class="mt-10 text-center"><Button href="/contacts/" size="lg">Request a free test</Button></div>
+    </div>
+  </section>
+
+  <!-- Why Sentinel -->
+  <section class="bg-white py-16 lg:py-24" aria-labelledby="why-title">
+    <div class="container-page">
+      <SectionHeading id="why-title" title={d.why.title} />
+      <dl class="mt-12 grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-5">
+        {d.why.stats.map((s) => (
+          <div class="flex flex-col-reverse text-center">
+            <dt class="mt-1 text-sm text-muted">{s.label}</dt>
+            <dd class="font-display text-4xl font-bold text-brand-600">{s.value}</dd>
+          </div>
+        ))}
+      </dl>
+      <ul class="mt-14 grid gap-6 md:grid-cols-3">
+        {d.why.points.map((p) => (
+          <li class="rounded-2xl bg-surface p-7">
+            <h3 class="text-lg font-semibold">{p.href ? <a href={localizePath(p.href, lang)} class="hover:text-brand-700">{p.title}</a> : p.title}</h3>
+            <p class="mt-2 leading-relaxed text-muted">{p.text}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <CtaBand title={d.cta.title} text={d.cta.text} />
+</BaseLayout>

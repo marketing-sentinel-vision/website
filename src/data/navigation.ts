@@ -18,6 +18,7 @@ export const mainNav: NavItem[] = [
         label: 'Products',
         href: '/solutions/products/',
         children: [
+          { label: 'EyePick3D', href: '/project/eyepick3d/' },
           { label: '3D Laser Scan', href: '/project/3d-laser-scan/' },
           { label: 'Poka Yoke', href: '/project/poka-yoke/' },
           { label: 'Smart Line', href: '/project/smart-line/' },
@@ -70,8 +71,8 @@ export const mainNav: NavItem[] = [
         href: '/solutions/humanoids/',
         badge: 'new',
         children: [
-          { label: 'Mobile Humanoids', href: '/project/mobile-humanoids/' },
-          { label: 'Fixed Humanoids', href: '/project/fixed-humanoids/' },
+          { label: 'Mobile Humanoids', href: '/solutions/humanoids/mobile-humanoids/' },
+          { label: 'Fixed Humanoids', href: '/solutions/humanoids/fixed-humanoids/' },
         ],
       },
     ],

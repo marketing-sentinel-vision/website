@@ -117,7 +117,7 @@ export const home = {
       },
       {
         label: 'Humanoids',
-        href: '/contacts/',
+        href: '/solutions/humanoids/',
         marker: [938, 161],
         areas: [[[842, 44], [996, 44], [996, 651], [866, 651], [866, 341], [742, 341], [742, 228], [842, 214]]],
       },
@@ -231,13 +231,12 @@ export const home = {
   } satisfies SplitSection,
 
   future: {
-    title: 'The Future Starts Here',
+    title: 'Humanoids that work on your line, not in a demo',
     paragraphs: [
-      'Sentinel is betting on future solutions that complement its current offering in artificial vision, automation, and industrial quality control.',
-      'Humanoids allow for the automation of existing processes without profound mechanical changes to production lines, adapting to industrial environments designed for people.',
-      'Sentinel positions itself at the last mile of humanoid implementation on the factory floor, integrating external vision systems to guide tasks, increase accuracy, and control product or process quality.',
+      'Humanoids can already take on workstations designed for people without rebuilding the line. The hard part is making them work reliably, within your process and connected to your plant.',
+      'At Sentinel we take care of everything: we choose the right humanoid, give it vision and intelligence with our orchestration platform, and commission it turnkey.',
     ],
-    cta: { label: 'Learn More', href: '/contacts/' },
+    cta: { label: 'Discover how we do it', href: '/solutions/humanoids/' },
     image: humanoids,
     imageAlt: 'Humanoid robots working on a factory floor with Sentinel vision systems',
   } satisfies SplitSection,

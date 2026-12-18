@@ -18,7 +18,12 @@ export interface Category {
   sections?: { title: string; paragraphs: string[] }[];
   /** Order of sub-groups, if the category groups its items. */
   groups?: string[];
+  /** Hand-built pages (not in the solutions collection) listed first in the grid. */
+  extras?: { title: string; text: string; href: string; image: ImageMetadata }[];
 }
+
+import { humanoids } from '@/data/humanoids';
+import eyepick3dImage from '@/assets/solutions/eyepick3d/cell-iso.webp';
 
 export const solutionsHub = {
   title: 'Solutions',
@@ -55,8 +60,16 @@ export const categories: Category[] = [
     key: 'products',
     path: '/solutions/products/',
     title: 'Products',
-    summary: 'Complete inspection systems: 3D Laser Scan, Poka Yoke, Smart Line and Bead Inspection.',
+    summary: 'Complete systems: EyePick3D flexible 3D picking, 3D Laser Scan, Poka Yoke, Smart Line and Bead Inspection.',
     intro: solutionsHub.intro,
+    extras: [
+      {
+        title: 'EyePick3D',
+        text: 'Flexible 3D picking: any part, any pose, no code. A turnkey cell or a software licence for integrators.',
+        href: '/project/eyepick3d/',
+        image: eyepick3dImage,
+      },
+    ],
     seo: {
       title: 'Machine Vision Products | Sentinel Vision',
       description:
@@ -136,15 +149,10 @@ export const categories: Category[] = [
     path: '/solutions/humanoids/',
     title: 'Humanoids',
     badge: 'new',
-    summary: 'Fixed and mobile humanoid robots guided by machine vision and AI.',
-    intro: [
-      'Discover Sentinel Vision’s fixed and mobile humanoid robots, designed to automate industrial processes through artificial intelligence, machine vision and advanced robotic manipulation.',
-    ],
-    seo: {
-      title: 'Humanoid Robots for Industry | Sentinel Vision',
-      description:
-        'Discover fixed and mobile humanoid robots that automate industrial processes with artificial intelligence, machine vision and robotic manipulation.',
-    },
+    summary: 'Turnkey humanoid integration: any manufacturer, your process, a single point of responsibility.',
+    // The page itself is src/pages/solutions/humanoids.astro (copy in src/data/humanoids.ts).
+    intro: [humanoids.hero.intro],
+    seo: humanoids.seo,
   },
 ];
 

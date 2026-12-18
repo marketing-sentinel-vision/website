@@ -8,7 +8,8 @@ import { getSolutions, type Solution } from '@/lib/solutions';
 
 export async function getStaticPaths() {
   return Promise.all(
-    categories.map(async (category) => ({
+    // Humanoids has a dedicated landing page: src/pages/solutions/humanoids.astro
+    categories.filter((c) => c.key !== 'humanoids').map(async (category) => ({
       // '/solutions/cognex-equipments/' -> 'cognex-equipments'
       params: { category: category.path.split('/').filter(Boolean).at(-1)! },
       props: { category, items: await getSolutions(category.key) },
@@ -43,6 +44,7 @@ const groups = category.groups
             </h2>
           )}
           <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {!g.name && category.extras?.map((x) => <li><SolutionCard extra={x} headingLevel="h2" /></li>)}
             {g.items.map((item) => <li><SolutionCard item={item} headingLevel={g.name ? 'h3' : 'h2'} /></li>)}
           </ul>
         </div>

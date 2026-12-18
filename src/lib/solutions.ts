@@ -3,7 +3,9 @@ import type { CategoryKey } from '@/data/solutions';
 
 export type Solution = CollectionEntry<'solutions'>;
 
-export const solutionUrl = (slug: string) => `/project/${slug}/`;
+/** Humanoid configurations are nested under their landing page; everything else is /project/<slug>/. */
+export const solutionUrl = (entry: Pick<Solution, 'id' | 'data'>) =>
+  entry.data.category === 'humanoids' ? `/solutions/humanoids/${entry.id}/` : `/project/${entry.id}/`;
 
 export async function getSolutions(category?: CategoryKey | 'software'): Promise<Solution[]> {
   const all = await getCollection('solutions', (e) => !category || e.data.category === category);

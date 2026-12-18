@@ -73,8 +73,6 @@
   "datasheet": null,
   "video": null,
   "related": [
-    "fixed-humanoids",
-    "dummy-cameras",
-    "dataman-8700-series"
+    "fixed-humanoids"
   ]
 }

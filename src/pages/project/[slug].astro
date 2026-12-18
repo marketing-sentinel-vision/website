@@ -11,7 +11,8 @@ import { getIndustries, type Industry } from '@/lib/industries';
 export async function getStaticPaths() {
   const [solutions, industries] = await Promise.all([getSolutions(), getIndustries()]);
   return [
-    ...solutions.map((entry) => ({ params: { slug: entry.id }, props: { kind: 'solution' as const, entry, all: solutions } })),
+    // Humanoid configurations are built under /solutions/humanoids/ (see solutions/humanoids/[slug].astro).
+    ...solutions.filter((e) => e.data.category !== 'humanoids').map((entry) => ({ params: { slug: entry.id }, props: { kind: 'solution' as const, entry, all: solutions } })),
     ...industries.map((entry) => ({ params: { slug: entry.id }, props: { kind: 'industry' as const, entry, all: industries } })),
   ];
 }

@@ -11,6 +11,7 @@ import VideoEmbed from '@/components/solutions/VideoEmbed.astro';
 import SolutionCard from '@/components/solutions/SolutionCard.astro';
 import { categoryByKey } from '@/data/solutions';
 import { softwareHub } from '@/data/software';
+import { humanoids } from '@/data/humanoids';
 import type { Solution } from '@/lib/solutions';
 
 interface Props { entry: Solution; all: Solution[] }
@@ -18,6 +19,7 @@ interface Props { entry: Solution; all: Solution[] }
 const { entry, all } = Astro.props;
 const d = entry.data;
 const isSoftware = d.category === 'software';
+const isHumanoid = d.category === 'humanoids';
 // Software pages sit under /software/; everything else under /solutions/<category>/.
 const parent = d.category === 'software'
   ? { title: softwareHub.title, path: softwareHub.path, crumbs: [] }
@@ -42,7 +44,14 @@ const description = d.seo.description ?? d.intro[0]?.slice(0, 155) ?? '';
     cutout={d.heroCutout}
     wide={isSoftware}
   >
-    <Button href="/contacts/" variant="light" size="lg" srContext={d.title}>Learn more</Button>
+    {isHumanoid ? (
+      <>
+        <Button href="/contacts/" variant="light" size="lg" srContext={d.title}>{humanoids.cta.button}</Button>
+        <Button href="/solutions/humanoids/#platform" variant="ghost-light" size="lg">Discover the brain behind the humanoid</Button>
+      </>
+    ) : (
+      <Button href="/contacts/" variant="light" size="lg" srContext={d.title}>Learn more</Button>
+    )}
     {d.datasheet && (
       <a href="#datasheet" class="inline-flex items-center gap-2 rounded-full border border-white/40 px-7 py-3.5 font-display font-semibold text-white transition-colors hover:bg-white/10">
         Datasheet
@@ -71,14 +80,17 @@ const description = d.seo.description ?? d.intro[0]?.slice(0, 155) ?? '';
   {related.length > 0 && (
     <section class="bg-surface py-16 lg:py-24" aria-labelledby="related-title">
       <div class="container-page">
-        <h2 id="related-title" class="text-3xl font-bold tracking-tight sm:text-4xl">{isSoftware ? 'More Software Tools' : 'Related Products'}</h2>
+        <h2 id="related-title" class="text-3xl font-bold tracking-tight sm:text-4xl">{isSoftware ? 'More Software Tools' : isHumanoid ? 'More humanoid solutions' : 'Related Products'}</h2>
         <span aria-hidden="true" class="mt-5 block h-1 w-14 rounded-full bg-brand-500"></span>
         <ul class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {isHumanoid && (
+            <li><SolutionCard extra={{ title: 'Turnkey humanoid integration', text: humanoids.hero.intro, href: humanoids.path, image: humanoids.hero.image }} /></li>
+          )}
           {related.map((r) => <li><SolutionCard item={r} /></li>)}
         </ul>
       </div>
     </section>
   )}
 
-  <CtaBand />
+  {isHumanoid ? <CtaBand title={humanoids.cta.title} text={humanoids.cta.text} button={humanoids.cta.button} /> : <CtaBand />}
 </BaseLayout>

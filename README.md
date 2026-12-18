@@ -97,6 +97,8 @@ The backend has not been chosen yet. Set `PUBLIC_CONTACT_FORM_ENDPOINT` (see `.e
 - [x] Industries: hub + 10 pages (`src/content/industries/*.json`, also served at `/project/<slug>/`)
 - [x] About (`src/data/about.en.ts`) and Projects & ID (`src/data/rd-projects.ts`)
 - [ ] Blog, incl. the 4 R&D project posts linked from Projects & ID
+- [x] EyePick3D (`/project/eyepick3d/`, copy in `src/data/eyepick3d.ts`, listed in Products via `extras` in `src/data/solutions.ts`)
+- [x] Humanoids landing (`/solutions/humanoids/`, copy in `src/data/humanoids.ts`), with Fixed and Mobile Humanoids nested at `/solutions/humanoids/<slug>/` (old `/project/` URLs redirect, see `astro.config.mjs`). Orchestration platform name still pending: set `platform.name`
 - [x] Contacts (offices in `src/data/offices.ts`, form shared with the homepage)
 - [ ] Legal pages (privacy, cookies, suppliers, ISO certificate)
 - [ ] PT / ES translations
